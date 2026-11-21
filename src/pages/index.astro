@@ -23,9 +23,9 @@ const homeSchema = {
   },
 };
 ---
-<BaseLayout title="PANIFICIO ELENA – Bottega dei Sapori Toscani | Bottega alimentare a Firenze" description="Pane fresco del Forno Coverciano, gastronomia, salumi, formaggi, frutta e verdura di stagione e vini sfusi in Via Masaccio a Firenze." image={homeImage} imageAlt={homeImageAlt} imageWidth={1201} imageHeight={1309} businessImage={homeImage} preloadImage structuredData={homeSchema}>
+<BaseLayout title="Schiacciate e gastronomia a Firenze | PANIFICIO ELENA" description="Schiacciate artigianali, pane, salumi e formaggi toscani da PANIFICIO ELENA. Ti aspettiamo in Via Masaccio 16 Rosso/B, zona Campo di Marte a Firenze." image={homeImage} imageAlt={homeImageAlt} imageWidth={1201} imageHeight={1309} businessImage={homeImage} preloadImage structuredData={homeSchema}>
   <div class="home-hero">
-  <Hero eyebrow="Bottega alimentare · Firenze" title="Cose buone, scelte per il loro sapore." text="Pane fresco del Forno Coverciano, gastronomia, salumi e formaggi, frutta e verdura di stagione e vini sfusi. Una bottega vera, in Via Masaccio." image={homeImage} imageAlt={homeImageAlt} imageWidth={1201} imageHeight={1309}>
+  <Hero eyebrow="Cose buone, scelte per il loro sapore" title="Schiacciate e gastronomia a Firenze" text="Schiacciate toscane e panini artigianali, pane del Forno Coverciano, salumi e formaggi scelti al banco. Ti aspettiamo in Via Masaccio 16 Rosso/B, zona Campo di Marte, con frutta e verdura di stagione e vini sfusi." image={homeImage} imageAlt={homeImageAlt} imageWidth={1201} imageHeight={1309}>
     <div slot="actions" class="hero-actions"><a class="button" href="/dove-siamo/">Vieni a trovarci</a><a class="button" href="/menu/">Sfoglia il menù</a><a class="text-link" href="/prodotti/">Scopri i prodotti <span aria-hidden="true">→</span></a></div>
   </Hero>
   </div>
@@ -36,7 +36,7 @@ const homeSchema = {
     <div class="specialty-grid">{selectedSpecialties.map((product) => <SpecialtyCard product={product} />)}</div>
     <p class="section-link"><a class="button" href="/specialita-scelte/">Tutte le specialità scelte</a></p>
   </section>
-  <section class="section shell"><div class="section-heading"><div><p class="eyebrow">Dentro la Bottega</p><h2>Ogni giorno, una scelta fatta con cura</h2></div><p>Non un catalogo infinito: prodotti selezionati, disponibilità che cambia e persone a cui chiedere un consiglio.</p></div><div class="card-grid">{categories.map((category, i) => <a class={`category-card tone-${i + 1}`} href={category.href}><span class="card-number">0{i + 1}</span><p class="eyebrow">{category.eyebrow}</p><h3>{category.title}</h3><p>{category.text}</p><span class="text-link">Scopri <span aria-hidden="true">→</span></span></a>)}</div></section>
+  <section class="section shell"><div class="section-heading"><div><p class="eyebrow">Dentro la Bottega</p><h2>Pane, salumi e formaggi nella nostra bottega alimentare</h2></div><p>Non un catalogo infinito: prodotti selezionati, disponibilità che cambia e persone a cui chiedere un consiglio.</p></div><div class="card-grid">{categories.map((category, i) => <a class={`category-card tone-${i + 1}`} href={category.href}><span class="card-number">0{i + 1}</span><p class="eyebrow">{category.eyebrow}</p><h3>{category.title}</h3><p>{category.text}</p><span class="text-link">Scopri <span aria-hidden="true">→</span></span></a>)}</div></section>
   <section class="good-days section"><div class="shell">
     <div class="section-heading"><div><p class="eyebrow">Gli appuntamenti della settimana</p><h2>I giorni delle cose buone</h2></div><p>Ci sono arrivi che scandiscono la settimana e rendono ogni giorno un po’ diverso.</p></div>
     <div class="weekly-list">

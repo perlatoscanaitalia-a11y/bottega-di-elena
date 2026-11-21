@@ -24,7 +24,7 @@
     note: 'Altezza Via Masaccio 184 nero',
   },
   hours: [
-    { label: 'Lunedì–Venerdì', display: '7:30–14:00 / 16:00–19:30', days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], ranges: [{ opens: '07:30', closes: '14:00' }, { opens: '16:00', closes: '19:30' }] },
+    { label: 'Lunedì–Venerdì', display: '8:00–14:00 e 16:00–19:30', days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], ranges: [{ opens: '08:00', closes: '14:00' }, { opens: '16:00', closes: '19:30' }] },
     { label: 'Sabato', display: '9:00–13:30', days: ['Saturday'], ranges: [{ opens: '09:00', closes: '13:30' }] },
     { label: 'Domenica', display: 'Chiuso', days: ['Sunday'], ranges: [] },
   ],
@@ -33,7 +33,7 @@
     { href: '/', label: 'Home' },
     { href: '/menu/', label: 'Menù' },
     { href: '/prodotti/', label: 'Prodotti' },
-    { href: 'https://bottegadielena.it/blog/blu-61-formaggio-carpenedo-firenze/', label: 'Blog' },
+    { href: '/blog/', label: 'Blog' },
     { href: '/schiacciate-panini-firenze/', label: 'Schiacciate' },
     { href: '/mortadella-firenze/', label: 'Mortadella' },
     { href: '/pane-forno-coverciano/', label: 'Il pane' },

@@ -1,0 +1,10 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Blu61Card from '../../components/Blu61Card.astro';
+import { site } from '../../data/site';
+const path = '/blog/';
+const schema = {'@context':'https://schema.org','@type':'Blog','@id':site.url+path+'#blog',url:site.url+path,name:'Storie e sapori dalla bottega',inLanguage:'it-IT',publisher:{'@id':site.url+'/#attivita'},blogPost:[{'@type':'BlogPosting','@id':site.url+'/blog/blu-61-formaggio-carpenedo-firenze/#articolo',url:site.url+'/blog/blu-61-formaggio-carpenedo-firenze/',headline:'Blu ’61: il formaggio nato da una storia d’amore',datePublished:'2026-11-19'}]};
+---
+<BaseLayout title="Blog: storie e sapori a Firenze | PANIFICIO ELENA" description="Storie dei produttori, specialità del banco e idee di degustazione da PANIFICIO ELENA, Bottega dei Sapori Toscani in Via Masaccio a Firenze." {path} structuredData={schema}>
+ <section class="section shell"><p class="eyebrow">Dal banco di ELENA</p><h1>Storie e sapori dalla bottega</h1><p class="lead">Conosci i prodotti che scegliamo, le persone che li realizzano e qualche idea per gustarli. Ti aspettiamo in Via Masaccio, nella zona di Campo di Marte a Firenze.</p><Blu61Card /><p>Pubblicato il <time datetime="2026-11-19">19 novembre 2026</time></p><p>Vuoi scoprire la selezione del banco? Visita la pagina <a href="/salumi-e-formaggi/">salumi e formaggi</a> oppure consulta il <a href="/menu/">menù delle schiacciate</a>. Per raggiungerci trovi <a href="/dove-siamo/">mappa e contatti</a>.</p></section>
+</BaseLayout>

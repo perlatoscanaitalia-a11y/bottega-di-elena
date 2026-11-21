@@ -3,7 +3,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { site } from '../../data/site';
 // Primo rilascio autorizzato dal titolare il 18 novembre 2026.
 const datePublished = '2026-11-19';
-const dateModified = '2026-11-19';
+const dateModified = '2026-11-21';
+const italianDate = (date: string) => new Intl.DateTimeFormat('it-IT', {day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(date+'T12:00:00Z'));
 const path = '/blog/blu-61-formaggio-carpenedo-firenze/';
 const title = 'Blu ’61 Carpenedo: storia e abbinamenti | ELENA a Firenze';
 const headline = 'Blu ’61: il formaggio nato da una storia d’amore';
@@ -13,11 +14,7 @@ const image = '/images/blu61/blu61-carpenedo-principale-1600.webp';
 const imageAlt = 'Blu ’61 Carpenedo aperto, con pasta erborinata, crosta ricoperta di cranberries e forma confezionata';
 const heroSrcset = [480, 800, 1200, 1600].map(width => `/images/blu61/blu61-carpenedo-principale-${width}.webp ${width}w`).join(', ');
 const bodySrcset = [480, 800, 1200].map(width => `/images/blu61/blu61-carpenedo-forme-${width}.webp ${width}w`).join(', ');
-const businessHours = [
- { label: 'Lunedì–venerdì', display: '8:00–13:30 e 17:00–19:30', days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], ranges: [{ opens: '08:00', closes: '13:30' }, { opens: '17:00', closes: '19:30' }] },
- { label: 'Sabato', display: '9:00–13:30', days: ['Saturday'], ranges: [{ opens: '09:00', closes: '13:30' }] },
- { label: 'Domenica', display: 'Chiuso', days: ['Sunday'], ranges: [] },
-];
+const businessHours = site.hours;
 const localOpeningHours = businessHours.flatMap(entry => entry.ranges.map(range => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: entry.days, opens: range.opens, closes: range.closes })));
 const sources = {
  product: 'https://lacasearia.com/en/products/blue-cheeses/blu-61',
@@ -51,7 +48,7 @@ const article = {
 };
 ---
 <BaseLayout {title} {description} {path} {image} {imageAlt} {businessHours} imageWidth={1600} imageHeight={1070} ogType="article" structuredData={[article]}>
- <nav class="breadcrumb shell" aria-label="Percorso di navigazione"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Blu ’61</span></nav>
+ <nav class="breadcrumb shell" aria-label="Percorso di navigazione"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a><span aria-hidden="true">/</span><span aria-current="page">Blu ’61</span></nav>
  <article>
   <header class="article-hero shell">
    <p class="eyebrow">Storie di affinamento · Il banco di ELENA</p>
@@ -61,15 +58,15 @@ const article = {
     <figcaption>Blu ’61®: la forma aperta e i cranberries in crosta. Foto: La Casearia Carpenedo.</figcaption>
    </figure>
    <p class="lead"><strong>Il Blu ’61® è un formaggio erborinato di latte vaccino pastorizzato della Casearia Carpenedo, affinato con Raboso Passito e cranberries in crosta.</strong> Nasce nell’esperienza veneta dell’affinamento e unisce una pasta morbida al carattere del vino e della frutta.</p>
-   <p class="article-meta">Redazione ELENA – Bottega dei Sapori Toscani · {datePublished ? 'Pubblicato il '+datePublished : 'Bozza editoriale, non pubblicata'} · Revisione <time datetime={dateModified}>19 novembre 2026</time></p>
+   <p class="article-meta">Redazione ELENA – Bottega dei Sapori Toscani · Pubblicato il <time datetime={datePublished}>{italianDate(datePublished)}</time> · Revisione <time datetime={dateModified}>{italianDate(dateModified)}</time></p>
   </header>
   <div class="article-body shell">
-   <p>Ci sono formaggi che invitano a cominciare dal coltello e altri che chiedono anche un racconto. Il Blu ’61 appartiene a entrambe le categorie: incuriosisce per il contrasto tra superficie scura e interno chiaro, poi offre una storia familiare che aiuta a comprenderne il nome. Per avvicinarlo non serve cercare un gusto estremo: è più interessante seguire come cambiano i rapporti tra pasta, erborinatura e rivestimento.</p>
-   <p>Questa guida distingue le informazioni dichiarate nelle schede dalle nostre proposte di degustazione. Per chi cerca il <strong>Blu ’61 a Firenze</strong>, raccoglie inoltre i riferimenti di ELENA, dove il formaggio è attualmente disponibile al banco.</p>
+   <p>Il primo incontro è con i colori: la crosta scura, i cranberries rossi e le venature blu nella pasta chiara. Poi arriva l’assaggio, dove il carattere erborinato incontra il vino e la frutta. Dietro questo contrasto c’è anche una dedica di Antonio Carpenedo alla moglie Giuseppina.</p>
+   <p>Al banco di ELENA puoi conoscere il <strong>Blu ’61 a Firenze</strong> e chiedere un consiglio per servirlo. Qui ne raccontiamo la storia e ti proponiamo qualche abbinamento, con i riferimenti alle schede del produttore.</p>
    <nav class="reading-guide" aria-label="Indice dell’articolo"><strong>In questa guida</strong><a href="#storia">La storia d’amore</a><a href="#affinamento">L’arte dell’affinamento</a><a href="#ingredienti">Latte, crosta e allergeni</a><a href="#degustazione">Degustazione e abbinamenti</a><a href="#firenze">Informazioni a Firenze</a><a href="#faq">Domande frequenti</a></nav>
 
    <h2 id="storia">Antonio e Giuseppina: una dedica per le nozze d’oro</h2>
-   <p>La storia non è una leggenda costruita attorno al nome. Nella pagina sul <a href={sources.method}>Metodo Carpenedo</a>, l’azienda racconta che nel 2011 Antonio dedicò il Blu ’61 alla moglie Giuseppina in occasione delle nozze d’oro. La <a href={sources.product}>scheda ufficiale del formaggio</a> ribadisce l’ispirazione dei cinquant’anni di matrimonio. Il riferimento al 1961 si comprende dunque come richiamo all’anno delle nozze, ricavato da questa cronologia.</p>
+   <p>Nella pagina sul <a href={sources.method}>Metodo Carpenedo</a>, l’azienda racconta che nel 2011 Antonio dedicò il Blu ’61 alla moglie Giuseppina in occasione delle nozze d’oro. La <a href={sources.product}>scheda ufficiale del formaggio</a> ribadisce l’ispirazione dei cinquant’anni di matrimonio. Il riferimento al 1961 si comprende dunque come richiamo all’anno delle nozze, ricavato da questa cronologia.</p>
    <p>È un’origine che suggerisce una lettura gastronomica, senza trasformarla in una prova tecnica: elementi diversi possono trovare un equilibrio mantenendo ciascuno la propria voce. Nel piatto, questa idea diventa un invito ad assaggiare con attenzione. Prima la pasta, poi una porzione con la superficie affinata e infine il piccolo contrasto del frutto: tre prospettive sullo stesso formaggio.</p>
 
    <h2 id="riconoscimenti">I riconoscimenti del Blu ’61</h2>
@@ -127,8 +124,8 @@ const article = {
    <aside class="source-note" aria-label="Fonti editoriali"><h2>Fonti e verifica</h2><p>Fonti consultate il 18 novembre 2026: <a href={sources.product}>Blu ’61, scheda ufficiale Carpenedo</a>; <a href={sources.method}>Metodo Carpenedo e dedica</a>; <a href={sources.company}>l’azienda</a>; <a href={sources.collection}>collezione Casoin</a>; <a href={sources.casoin}>scheda prodotto Casoin</a>; <a href={sources.sheet}>scheda tecnica Il Tagliere del 27 aprile 2021</a>. Suggerimenti di servizio e abbinamenti della redazione sono indicati come tali. Per il prodotto acquistato prevalgono etichetta e documentazione aggiornata.</p></aside>
    <section class="purchase-section" id="acquistare-blu61-firenze" aria-labelledby="purchase-title">
     <p class="eyebrow">Un assaggio da scoprire in bottega</p>
-    <h2 id="purchase-title">Dove acquistare il Blu ’61 a Firenze</h2>
-    <p>Il <strong>Blu ’61 della Casearia Carpenedo è disponibile presso PANIFICIO ELENA – Bottega dei Sapori Toscani</strong>, in Via Masaccio 16 Rosso/B, 50132 Firenze. Se cerchi dove comprare il Blu ’61 a Firenze, ti aspettiamo in bottega per conoscere questo erborinato e scegliere come portarlo a tavola.</p>
+    <h2 id="purchase-title">Organizza la tua visita in bottega</h2>
+    <p>Ti aspettiamo da <strong>PANIFICIO ELENA – Bottega dei Sapori Toscani</strong>, in Via Masaccio 16 Rosso/B, 50132 Firenze. Per conoscere i formati disponibili prima di passare, chiamaci: ti aiuteremo a scegliere la porzione adatta alla tua tavola.</p>
     <p>Tra i formaggi particolari da scoprire a Firenze, il suo incontro con Raboso Passito e cranberries offre un’occasione per avvicinarsi all’arte dell’affinamento. Vieni a trovarci: al banco potrai chiedere informazioni sul formaggio e trovare un accompagnamento adatto al tuo assaggio.</p>
     <address><strong>PANIFICIO ELENA – Bottega dei Sapori Toscani</strong><br />Via Masaccio 16 Rosso/B<br />50132 Firenze</address>
     <h3>Orari della bottega</h3>
