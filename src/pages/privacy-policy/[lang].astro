@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import LegalContent from '../../components/LegalContent.astro';
+import { privacyLanguages, privacyCopy } from '../../data/privacy';
+export function getStaticPaths(){return privacyLanguages.filter(lang=>lang!=='it').map(lang=>({params:{lang},props:{lang}}));}
+const {lang}=Astro.props;
+const t=privacyCopy[lang];
+---
+<BaseLayout lang={lang} title={`${t.privacy} | PANIFICIO ELENA`} description={t.intro}><LegalContent lang={lang} kind="privacy"/></BaseLayout>

@@ -1,0 +1,29 @@
+---
+import { privacyCopy, privacyLanguages, privacyNames, type PrivacyLanguage } from '../data/privacy';
+interface Props { lang: PrivacyLanguage; kind: 'privacy' | 'cookies'; }
+const {lang,kind}=Astro.props;
+const t=privacyCopy[lang];
+const slug=kind==='privacy'?'privacy-policy':'cookie-policy';
+const sections=kind==='privacy'?[0,1,2,3,4,5,6,7]:[6,7,2,3,4,5,0];
+---
+<article class="legal shell section privacy-legal" lang={lang}>
+ <h1>{kind==='privacy'?t.privacy:t.cookies}</h1>
+ <p>{t.updated}</p>
+ <nav aria-label="Language" class="legal-languages">{privacyLanguages.map((code,i)=><a href={`/${slug}/${code==='it'?'':code+'/'}`} lang={code} hreflang={code} aria-current={code===lang?'page':undefined}>{privacyNames[i]}</a>)}</nav>
+ {sections.map(i=><section><h2>{t.headings[i]}</h2><p>{t.paragraphs[i]}</p></section>)}
+ <p><a href="mailto:info@bottegadielena.it">info@bottegadielena.it</a> · <a href="mailto:elenasrls2024@pec.it">PEC</a></p>
+ <ul class="legal-sources">
+  <li><a href="https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9677876">Garante · Cookie · 10/06/2021</a></li>
+  <li><a href="https://www.garanteprivacy.it/">Garante per la protezione dei dati personali</a></li>
+  <li><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></li>
+  <li><a href="https://policies.google.com/privacy">Google · Privacy</a> · <a href="https://policies.google.com/technologies/cookies">Google · Cookies</a> · <a href="https://policies.google.com/privacy/frameworks">Google · Data transfer frameworks</a></li>
+  <li><a href="https://www.whatsapp.com/legal/privacy-policy-eea">WhatsApp · Privacy</a> · <a href="https://glovoapp.com/docs/en/legal/privacy/">Glovo · Privacy</a> · <a href="https://deliveroo.it/it/privacy">Deliveroo · Privacy</a></li>
+  <li><a href="https://www.whatsapp.com/legal/business-app-privacy-policy">WhatsApp Business App · Privacy</a> · <a href="https://www.whatsapp.com/legal/WhatsApp-Terms-for-WhatsApp-Business-App">WhatsApp Business App · Terms</a></li>
+  <li><a href="https://www.ovhcloud.com/it/terms-and-conditions/contracts/">OVHcloud · Contracts</a> · <a href="https://contract.eu.ovhapis.com/1.0/pdf/OVH_Data_Protection_Agreement-it.pdf">OVHcloud · Data Protection Agreement</a></li>
+  <li><a href="https://pec.aruba.it/documents/tc-files/it/93_informativaprivacyarubapec.pdf">Aruba PEC · Privacy</a> · <a href="https://www.pec.it/documents/tc-files/it/1_condizionifornituraservizipecetrustservices.pdf">Aruba PEC · Terms</a></li>
+ </ul>
+ <p><a href={`/${kind==='privacy'?'cookie-policy':'privacy-policy'}/${lang==='it'?'':lang+'/'}`}>{kind==='privacy'?t.cookies:t.privacy}</a></p>
+</article>
+<style>
+ .privacy-legal{max-width:58rem;overflow-wrap:anywhere}.privacy-legal p{font-size:1rem;line-height:1.8}.legal-languages{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin-block:1.5rem}.legal-languages a{padding:.5rem;min-height:44px}.legal-languages [aria-current=page]{font-weight:bold;text-decoration-thickness:3px}.legal-sources{padding-left:1.25rem}.legal-sources li{margin-block:.8rem}
+</style>

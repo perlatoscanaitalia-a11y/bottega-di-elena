@@ -1,26 +1,57 @@
-<dialog class="cookie-dialog" data-cookie-preferences aria-labelledby="cookie-preferences-title">
-  <div class="cookie-dialog-inner">
-    <p class="eyebrow">Preferenze cookie</p>
-    <h2 id="cookie-preferences-title">La tua privacy, senza scelte inutili</h2>
-    <p>Questo sito non usa cookie, strumenti statistici o di profilazione. Non è quindi necessario chiederti di accettare o rifiutare trattamenti facoltativi.</p>
-    <ul class="cookie-categories">
-      <li><span><strong>Necessari</strong><small>Funzionamento e sicurezza dell’hosting</small></span><strong>Attivi</strong></li>
-      <li><span><strong>Preferenze</strong><small>Non utilizzati</small></span><strong>Assenti</strong></li>
-      <li><span><strong>Statistiche</strong><small>Non utilizzati</small></span><strong>Assenti</strong></li>
-      <li><span><strong>Marketing</strong><small>Non utilizzati</small></span><strong>Assenti</strong></li>
-    </ul>
-    <p class="muted">Se i servizi del sito cambieranno, questo pannello e la Cookie Policy verranno aggiornati prima di attivare tecnologie non necessarie.</p>
-    <div class="cookie-dialog-actions"><a class="text-link" href="/cookie-policy/">Leggi la Cookie Policy</a><button class="button" type="button" data-cookie-preferences-close>Chiudi</button></div>
+---
+import { privacyCopy, privacyLanguages, privacyNames, type PrivacyLanguage } from '../data/privacy';
+import { bannerCopy } from '../data/privacy-banner';
+const lang = (Astro.url.pathname.split('/').find(x => privacyLanguages.includes(x as PrivacyLanguage)) ?? 'it') as PrivacyLanguage;
+const t = privacyCopy[lang];
+const suffix = lang === 'it' ? '' : `${lang}/`;
+---
+<dialog class="elena-privacy" data-cookie-preferences aria-labelledby="privacy-title" aria-describedby="privacy-intro" lang={lang}>
+ <div class="privacy-inner">
+  <button class="privacy-x" data-privacy-close aria-label={t.close} type="button">×</button>
+  <h2 id="privacy-title">{t.title}</h2>
+  <p id="privacy-intro">{bannerCopy[lang]}</p>
+  <p class="privacy-notice" data-privacy-notice>{t.notice}</p>
+  <section data-privacy-details hidden>
+   <p data-privacy-full-intro>{t.intro}</p>
+   <div data-privacy-categories>
+   <p><strong>{t.necessary}</strong><br/>{t.necessaryText}</p>
+   <label class="privacy-option"><input type="checkbox" data-privacy-maps/><span><strong>{t.maps}</strong><br/>{t.mapsText}</span></label>
+   <p>{t.memory}</p>
+   </div>
+  </section>
+  <div class="privacy-bottom">
+   <div class="privacy-resources">
+    <p class="privacy-policy-links"><a href={`/privacy-policy/${suffix}`} data-privacy-policy>{t.privacy}</a><a href={`/cookie-policy/${suffix}`} data-cookie-policy>{t.cookies}</a></p>
+    <details class="privacy-language-picker">
+     <summary aria-label="Language"><span aria-hidden="true">◎</span> <span data-privacy-current-language>{privacyNames[privacyLanguages.indexOf(lang)]}</span></summary>
+     <nav class="privacy-languages" aria-label="Language">{privacyLanguages.map((l,i)=><button type="button" data-privacy-language={l} aria-pressed={lang===l}>{privacyNames[i]}</button>)}</nav>
+    </details>
+   </div>
+  <div class="privacy-actions">
+   <button type="button" data-privacy-accept>{t.accept}</button>
+   <button type="button" data-privacy-reject>{t.reject}</button>
+   <button type="button" data-privacy-customize>{t.customize}</button>
+   <button type="button" data-privacy-save hidden>{t.save}</button>
+   <button type="button" data-privacy-revoke hidden>{t.revoke}</button>
   </div>
+  </div>
+ </div>
 </dialog>
-
-<script is:inline>
-  const dialog = document.querySelector('[data-cookie-preferences]');
-  const openButtons = document.querySelectorAll('[data-cookie-preferences-open]');
-  const closeButton = document.querySelector('[data-cookie-preferences-close]');
-  openButtons.forEach((button) => button.addEventListener('click', () => dialog?.showModal()));
-  closeButton?.addEventListener('click', () => dialog?.close());
-  dialog?.addEventListener('click', (event) => {
-    if (event.target === dialog) dialog.close();
-  });
-</script>
+<p class="privacy-announcement" role="status" data-privacy-status></p>
+<script>import '../scripts/privacy';</script>
+<style is:global>
+ .elena-privacy{position:fixed;inset:auto 1.25rem 1.25rem;margin:0 auto;width:min(68rem,calc(100% - 2.5rem));max-height:calc(100dvh - 2.5rem);box-sizing:border-box;overflow:auto;border:1px solid #ccb47d;border-top:2px solid #b18b43;border-radius:.8rem;background:#fffdf8;color:#3c2229;box-shadow:0 4px 24px #2508141c;padding:0;z-index:2147483000;font:400 1rem/1.5 system-ui,sans-serif;text-align:left}
+ .elena-privacy[open]{display:block}.elena-privacy::backdrop{background:transparent}.elena-privacy [hidden]{display:none!important}
+ .elena-privacy .privacy-notice{font-size:.875rem;color:#6b5559;line-height:1.45;margin-bottom:.55rem}
+ .privacy-inner{padding:1.15rem 1.4rem}.elena-privacy h2{font:600 1.4rem/1.2 Georgia,serif;color:#681d35;margin:0 2.75rem .5rem 0}.elena-privacy p{margin:0 0 .75rem;font-size:1rem;line-height:1.5}.elena-privacy #privacy-intro{padding-right:1.5rem;max-width:62rem}.elena-privacy a{color:#681d35;text-decoration:underline;text-underline-offset:.2em}
+ .elena-privacy button{font:600 .9375rem/1.35 system-ui,sans-serif;min-height:44px;cursor:pointer}.privacy-x{position:absolute;right:.6rem;top:.4rem;width:44px;border:0;border-radius:.4rem;background:transparent;color:#681d35;font-size:1.5rem!important}.privacy-x:hover{background:#f3ebe2}
+ .privacy-bottom{display:flex;align-items:center;justify-content:space-between;gap:.5rem 1.5rem}.privacy-resources{display:flex;align-items:center;flex-wrap:wrap;gap:0 1rem}.elena-privacy .privacy-policy-links{display:flex;flex-wrap:wrap;gap:0 .9rem;margin:0;font-size:.875rem}.privacy-policy-links a{display:inline-flex;align-items:center;min-height:44px}
+ .privacy-actions{display:flex;flex-wrap:wrap;gap:.5rem;flex:0 0 32rem}.privacy-actions button{flex:1 1 8rem;border:1px solid #a77e38;border-radius:.4rem;padding:.65rem .75rem;background:#681d35;color:#fffdf8;text-align:center}.privacy-actions button:hover{background:#4e1528}
+ .privacy-language-picker{position:relative;border:0!important;padding:0!important;margin:0!important}.privacy-language-picker summary{font:400 .875rem/1.4 system-ui,sans-serif;color:#6b5559;cursor:pointer;min-height:44px;display:flex;align-items:center;gap:.35rem;padding:0 .25rem}.privacy-language-picker summary::after{content:'⌄';margin-left:.3rem}.privacy-language-picker summary::marker{content:''}.privacy-language-picker summary::-webkit-details-marker{display:none}
+ .privacy-languages{display:flex;flex-wrap:wrap;gap:.25rem;padding:.25rem 0 .5rem}.privacy-languages button{padding:.4rem .6rem;background:transparent;border:1px solid #d6c9ba;color:#4c2031;border-radius:.3rem;font-size:.875rem}.privacy-languages button[aria-pressed=true]{text-decoration:underline;text-underline-offset:.2em}
+ .privacy-option{display:flex;align-items:flex-start;gap:.8rem;margin:1rem 0;padding:1rem;border:1px solid #b6a298;border-radius:.5rem}.privacy-option input{width:1.4rem;height:1.4rem;margin:.2rem 0;accent-color:#681d35;flex-shrink:0}
+ .elena-privacy :focus-visible{outline:3px solid #9b6e20;outline-offset:3px}.privacy-announcement{position:fixed;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .privacy-map-placeholder{display:grid;place-content:center;gap:1rem;text-align:center;min-height:350px;padding:2rem;background:#fffaf1;color:#4c2031;font-size:1rem}.privacy-map-placeholder[hidden]{display:none}.privacy-map-placeholder button{font:inherit;padding:.8rem;border:1px solid #bf994b;border-radius:.5rem;background:#681d35;color:white;min-height:44px;cursor:pointer}
+ @media(max-width:900px){.privacy-bottom{flex-direction:column;align-items:stretch}.privacy-actions{flex:auto;order:-1}.privacy-resources{justify-content:space-between}}
+ @media(max-width:540px){.elena-privacy{inset:auto .5rem max(.5rem,env(safe-area-inset-bottom));width:calc(100% - 1rem);max-height:calc(100dvh - 1rem)}.privacy-inner{padding:1rem}.elena-privacy h2{font-size:1.3rem}.elena-privacy #privacy-intro{padding-right:0}.privacy-actions{gap:.4rem}.privacy-actions button{flex:1 1 0;min-width:0;padding:.65rem .35rem;font-size:.875rem;min-height:48px}.privacy-resources{gap:0 .5rem}.elena-privacy .privacy-policy-links{gap:0 .65rem}.privacy-option{padding:.75rem}.privacy-language-picker[open]{flex-basis:100%}}
+</style>

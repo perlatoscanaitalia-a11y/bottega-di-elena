@@ -1,0 +1,19 @@
+---
+import { privacyCopy, privacyLanguages, type PrivacyLanguage } from '../data/privacy';
+const code = Astro.url.pathname.split('/').filter(Boolean).find(x => privacyLanguages.includes(x as PrivacyLanguage)) as PrivacyLanguage | undefined;
+const lang = code ?? 'it';
+const t = privacyCopy[lang];
+const suffix = lang === 'it' ? '' : `${lang}/`;
+---
+<nav class="privacy-links" aria-label={t.title} lang={lang}>
+ <a href={`/privacy-policy/${suffix}`}>{t.privacy}</a>
+ <a href={`/cookie-policy/${suffix}`}>{t.cookies}</a>
+ <button type="button" data-cookie-preferences-open>{t.preferences}</button>
+ <noscript><a href={`/cookie-policy/${suffix}`}>{t.blocked}</a></noscript>
+</nav>
+<style>
+ .privacy-links{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.5rem 1.25rem;padding:1.25rem;font:inherit;font-size:1rem;line-height:1.5}
+ .privacy-links a,.privacy-links button{color:inherit;text-decoration:underline;text-underline-offset:.2em;overflow-wrap:anywhere}
+ .privacy-links button{font:inherit;background:none;border:0;cursor:pointer;padding:.5rem;min-height:44px}
+ .privacy-links :focus-visible{outline:3px solid #bf994b;outline-offset:3px}
+</style>
