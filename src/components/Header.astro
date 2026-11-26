@@ -4,8 +4,9 @@ import { site } from '../data/site';
 <header class="site-header">
   <div class="shell header-inner">
     <a class="brand" href="/" aria-label="PANIFICIO ELENA – Bottega dei Sapori Toscani, home">
-      <span class="brand-mark">E</span><span><strong>PANIFICIO ELENA</strong><small>Bottega dei Sapori Toscani · Firenze</small></span>
+      <img class="original-logo" src="/favicon-512x512.png" alt="Panificio Elena — Bottega dei Sapori Toscani" width="64" height="64" /><span><strong>PANIFICIO ELENA</strong><small>Bottega dei Sapori Toscani</small></span>
     </a>
+    <a class="button menu-direct" href="/menu/it/">Menù schiacciate</a>
     <nav class="desktop-nav" aria-label="Navigazione principale">
       <div class="nav-links">
         {site.nav.map((item) => <a href={item.href} aria-current={Astro.url.pathname === item.href ? 'page' : undefined}>{item.label}</a>)}
@@ -13,7 +14,7 @@ import { site } from '../data/site';
     </nav>
     <nav class="mobile-nav" aria-label="Navigazione principale">
       <details class="nav-menu">
-        <summary>Menu</summary>
+        <summary>Esplora il sito</summary>
         <div class="nav-links">
           {site.nav.map((item) => <a href={item.href} aria-current={Astro.url.pathname === item.href ? 'page' : undefined}>{item.label}</a>)}
         </div>
@@ -24,10 +25,13 @@ import { site } from '../data/site';
 </header>
 
 <style>
-  .desktop-nav{display:none}
-  .mobile-nav summary{display:list-item}
-  .mobile-nav .nav-links{position:absolute;display:grid;padding:1rem;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--paper)}
-  .desktop-nav .nav-links a{white-space:nowrap}
-  @media(min-width:1440px){.desktop-nav{display:block}.mobile-nav{display:none}}
+.header-inner{flex-wrap:wrap;padding-block:.5rem;gap:.5rem 1rem}.brand{min-width:0}.brand small{letter-spacing:.02em}.menu-direct{white-space:nowrap;min-height:48px}.mobile-nav{margin-left:auto}.mobile-nav .nav-menu summary{display:list-item!important}.mobile-nav .nav-links{max-height:70dvh;overflow:auto}
+@media(max-width:650px){.brand{flex:1}.brand strong{font-size:.95rem}.brand small{font-size:.65rem}.original-logo{width:44px!important;height:44px!important}.menu-direct{order:3;flex-basis:100%;width:100%;padding:.65rem 1rem}.mobile-nav summary{font-size:.875rem}.mobile-nav .nav-links{top:100%;left:1rem;right:1rem}.header-inner{min-height:0!important}}
+@media(min-width:1100px){.brand{flex:1}.desktop-nav{order:3;flex-basis:100%!important}.desktop-nav .nav-links{justify-content:center!important}.menu-direct{margin-left:auto}}
+.original-logo{width:64px;height:64px;object-fit:contain;display:block}
+.desktop-nav,.desktop-call{display:none}.mobile-nav summary{display:list-item;padding:.7rem;cursor:pointer}
+.mobile-nav .nav-links{position:absolute;top:80px;left:1rem;right:1rem;display:grid;grid-template-columns:1fr 1fr;padding:.6rem;border:1px solid var(--line);background:var(--paper);box-shadow:var(--shadow)}
+.mobile-nav details:not([open]) .nav-links{display:none}.mobile-nav .nav-links a{min-height:44px;display:flex;align-items:center}
+@media(min-width:1100px){.desktop-nav{display:block;flex:1}.mobile-nav{display:none}.desktop-nav .nav-links{position:static;display:flex;flex-wrap:nowrap;justify-content:flex-end;gap:0;padding:0;border:0;box-shadow:none;background:none}.desktop-nav .nav-links a{white-space:nowrap;font-size:.875rem;padding:.65rem .45rem}.original-logo{width:64px;height:64px}}
+@media(max-width:650px){.mobile-nav .nav-links{top:100%}}
 </style>
-

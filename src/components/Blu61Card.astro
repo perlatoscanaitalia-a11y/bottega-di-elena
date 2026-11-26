@@ -1,7 +1,7 @@
 ---
 interface Props { compact?: boolean; }
 const { compact = false } = Astro.props;
-const articleUrl = 'https://bottegadielena.it/blog/blu-61-formaggio-carpenedo-firenze/';
+const articleUrl = '/blog/blu-61-formaggio-carpenedo-firenze/';
 ---
 <article class:list={['blu61-card', { 'blu61-card-compact': compact }]} data-blu61-card>
   <a class="blu61-photo" href={articleUrl} aria-label="Scopri la storia del Blu ’61 Carpenedo">

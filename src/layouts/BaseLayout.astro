@@ -1,5 +1,6 @@
 ﻿---
 import '../styles/global.css';
+import '../styles/refinement.css';
 import Favicon from '../components/Favicon.astro';
 import { site } from '../data/site';
 import Header from '../components/Header.astro';
@@ -7,6 +8,7 @@ import Footer from '../components/Footer.astro';
 import CookiePreferences from '../components/CookiePreferences.astro';
 interface Props {
   lang?: string;
+  ogLocale?: string;
   title: string;
   description: string;
   path?: string;
@@ -23,6 +25,7 @@ interface Props {
 }
 const {
   lang = 'it',
+  ogLocale = 'it_IT',
   title,
   description,
   path = Astro.url.pathname,
@@ -53,10 +56,11 @@ const businessSchema = { ...schema, ...(businessImage ? { image: new URL(busines
     <meta name="description" content={description} />
     <meta name="robots" content={robots} />
     <link rel="canonical" href={canonical} />
+    <slot name="head" />
     {preloadImage && socialImage && <link rel="preload" as="image" href={socialImage} fetchpriority="high" />}
     <Favicon />
     <meta property="og:type" content={ogType} />
-    <meta property="og:locale" content="it_IT" />
+    <meta property="og:locale" content={ogLocale} />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />

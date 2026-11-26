@@ -1,0 +1,7 @@
+---
+import TruffleArticle from '../../../components/TruffleArticle.astro';
+import {truffleLanguages,type TruffleLanguage} from '../../../data/tartufo-config';
+export function getStaticPaths(){return truffleLanguages.filter(lang=>lang!=='it').map(lang=>({params:{lang},props:{lang}}));}
+const {lang}=Astro.props as {lang:TruffleLanguage};
+---
+<TruffleArticle {lang}/>

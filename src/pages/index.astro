@@ -1,4 +1,5 @@
 ﻿---
+import TruffleArticleCard from '../components/TruffleArticleCard.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Hero from '../components/Hero.astro';
 import ElenaCta from '../components/ElenaCta.astro';
@@ -26,12 +27,13 @@ const homeSchema = {
 <BaseLayout title="Schiacciate e gastronomia a Firenze | PANIFICIO ELENA" description="Schiacciate artigianali, pane, salumi e formaggi toscani da PANIFICIO ELENA. Ti aspettiamo in Via Masaccio 16 Rosso/B, zona Campo di Marte a Firenze." image={homeImage} imageAlt={homeImageAlt} imageWidth={1201} imageHeight={1309} businessImage={homeImage} preloadImage structuredData={homeSchema}>
   <div class="home-hero">
   <Hero eyebrow="Cose buone, scelte per il loro sapore" title="Schiacciate e gastronomia a Firenze" text="Schiacciate toscane e panini artigianali, pane del Forno Coverciano, salumi e formaggi scelti al banco. Ti aspettiamo in Via Masaccio 16 Rosso/B, zona Campo di Marte, con frutta e verdura di stagione e vini sfusi." image={homeImage} imageAlt={homeImageAlt} imageWidth={1201} imageHeight={1309}>
-    <div slot="actions" class="hero-actions"><a class="button" href="/dove-siamo/">Vieni a trovarci</a><a class="button" href="/menu/">Sfoglia il menù</a><a class="text-link" href="/prodotti/">Scopri i prodotti <span aria-hidden="true">→</span></a></div>
+    <div slot="actions" class="hero-actions"><a class="button" href="/menu/it/">Sfoglia il menù delle schiacciate</a><a class="text-link" href="/dove-siamo/">Vieni a trovarci</a><a class="text-link" href="/prodotti/">Scopri i prodotti <span aria-hidden="true">→</span></a></div>
   </Hero>
   </div>
+  <section class="shell section" aria-label="Dal Blog: tartufo nero estivo"><p class="eyebrow">Dal blog · 26 novembre 2026</p><TruffleArticleCard /><p>Cinque ricette, consigli d’uso e informazioni sulle scaglie disponibili in bottega.</p></section>
   <section class="shell home-blu61" aria-label="Dal blog: la storia del Blu ’61"><Blu61Card compact /></section>
   <section class="intro-band"><div class="shell band-grid"><p class="quote">“La frutta bella si trova facilmente. Quella buona un po’ meno.”</p><p>Seguiamo stagioni e disponibilità. Quando possibile scegliamo verdure locali, spesso direttamente da contadini, senza promettere ciò che la natura non può mantenere.</p></div></section>
-  <section class="specialties-preview section shell">
+  <section class="specialties-preview section shell" id="specialita">
     <div class="section-heading"><div><p class="eyebrow">Specialità al banco</p><h2>Premiati. Scelti da PANIFICIO ELENA.</h2></div><p>Ci sono prodotti buoni. E poi ci sono quelli che si fanno ricordare. Li abbiamo scelti per il gusto, e qualcuno se n’è accorto anche prima di noi.</p></div>
     <div class="specialty-grid">{selectedSpecialties.map((product) => <SpecialtyCard product={product} />)}</div>
     <p class="section-link"><a class="button" href="/specialita-scelte/">Tutte le specialità scelte</a></p>

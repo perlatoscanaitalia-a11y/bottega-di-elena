@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import {site} from '../data/site';
+import {truffleCopy} from '../data/tartufo';
+import {trufflePromotion as promo,truffleLanguages,truffleLanguageNames,trufflePath,truffleRecipeMeta,type TruffleLanguage} from '../data/tartufo-config';
+import '../styles/tartufo.css';
+interface Props {lang:TruffleLanguage;}
+const {lang}=Astro.props;
+const t=truffleCopy[lang],path=trufflePath(lang),canonical=new URL(path,site.url).href;
+const image='/images/tartufo/spaghetti-1536.webp';
+const srcset=(name:string)=>[480,800,1200,1536].map(w=>`/images/tartufo/${name}-${w}.webp ${w}w`).join(', ');
+const whatsapp=`https://wa.me/${promo.whatsappNumber}?text=${encodeURIComponent(t.promo.message)}`;
+const sources=[
+ {name:'Regione Emilia-Romagna · Tuber aestivum',url:'https://agricoltura.regione.emilia-romagna.it/tartufi/conoscere-il-tartufo/tuber-aestivum-vittad-tuber-uncinatum-chatin'},
+ {name:'EFSA · Safe2Eat',url:'https://www.efsa.europa.eu/it/safe2eat/food-poisoning'},
+];
+const recipes=t.recipes.map((r,i)=>({...r,...truffleRecipeMeta[i]}));
+const graph={ '@context':'https://schema.org','@graph':[
+ {'@type':'BlogPosting','@id':canonical+'#article',headline:t.headline,description:t.description,inLanguage:t.locale,dateModified:'2026-11-26',image:new URL(image,site.url).href,mainEntityOfPage:canonical,author:{'@type':'Organization',name:t.labels.author},publisher:{'@id':site.url+'/#attivita'},hasPart:recipes.map(r=>({'@id':canonical+'#'+r.id})),citation:sources.map(s=>s.url)},
+ {'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:site.url+'/'},{'@type':'ListItem',position:2,name:t.labels.blog,item:site.url+'/blog/'},{'@type':'ListItem',position:3,name:t.headline,item:canonical}]},
+ ...recipes.map(r=>({'@type':'Recipe','@id':canonical+'#'+r.id,name:r.title,description:r.description,inLanguage:t.locale,image:[new URL(`/images/tartufo/${r.id}-1536.webp`,site.url).href],author:{'@type':'Organization',name:t.labels.author},recipeYield:'2',prepTime:`PT${r.prep}M`,cookTime:`PT${r.cook}M`,totalTime:`PT${r.prep+r.cook}M`,recipeCuisine:'Italian',recipeIngredient:r.ingredients,recipeInstructions:r.steps.map((text,i)=>({'@type':'HowToStep',position:i+1,text,url:canonical+'#'+r.id+'-step-'+(i+1)}))})),
+ {'@type':'FAQPage',mainEntity:t.faqs.map(([question,answer])=>({'@type':'Question',name:question,acceptedAnswer:{'@type':'Answer',text:answer}}))}
+]};
+---
+<BaseLayout lang={t.locale} ogLocale={t.ogLocale} title={t.title} description={t.description} {path} {image} imageAlt={t.recipes[0].title} imageWidth={1536} imageHeight={1024} ogType="article" structuredData={graph}>
+ <Fragment slot="head">
+  {truffleLanguages.map(code=><link rel="alternate" hreflang={code==='zh'?'zh-Hans':code} href={new URL(trufflePath(code),site.url)}/>)}
+  <link rel="alternate" hreflang="x-default" href={new URL(trufflePath('it'),site.url)}/>
+ </Fragment>
+ <article class="truffle-article" lang={t.locale}>
+  <div class="shell truffle-topline"><nav class="truffle-breadcrumb" aria-label={t.labels.contents}><a href="/">Home</a><span>/</span><a href="/blog/">{t.labels.blog}</a></nav><nav class="truffle-languages" aria-label={t.labels.language}>{truffleLanguages.map((code,i)=><a href={trufflePath(code)} hreflang={code==='zh'?'zh-Hans':code} lang={code} aria-current={lang===code?'page':undefined}>{truffleLanguageNames[i]}</a>)}</nav></div>
+  <header class="shell truffle-hero">
+   <div><p class="eyebrow">{t.eyebrow}</p><h1>{t.headline}</h1><p class="lead">{t.lead}</p><a class="truffle-jump" href="#ricette">{t.labels.recipes}</a><p class="truffle-byline">{t.labels.author}</p></div>
+   <figure><img src={image} srcset={srcset('spaghetti')} sizes="(min-width: 980px) 48vw, 100vw" width="1536" height="1024" alt={t.recipes[0].title} fetchpriority="high" decoding="async"/><figcaption>{t.labels.photo}</figcaption></figure>
+  </header>
+  <div class="shell truffle-body">
+   <section class="truffle-intro">{t.intro.map(p=><p>{p}</p>)}</section>
+   {promo.enabled&&<aside class="truffle-promo" data-truffle-promo data-promo-end={promo.endsAt} hidden aria-labelledby="truffle-promo-title">
+    <div><p class="truffle-promo-eyebrow">{t.promo.eyebrow}</p><h2 id="truffle-promo-title">{t.promo.title}</h2><p>{t.promo.text}</p><p class="truffle-stock">{t.promo.stock}</p></div>
+    <div class="truffle-promo-action"><p><strong>{promo.price} €</strong><span>{t.promo.unit}</span></p><a href={whatsapp} data-truffle-reserve target="_blank" rel="noopener noreferrer">{t.promo.cta}</a></div>
+   </aside>}
+   <section class="truffle-explainer"><div><p class="eyebrow">Tuber aestivum</p><h2>{t.whatTitle}</h2>{t.what.map(p=><p>{p}</p>)}</div><div class="truffle-tip-panel"><h2>{t.tipsTitle}</h2>{t.tips.map(([heading,text])=><div><h3>{heading}</h3><p>{text}</p></div>)}</div></section>
+   <section id="ricette" class="truffle-recipe-intro"><p class="eyebrow">{t.labels.permanent}</p><h2>{t.recipesTitle}</h2><p>{t.recipeIntro}</p><nav class="truffle-recipe-nav" aria-label={t.labels.recipes}>{recipes.map(r=><a href={'#'+r.id}>{r.title}</a>)}</nav></section>
+   {recipes.map(r=><section class="truffle-recipe" id={r.id} aria-labelledby={r.id+'-title'}>
+    <div class="truffle-recipe-header"><figure><img src={`/images/tartufo/${r.id}-1200.webp`} srcset={srcset(r.id)} sizes="(min-width: 980px) 44vw, 100vw" width="1536" height="1024" alt={r.title} loading="lazy" decoding="async"/><figcaption>{t.labels.photo}</figcaption></figure><div><h2 id={r.id+'-title'}>{r.title}</h2><p>{r.description}</p><ul class="truffle-meta"><li>{t.labels.servings}</li><li>{t.labels.prep}: {r.prep} {t.labels.minutes}</li><li>{r.cook?`${t.labels.cook}: ${r.cook} ${t.labels.minutes}`:t.labels.noCook}</li></ul></div></div>
+    <div class="truffle-recipe-details"><div class="truffle-ingredients"><h3>{t.labels.ingredients}</h3><ul>{r.ingredients.map(item=><li>{item}</li>)}</ul><p class="truffle-allergens"><strong>{t.labels.allergens}:</strong> {r.allergens}</p></div><div class="truffle-method"><h3>{t.labels.method}</h3><ol>{r.steps.map((step,i)=><li id={r.id+'-step-'+(i+1)}>{step}</li>)}</ol><p class="truffle-cook-tip"><strong>{t.labels.tip}.</strong> {r.tip}</p><a class="truffle-back" href="#ricette">{t.labels.back}</a></div></div>
+   </section>)}
+   <section class="truffle-storage"><div><h2>{t.storageTitle}</h2><p>{t.storage}</p></div><div><h2>{t.safetyTitle}</h2><p>{t.safety}</p></div></section>
+   <section class="truffle-faq"><h2>{t.faqTitle}</h2>{t.faqs.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}</section>
+   <section class="truffle-visit"><p class="eyebrow">PANIFICIO ELENA · Firenze</p><h2>{t.labels.contact}</h2><p>Via Masaccio 16 Rosso/B · 50132 Firenze</p><a class="button" href="/dove-siamo/">{t.labels.visit}</a></section>
+   <section class="truffle-sources"><h2>{t.labels.sources}</h2><p>{t.editorial}</p><ul>{sources.map(s=><li><a href={s.url}>{s.name}</a></li>)}</ul></section>
+  </div>
+ </article>
+</BaseLayout>
+<script>
+ const nodes=document.querySelectorAll<HTMLElement>('[data-truffle-promo]');
+ nodes.forEach(node=>{
+  const end=Date.parse(node.dataset.promoEnd||'');
+  const check=()=>{const remaining=end-Date.now();if(!Number.isFinite(end)||remaining<=0){node.remove();return;}node.hidden=false;setTimeout(check,Math.min(remaining+20,2147480000));};
+  check();
+ });
+</script>

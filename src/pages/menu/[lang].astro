@@ -1,4 +1,5 @@
 ---
+import FavolaQuality from '../../components/FavolaQuality.astro';
 import MenuLayout from '../../layouts/MenuLayout.astro';
 import MenuLanguages from '../../components/MenuLanguages.astro';
 import catalogo from '../../data/menu-digitale/catalogo.json';
@@ -40,6 +41,7 @@ const schema = {'@context':'https://schema.org','@type':'Menu','@id':site.url+`/
     <div id="catalogo" class="shell catalogo">
       {categories.map((category,index)=><section id={category.id} class="menu-category" aria-labelledby={`heading-${category.id}`}>
         <div class="category-heading"><span class="category-number">{String(index+1).padStart(2,'0')}</span><h2 id={`heading-${category.id}`}>{categoryNames[category.id][lang]}</h2><span class="category-count">{String(category.products.length).padStart(2,'0')}</span></div>
+        {category.id === 'le-mortadelle-d-eccellenza' && <FavolaQuality lang={lang} />}
         <div class="product-grid">{category.products.map((product,i)=><article class="menu-product" id={product.id}>
           <h3 class="product-title">{product.name} {verifiedDietFor(product.id) && <MenuDietBadge diet={verifiedDietFor(product.id)!} lang={lang}/>}</h3>
           <div class="product-photo">
