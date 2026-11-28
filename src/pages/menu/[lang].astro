@@ -40,6 +40,7 @@ const schema = {'@context':'https://schema.org','@type':'Menu','@id':site.url+`/
     </div></div>
     <div id="catalogo" class="shell catalogo">
       {categories.map((category,index)=><section id={category.id} class="menu-category" aria-labelledby={`heading-${category.id}`}>
+        {category.id === 'le-speciali' && <><span id="le-vegetariane" aria-hidden="true"></span><span id="heading-le-vegetariane" aria-hidden="true"></span></>}
         <div class="category-heading"><span class="category-number">{String(index+1).padStart(2,'0')}</span><h2 id={`heading-${category.id}`}>{categoryNames[category.id][lang]}</h2><span class="category-count">{String(category.products.length).padStart(2,'0')}</span></div>
         {category.id === 'le-mortadelle-d-eccellenza' && <FavolaQuality lang={lang} />}
         <div class="product-grid">{category.products.map((product,i)=><article class="menu-product" id={product.id}>

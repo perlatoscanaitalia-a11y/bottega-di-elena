@@ -1,0 +1,14 @@
+{
+  "id": "la-boscaiola",
+  "name": "La Boscaiola",
+  "image": "/images/menu-digitale/la-boscaiola.webp",
+  "description": {
+    "it": "Prosciutto cotto Gran Biscotto, stracciatella, funghi trifolati con porcini, rucola. Schiacciata del Forno Coverciano.",
+    "en": "Gran Biscotto cooked ham, Stracciatella cheese, Sautéed mushrooms with porcini, Rocket. Schiacciata from Forno Coverciano.",
+    "de": "Gran Biscotto Kochschinken, Stracciatella, Gebratene Pilze mit Steinpilzen, Rucola. Schiacciata vom Forno Coverciano.",
+    "fr": "Jambon cuit Gran Biscotto, Stracciatella, Champignons sautés avec des cèpes, Roquette. Schiacciata du Forno Coverciano.",
+    "es": "Jamón cocido Gran Biscotto, Stracciatella, Setas salteadas con porcini, Rúcula. Schiacciata de Forno Coverciano.",
+    "zh": "Gran Biscotto 熟火腿、Stracciatella 奶油奶酪丝、含牛肝菌的香炒蘑菇、芝麻菜。Forno Coverciano 的 Schiacciata 意式扁面包。",
+    "ja": "Gran Biscotto の加熱ハム、ストラッチャテッラ、ポルチーニ入りきのこのソテー、ルッコラ。Forno Coverciano のスキアッチャータ。"
+  }
+}

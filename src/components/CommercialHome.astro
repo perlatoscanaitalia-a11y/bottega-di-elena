@@ -1,0 +1,27 @@
+---
+import catalogo from '../data/menu-digitale/catalogo.json';
+import boscaiola from '../data/home-boscaiola.json';
+import { site } from '../data/site';
+import LoyaltyOffer from './LoyaltyOffer.astro';
+const priority=['le-toscane','le-speciali','le-mortadelle-d-eccellenza','pastrami'];
+const homeCategories=[...priority.map(id=>catalogo.find(c=>c.id===id)!),...catalogo.filter(c=>!priority.includes(c.id))];
+const products=catalogo.flatMap(c=>c.products);
+const stars=['la-tartufina-lilly','la-favola-miglior-mortadella-d-italia','pastrami-cheddar-melt'].map(id=>products.find(p=>p.id===id)!);
+const photo=(s:string)=>s.replace(/\.[^.]+$/, '-optimized.webp');
+---
+<section class="lunch-hero shell">
+ <div class="lunch-copy"><p class="eyebrow">PANIFICIO ELENA · FIRENZE</p><h1>La pausa pranzo è troppo corta per <em>mangiare male!</em></h1><p class="lunch-subtitle">Schiacciate artigianali, ingredienti selezionati e autentici sapori toscani.</p><a class="button lunch-button" href="/menu/it/">SCEGLI LA TUA SCHIACCIATA</a><p class="queue-note">PRENOTA ONLINE E SALTA LA CODA!</p><a class="lunch-address" href="/dove-siamo/">{site.address.street} · Firenze</a></div>
+ <div class="lunch-photo"><img src={photo(stars[1].image)} alt={stars[1].name} width="1000" height="750" fetchpriority="high"/><span class="photo-caption">La Favola · Il gusto di una pausa fatta bene</span></div>
+</section>
+<section class="shell lunch-section" id="scegli"><div class="lunch-heading"><div><p class="eyebrow">Il menù della bottega</p><h2>Scegli la tua schiacciata</h2></div><a href="/menu/it/">Sfoglia tutto il menù</a></div><div class="lunch-categories">{homeCategories.map(c=><a class:list={["lunch-category", {"category-bread": c.id === "pane"}]} href={'/menu/it/#'+c.id}><div class="image-wrap"><img src={c.id === "pane" ? c.products[0].image : photo(c.products[0].image)} alt={c.products[0].name} width="1000" height="750" loading="lazy"/></div><h3>{c.name}</h3></a>)}</div></section>
+<section class="star-band"><div class="shell lunch-section"><div class="lunch-heading"><div><p class="eyebrow">Quattro incontri da ricordare</p><h2>Le nostre protagoniste</h2></div><p>La tua prossima pausa preferita.</p></div><div class="lunch-stars">{[...stars,boscaiola].map(p=><article class="lunch-star"><a href={'/menu/it/#'+p.id}><div class="image-wrap"><img src={photo(p.image)} alt={p.name} width="1000" height="750" loading="lazy"/></div><h3>{p.id==='la-favola-miglior-mortadella-d-italia'?'La Favola':p.name}</h3></a>{p.id==='pastrami-cheddar-melt'&&<strong class="pastrami-label">Pastrami di vitello</strong>}<p>{p.description.it}</p>{p.id==='la-boscaiola'&&<small>Scopri le specialità e chiedici la disponibilità.</small>}</article>)}</div></div></section>
+<LoyaltyOffer />
+<section class="shell shop-strip"><img src="/images/banco-elena-ottimizzato.webp" alt="Il banco reale del Panificio Elena" width="1201" height="1309" loading="lazy"/><div><p class="eyebrow">Una bottega, tante cose buone</p><h2>Sapori scelti con cura.<br/>Ogni giorno, al banco.</h2><p>Salumi, formaggi e prodotti d’eccellenza: scopri le specialità, i loro produttori e le storie che le rendono uniche.</p><a class="button" href="/prodotti/">Esplora i nostri prodotti</a></div></section>
+<nav class="lunch-mobile-bar" aria-label="Ordina la tua pausa"><a href="/menu/it/">Menù schiacciate</a><a href="/menu/it/#catalogo">Prenota online</a></nav>
+<script>
+const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduced && 'IntersectionObserver' in window){
+ const observer=new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting){entry.target.classList.remove('lunch-pending');entry.target.classList.add('lunch-visible');observer.unobserve(entry.target)}},{threshold:0.08});
+ document.querySelectorAll('.lunch-category,.lunch-star,.shop-strip').forEach(el=>{el.classList.add('lunch-pending');observer.observe(el)});
+}
+</script>

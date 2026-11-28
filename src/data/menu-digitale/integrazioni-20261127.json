@@ -1,0 +1,382 @@
+{
+  "la-boscaiola": {
+    "keys": [
+      "cotto",
+      "stracciatella",
+      "mixed-mushrooms-with-porcini",
+      "rocket",
+      "bread"
+    ],
+    "labels": {
+      "it": [
+        "Prosciutto cotto Gran Biscotto",
+        "Stracciatella",
+        "Funghi trifolati con porcini",
+        "Rucola",
+        "Schiacciata del Forno Coverciano"
+      ],
+      "en": [
+        "Gran Biscotto cooked ham",
+        "Stracciatella cheese",
+        "Sautéed mushrooms with porcini",
+        "Rocket",
+        "Schiacciata from Forno Coverciano"
+      ],
+      "de": [
+        "Gran Biscotto Kochschinken",
+        "Stracciatella",
+        "Gebratene Pilze mit Steinpilzen",
+        "Rucola",
+        "Schiacciata vom Forno Coverciano"
+      ],
+      "fr": [
+        "Jambon cuit Gran Biscotto",
+        "Stracciatella",
+        "Champignons sautés avec des cèpes",
+        "Roquette",
+        "Schiacciata du Forno Coverciano"
+      ],
+      "es": [
+        "Jamón cocido Gran Biscotto",
+        "Stracciatella",
+        "Setas salteadas con porcini",
+        "Rúcula",
+        "Schiacciata de Forno Coverciano"
+      ],
+      "zh": [
+        "Gran Biscotto 熟火腿",
+        "Stracciatella 奶油奶酪丝",
+        "含牛肝菌的香炒蘑菇",
+        "芝麻菜",
+        "Forno Coverciano 的 Schiacciata 意式扁面包"
+      ],
+      "ja": [
+        "Gran Biscotto の加熱ハム",
+        "ストラッチャテッラ",
+        "ポルチーニ入りきのこのソテー",
+        "ルッコラ",
+        "Forno Coverciano のスキアッチャータ"
+      ]
+    }
+  },
+  "la-golosa": {
+    "keys": [
+      "porchetta",
+      "pecorino",
+      "rocket",
+      "bread"
+    ],
+    "labels": {
+      "it": [
+        "Porchetta di Ariccia IGP",
+        "Pecorino",
+        "Rucola",
+        "Schiacciata del Forno Coverciano"
+      ],
+      "en": [
+        "Porchetta di Ariccia IGP roast pork",
+        "Pecorino cheese",
+        "Rocket",
+        "Schiacciata from Forno Coverciano"
+      ],
+      "de": [
+        "Porchetta di Ariccia IGP Schweinebraten",
+        "Pecorino",
+        "Rucola",
+        "Schiacciata vom Forno Coverciano"
+      ],
+      "fr": [
+        "Porchetta di Ariccia IGP",
+        "Pecorino",
+        "Roquette",
+        "Schiacciata du Forno Coverciano"
+      ],
+      "es": [
+        "Porchetta di Ariccia IGP",
+        "Queso pecorino",
+        "Rúcula",
+        "Schiacciata de Forno Coverciano"
+      ],
+      "zh": [
+        "Porchetta di Ariccia IGP 阿里恰烤猪肉",
+        "Pecorino 羊奶酪",
+        "芝麻菜",
+        "Forno Coverciano 的 Schiacciata 意式扁面包"
+      ],
+      "ja": [
+        "Porchetta di Ariccia IGP のローストポーク",
+        "ペコリーノ",
+        "ルッコラ",
+        "Forno Coverciano のスキアッチャータ"
+      ]
+    }
+  },
+  "san-daniele-semplice": {
+    "keys": [
+      "san-daniele",
+      "bread"
+    ],
+    "labels": {
+      "it": [
+        "Prosciutto San Daniele",
+        "Schiacciata del Forno Coverciano"
+      ],
+      "en": [
+        "San Daniele cured ham",
+        "Schiacciata from Forno Coverciano"
+      ],
+      "de": [
+        "San-Daniele-Schinken",
+        "Schiacciata vom Forno Coverciano"
+      ],
+      "fr": [
+        "Jambon San Daniele",
+        "Schiacciata du Forno Coverciano"
+      ],
+      "es": [
+        "Jamón San Daniele",
+        "Schiacciata de Forno Coverciano"
+      ],
+      "zh": [
+        "San Daniele 风干火腿",
+        "Forno Coverciano 的 Schiacciata 意式扁面包"
+      ],
+      "ja": [
+        "サン・ダニエーレ産生ハム",
+        "Forno Coverciano のスキアッチャータ"
+      ]
+    }
+  },
+  "mortadella-al-tartufo-e-stracciatella": {
+    "keys": [
+      "truffle-mortadella",
+      "stracciatella",
+      "truffle-sauce",
+      "bread"
+    ],
+    "labels": {
+      "it": [
+        "Mortadella al tartufo",
+        "Stracciatella",
+        "Salsa al tartufo",
+        "Schiacciata del Forno Coverciano"
+      ],
+      "en": [
+        "Truffle mortadella",
+        "Stracciatella cheese",
+        "Truffle sauce",
+        "Schiacciata from Forno Coverciano"
+      ],
+      "de": [
+        "Trüffelmortadella",
+        "Stracciatella",
+        "Trüffelsauce",
+        "Schiacciata vom Forno Coverciano"
+      ],
+      "fr": [
+        "Mortadelle à la truffe",
+        "Stracciatella",
+        "Sauce à la truffe",
+        "Schiacciata du Forno Coverciano"
+      ],
+      "es": [
+        "Mortadela con trufa",
+        "Stracciatella",
+        "Salsa de trufa",
+        "Schiacciata de Forno Coverciano"
+      ],
+      "zh": [
+        "松露莫塔德拉香肠",
+        "Stracciatella 奶油奶酪丝",
+        "松露酱",
+        "Forno Coverciano 的 Schiacciata 意式扁面包"
+      ],
+      "ja": [
+        "トリュフ入りモルタデッラ",
+        "ストラッチャテッラ",
+        "トリュフソース",
+        "Forno Coverciano のスキアッチャータ"
+      ]
+    }
+  },
+  "la-genovese-miglior-mortadella-d-italia": {
+    "keys": [
+      "favola",
+      "burrata",
+      "pesto",
+      "bread"
+    ],
+    "labels": {
+      "it": [
+        "Mortadella Favola Palmieri Gran Riserva",
+        "Burrata",
+        "Pesto genovese",
+        "Schiacciata del Forno Coverciano"
+      ],
+      "en": [
+        "Favola Palmieri Gran Riserva mortadella",
+        "Burrata cheese",
+        "Genoese basil pesto",
+        "Schiacciata from Forno Coverciano"
+      ],
+      "de": [
+        "Mortadella Favola Palmieri Gran Riserva",
+        "Burrata",
+        "Pesto alla genovese",
+        "Schiacciata vom Forno Coverciano"
+      ],
+      "fr": [
+        "Mortadelle Favola Palmieri Gran Riserva",
+        "Burrata",
+        "Pesto à la génoise",
+        "Schiacciata du Forno Coverciano"
+      ],
+      "es": [
+        "Mortadela Favola Palmieri Gran Riserva",
+        "Burrata",
+        "Pesto a la genovesa",
+        "Schiacciata de Forno Coverciano"
+      ],
+      "zh": [
+        "Favola Palmieri Gran Riserva 莫塔德拉香肠",
+        "Burrata 布拉塔奶酪",
+        "热那亚式罗勒青酱",
+        "Forno Coverciano 的 Schiacciata 意式扁面包"
+      ],
+      "ja": [
+        "Favola Palmieri Gran Riserva のモルタデッラ",
+        "ブッラータ",
+        "ジェノヴァ風バジルペースト",
+        "Forno Coverciano のスキアッチャータ"
+      ]
+    }
+  },
+  "la-favola-miglior-mortadella-d-italia": {
+    "keys": [
+      "favola",
+      "stracciatella",
+      "pistachio-pesto",
+      "pistachio",
+      "bread"
+    ],
+    "labels": {
+      "it": [
+        "Mortadella Favola Palmieri Gran Riserva",
+        "Stracciatella",
+        "Pesto di pistacchio",
+        "Granella di pistacchio",
+        "Schiacciata del Forno Coverciano"
+      ],
+      "en": [
+        "Favola Palmieri Gran Riserva mortadella",
+        "Stracciatella cheese",
+        "Pistachio pesto",
+        "Chopped pistachios",
+        "Schiacciata from Forno Coverciano"
+      ],
+      "de": [
+        "Mortadella Favola Palmieri Gran Riserva",
+        "Stracciatella",
+        "Pistazienpesto",
+        "Gehackte Pistazien",
+        "Schiacciata vom Forno Coverciano"
+      ],
+      "fr": [
+        "Mortadelle Favola Palmieri Gran Riserva",
+        "Stracciatella",
+        "Pesto de pistaches",
+        "Éclats de pistache",
+        "Schiacciata du Forno Coverciano"
+      ],
+      "es": [
+        "Mortadela Favola Palmieri Gran Riserva",
+        "Stracciatella",
+        "Pesto de pistacho",
+        "Pistachos picados",
+        "Schiacciata de Forno Coverciano"
+      ],
+      "zh": [
+        "Favola Palmieri Gran Riserva 莫塔德拉香肠",
+        "Stracciatella 奶油奶酪丝",
+        "开心果青酱",
+        "开心果碎",
+        "Forno Coverciano 的 Schiacciata 意式扁面包"
+      ],
+      "ja": [
+        "Favola Palmieri Gran Riserva のモルタデッラ",
+        "ストラッチャテッラ",
+        "ピスタチオペースト",
+        "刻んだピスタチオ",
+        "Forno Coverciano のスキアッチャータ"
+      ]
+    }
+  },
+  "pastrami-cheddar-melt": {
+    "keys": [
+      "pastrami",
+      "cheddar",
+      "onion",
+      "pickles",
+      "mustard",
+      "bread"
+    ],
+    "labels": {
+      "it": [
+        "Pastrami di vitello",
+        "Cheddar",
+        "Cipolla caramellata",
+        "Cetriolini",
+        "Senape",
+        "Schiacciata del Forno Coverciano"
+      ],
+      "en": [
+        "Veal pastrami",
+        "Cheddar",
+        "Caramelised onion",
+        "Pickles",
+        "Mustard",
+        "Schiacciata from Forno Coverciano"
+      ],
+      "de": [
+        "Kalbspastrami",
+        "Cheddar",
+        "Karamellisierte Zwiebeln",
+        "Gewürzgurken",
+        "Senf",
+        "Schiacciata vom Forno Coverciano"
+      ],
+      "fr": [
+        "Pastrami de veau",
+        "Cheddar",
+        "Oignons caramélisés",
+        "Cornichons",
+        "Moutarde",
+        "Schiacciata du Forno Coverciano"
+      ],
+      "es": [
+        "Pastrami de ternera",
+        "Cheddar",
+        "Cebolla caramelizada",
+        "Pepinillos",
+        "Mostaza",
+        "Schiacciata de Forno Coverciano"
+      ],
+      "zh": [
+        "小牛肉 Pastrami 香料腌肉",
+        "Cheddar 切达奶酪",
+        "焦糖洋葱",
+        "腌小黄瓜",
+        "芥末",
+        "Forno Coverciano 的 Schiacciata 意式扁面包"
+      ],
+      "ja": [
+        "仔牛肉のパストラミ",
+        "チェダーチーズ",
+        "玉ねぎのキャラメリゼ",
+        "きゅうりのピクルス",
+        "マスタード",
+        "Forno Coverciano のスキアッチャータ"
+      ]
+    }
+  }
+}

@@ -1,0 +1,75 @@
+---
+const messages = {
+ it: {name:'Italiano', label:'Lingua', eyebrow:'La tessera del Panificio Elena', headline:'RICHIEDI LA TUA TESSERA GRATUITA E RISPARMIA', saving:'FINO AL 40%', benefit:'Approfitta dei prezzi riservati fin dal primo acquisto!', condition:'Promozione valida esclusivamente per gli acquisti in negozio.', request:'Richiedi la tua tessera gratuitamente alla cassa.', card:'Tessera fedeltà', tagline:'Il piacere di tornare.'},
+ en: {name:'English', label:'Language', eyebrow:'The Panificio Elena loyalty card', headline:'GET YOUR FREE LOYALTY CARD AND SAVE', saving:'UP TO 40%', benefit:'Enjoy exclusive prices from your very first purchase!', condition:'Offer valid exclusively for in-store purchases.', request:'Ask for your free loyalty card at the checkout.', card:'Loyalty card', tagline:'A reason to come back.'},
+ de: {name:'Deutsch', label:'Sprache', eyebrow:'Die Kundenkarte von Panificio Elena', headline:'HOL DIR DEINE KOSTENLOSE KUNDENKARTE UND SPARE', saving:'BIS ZU 40%', benefit:'Profitiere schon ab deinem ersten Einkauf von exklusiven Preisen!', condition:'Das Angebot gilt ausschließlich für Einkäufe im Geschäft.', request:'Frag an der Kasse nach deiner kostenlosen Kundenkarte.', card:'Kundenkarte', tagline:'Immer wieder ein Genuss.'},
+ fr: {name:'Français', label:'Langue', eyebrow:'La carte de fidélité du Panificio Elena', headline:'DEMANDEZ VOTRE CARTE GRATUITE ET ÉCONOMISEZ', saving:'JUSQU’À 40 %', benefit:'Profitez de tarifs réservés dès votre premier achat !', condition:'Offre valable exclusivement pour les achats en magasin.', request:'Demandez votre carte gratuite à la caisse.', card:'Carte de fidélité', tagline:'Le plaisir de revenir.'},
+ es: {name:'Español', label:'Idioma', eyebrow:'La tarjeta del Panificio Elena', headline:'PIDE TU TARJETA GRATUITA Y AHORRA', saving:'HASTA UN 40 %', benefit:'¡Disfruta de precios exclusivos desde tu primera compra!', condition:'Promoción válida exclusivamente para compras en tienda.', request:'Pide tu tarjeta gratuita en caja.', card:'Tarjeta de fidelidad', tagline:'El placer de volver.'},
+ zh: {name:'简体中文', label:'语言', eyebrow:'Panificio Elena 会员卡', headline:'免费领取会员卡，购物最高可省', saving:'40%', benefit:'首次购物即可享受会员专属价格！', condition:'本优惠仅适用于店内购物。', request:'请在收银台免费领取您的会员卡。', card:'会员卡', tagline:'让人期待再次光临。'},
+ ja: {name:'日本語', label:'言語', eyebrow:'Panificio Elena のメンバーズカード', headline:'無料メンバーズカードで、お買い物が', saving:'最大40%お得', benefit:'初回のお買い物から会員限定価格をご利用いただけます！', condition:'本特典は店頭でのお買い物に限り有効です。', request:'レジにて無料メンバーズカードをお申し込みください。', card:'メンバーズカード', tagline:'また訪れたくなる楽しみ。'},
+};
+const languages=Object.keys(messages) as (keyof typeof messages)[];
+const imageCopy={
+ it:{alt:'Locandina della tessera fedeltà del Panificio Elena',zoom:'Ingrandisci l’immagine',perks:'Prezzi riservati · Raccolta punti · Promozioni dedicate'},
+ en:{alt:'Panificio Elena loyalty card promotional poster',zoom:'Enlarge the image',perks:'Exclusive prices · Collect points · Special promotions'},
+ de:{alt:'Werbeplakat für die Kundenkarte von Panificio Elena',zoom:'Bild vergrößern',perks:'Exklusive Preise · Punkte sammeln · Besondere Angebote'},
+ fr:{alt:'Affiche de la carte de fidélité du Panificio Elena',zoom:'Agrandir l’image',perks:'Tarifs réservés · Cumul de points · Promotions dédiées'},
+ es:{alt:'Cartel de la tarjeta de fidelidad del Panificio Elena',zoom:'Ampliar la imagen',perks:'Precios exclusivos · Acumulación de puntos · Promociones especiales'},
+ zh:{alt:'Panificio Elena 会员卡宣传海报',zoom:'放大图片',perks:'会员专属价格 · 积分累积 · 专属优惠'},
+ ja:{alt:'Panificio Elena メンバーズカードのプロモーション画像',zoom:'画像を拡大',perks:'会員限定価格・ポイントサービス・会員限定特典'},
+};
+const artwork='/images/tessera-fedelta-panificio-elena.webp';
+---
+<section class="shell loyalty-wrap" id="tessera-fedelta" aria-label="Tessera fedeltà Panificio Elena">
+ <div class="loyalty loyalty-offer" data-loyalty-offer>
+  <a class="offer-artwork-link" href={artwork} target="_blank" rel="noopener noreferrer" aria-label={imageCopy.it.zoom} data-offer-image-link><img class="offer-artwork" src={artwork} alt={imageCopy.it.alt} width="1672" height="941" loading="lazy" decoding="async" data-offer-image /></a>
+  <div class="offer-copy">
+   <div class="offer-tools">
+   <a class="offer-zoom" href={artwork} target="_blank" rel="noopener noreferrer" data-offer-zoom>{imageCopy.it.zoom}</a>
+   </div>
+   {languages.map(lang=>{const t=messages[lang];return <div lang={lang==='zh'?'zh-Hans':lang} data-offer-panel={lang} data-image-alt={imageCopy[lang].alt} data-image-zoom={imageCopy[lang].zoom} hidden={lang!=='it'}>
+    <h2 class:list={{'offer-image-copy':lang==='it'}}>{t.headline}{' '}<strong class="offer-saving">{t.saving}</strong></h2>
+    <p class:list={['offer-perks',{'offer-image-copy':lang==='it'}]}>{imageCopy[lang].perks}</p>
+    <p class="offer-benefit">{t.benefit}</p>
+    <p class="offer-condition"><strong>{t.condition}</strong></p>
+    <p class:list={['offer-request',{'offer-image-copy':lang==='it'}]}>{t.request}</p>
+   </div>})}
+  </div>
+ </div>
+</section>
+<script>
+document.querySelectorAll<HTMLElement>('[data-loyalty-offer]').forEach(offer=>{
+ const applyLanguage=(lang:string)=>{
+  if(!['it','en','de','fr','es','zh','ja'].includes(lang))return;
+  offer.querySelectorAll<HTMLElement>('[data-offer-panel]').forEach(panel=>panel.hidden=panel.dataset.offerPanel!==lang);
+  const panel=offer.querySelector<HTMLElement>(`[data-offer-panel="${lang}"]`)!;
+  offer.querySelector<HTMLImageElement>('[data-offer-image]')!.alt=panel.dataset.imageAlt!;
+  offer.querySelector<HTMLElement>('[data-offer-image-link]')!.setAttribute('aria-label',panel.dataset.imageZoom!);
+  offer.querySelector<HTMLElement>('[data-offer-zoom]')!.textContent=panel.dataset.imageZoom!;
+ };
+ window.addEventListener('elena:language-change',event=>{
+  const lang=(event as CustomEvent<{lang:string}>).detail?.lang;
+  if(typeof lang==='string')applyLanguage(lang);
+ });
+ const general=document.querySelector<HTMLSelectElement>('[data-site-language]');
+ if(general)applyLanguage(general.value.split('/')[2]);
+});
+</script>
+<style>
+.loyalty-offer{display:block;padding:0;gap:0;border:1px solid #b58b42;overflow:visible}
+.loyalty-offer [hidden]{display:none!important}
+.offer-artwork-link{display:block;padding:0;margin:0;line-height:0}
+.loyalty-offer .offer-artwork{display:block;width:100%;height:auto;max-width:none;object-fit:contain;border:0;border-radius:0;margin:0;padding:0;transform:none;filter:none}
+.offer-copy{min-width:0;padding:1.5rem 2rem}
+.offer-tools{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:.75rem;margin-bottom:.9rem}
+.loyalty-offer h2{font-size:clamp(1.4rem,2.1vw,2rem);line-height:1.3;letter-spacing:0;max-width:none;margin:.25rem 0 .8rem;overflow-wrap:break-word}
+.loyalty-offer .offer-saving{color:#f1ce7c}
+.loyalty-offer .offer-benefit{font-size:1.15rem;line-height:1.5;max-width:none;margin-bottom:.9rem}
+.loyalty-offer .offer-condition{font-size:1rem;line-height:1.5;border-left:3px solid #d2b078;padding-left:.9rem;margin-bottom:0;max-width:none}
+.loyalty-offer .offer-perks,.loyalty-offer .offer-request{font-size:1rem;line-height:1.5;margin:.75rem 0 0;max-width:none}
+.loyalty-offer .offer-perks{color:#f3d59a;margin-bottom:.8rem}
+.loyalty-offer .offer-zoom{font-size:.875rem;min-height:44px;display:inline-flex;align-items:center;padding:0;margin:0;color:#f3d59a;text-underline-offset:4px}
+.offer-artwork-link:focus-visible{outline:3px solid #f1ce7c;outline-offset:4px}
+.loyalty-offer .offer-image-copy{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:650px){.offer-copy{padding:1rem}.offer-tools{gap:.35rem .75rem;margin-bottom:.75rem}.loyalty-offer h2{font-size:1.4rem}.loyalty-offer .offer-benefit{font-size:1rem}.loyalty-offer .offer-condition{font-size:1rem}}
+</style>

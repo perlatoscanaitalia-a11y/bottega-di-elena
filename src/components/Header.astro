@@ -1,4 +1,4 @@
-﻿---
+---
 import { site } from '../data/site';
 ---
 <header class="site-header">
@@ -6,6 +6,7 @@ import { site } from '../data/site';
     <a class="brand" href="/" aria-label="PANIFICIO ELENA – Bottega dei Sapori Toscani, home">
       <img class="original-logo" src="/favicon-512x512.png" alt="Panificio Elena — Bottega dei Sapori Toscani" width="64" height="64" /><span><strong>PANIFICIO ELENA</strong><small>Bottega dei Sapori Toscani</small></span>
     </a>
+    <label class="home-language">Lingua <select aria-label="Lingua del sito" data-site-language><option value="/menu/it/">Italiano</option><option value="/menu/en/">English</option><option value="/menu/de/">Deutsch</option><option value="/menu/fr/">Français</option><option value="/menu/es/">Español</option><option value="/menu/zh/">简体中文</option><option value="/menu/ja/">日本語</option></select></label>
     <a class="button menu-direct" href="/menu/it/">Menù schiacciate</a>
     <nav class="desktop-nav" aria-label="Navigazione principale">
       <div class="nav-links">
@@ -14,7 +15,7 @@ import { site } from '../data/site';
     </nav>
     <nav class="mobile-nav" aria-label="Navigazione principale">
       <details class="nav-menu">
-        <summary>Esplora il sito</summary>
+        <summary>Esplora</summary>
         <div class="nav-links">
           {site.nav.map((item) => <a href={item.href} aria-current={Astro.url.pathname === item.href ? 'page' : undefined}>{item.label}</a>)}
         </div>
@@ -23,6 +24,24 @@ import { site } from '../data/site';
     <a class="button button-small desktop-call" href={site.phoneHref}>Chiama</a>
   </div>
 </header>
+
+<script>
+document.querySelectorAll<HTMLSelectElement>('[data-site-language]').forEach(select=>{
+ select.addEventListener('change',()=>{
+  if(!document.querySelector('[data-loyalty-offer]')){window.location.href=select.value;return;}
+  const lang=select.value.split('/')[2];
+  if(!['it','en','de','fr','es','zh','ja'].includes(lang))return;
+  window.dispatchEvent(new CustomEvent('elena:language-change',{detail:{lang}}));
+  document.querySelectorAll<HTMLAnchorElement>('a[href]').forEach(link=>{
+   const url=new URL(link.href,window.location.href);
+   if(url.origin===window.location.origin&&/^\/menu\/(?:$|(?:it|en|de|fr|es|zh|ja)\/$)/.test(url.pathname)){
+    url.pathname=`/menu/${lang}/`;
+    link.setAttribute('href',url.pathname+url.search+url.hash);
+   }
+  });
+ });
+});
+</script>
 
 <style>
 .header-inner{flex-wrap:wrap;padding-block:.5rem;gap:.5rem 1rem}.brand{min-width:0}.brand small{letter-spacing:.02em}.menu-direct{white-space:nowrap;min-height:48px}.mobile-nav{margin-left:auto}.mobile-nav .nav-menu summary{display:list-item!important}.mobile-nav .nav-links{max-height:70dvh;overflow:auto}
@@ -34,4 +53,11 @@ import { site } from '../data/site';
 .mobile-nav details:not([open]) .nav-links{display:none}.mobile-nav .nav-links a{min-height:44px;display:flex;align-items:center}
 @media(min-width:1100px){.desktop-nav{display:block;flex:1}.mobile-nav{display:none}.desktop-nav .nav-links{position:static;display:flex;flex-wrap:nowrap;justify-content:flex-end;gap:0;padding:0;border:0;box-shadow:none;background:none}.desktop-nav .nav-links a{white-space:nowrap;font-size:.875rem;padding:.65rem .45rem}.original-logo{width:64px;height:64px}}
 @media(max-width:650px){.mobile-nav .nav-links{top:100%}}
+
+/* Actual logo dimensions: +50% relative to the approved homepage. */
+:global(.home-refined) .original-logo{width:96px!important;height:96px!important;flex-shrink:0}
+:global(.home-refined) .brand strong{font-size:1.45rem;letter-spacing:.035em}
+:global(.home-refined) .brand small{font-size:.875rem;letter-spacing:.025em}
+@media(min-width:1100px){:global(.home-refined) .original-logo{width:105px!important;height:105px!important}:global(.home-refined) .desktop-nav .nav-links a{font-size:1rem;padding:.65rem .7rem}:global(.home-refined) .desktop-nav .nav-links{gap:0}:global(.home-refined) .header-inner{padding-block:.35rem}}
+@media(max-width:650px){:global(.home-refined) .header-inner{display:grid;grid-template-columns:minmax(0,1fr) 90px;gap:.2rem .5rem;padding-block:.45rem}:global(.home-refined) .brand{grid-column:1;grid-row:1 / 3;gap:.5rem}:global(.home-refined) .original-logo{width:66px!important;height:66px!important}:global(.home-refined) .brand strong{font-size:.875rem;letter-spacing:0;white-space:nowrap}:global(.home-refined) .brand small{font-size:.625rem;letter-spacing:0;max-width:135px;line-height:1.3}:global(.home-refined) .home-language{grid-column:2;grid-row:1;justify-content:center}:global(.home-refined) .home-language select{font-size:.875rem;width:88px;max-width:88px;min-height:36px}:global(.home-refined) .mobile-nav{grid-column:2;grid-row:2;margin:0;text-align:center}:global(.home-refined) .mobile-nav summary{font-size:.875rem;padding:.35rem;min-height:36px}:global(.home-refined) .mobile-nav .nav-links{top:100%;text-align:left}:global(.home-refined) .menu-direct{display:none}}
 </style>

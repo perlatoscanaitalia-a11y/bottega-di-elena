@@ -1,6 +1,8 @@
 ﻿---
 import '../styles/global.css';
 import '../styles/refinement.css';
+import '../styles/commercial.css';
+import '../styles/finishing.css';
 import Favicon from '../components/Favicon.astro';
 import { site } from '../data/site';
 import Header from '../components/Header.astro';
@@ -79,7 +81,7 @@ const businessSchema = { ...schema, ...(businessImage ? { image: new URL(busines
       <script is:inline type="application/ld+json" set:html={JSON.stringify(item)} />
     ))}
   </head>
-  <body>
+  <body class:list={{"home-refined": Astro.url.pathname === "/"}}>
     <a class="skip-link" href="#contenuto">Vai al contenuto</a>
     <Header />
     <main id="contenuto"><slot /></main>

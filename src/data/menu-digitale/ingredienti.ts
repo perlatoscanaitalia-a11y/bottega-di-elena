@@ -1,3 +1,4 @@
+import integrations from './integrazioni-20261127.json';
 import {newIngredients} from './nuove-lingue';
 import type { Language } from './lingue';
 
@@ -95,6 +96,10 @@ export const recipes: Record<string,string[]> = {
   'tonno-avocado':['tuna','avocado','tomato','rocket','bread'],
 };
 export function ingredientsFor(id: string, lang: Language) {
+  if (id in integrations) {
+    const recipe=integrations[id as keyof typeof integrations];
+    return recipe.labels[lang].map((label,index)=>({id:recipe.keys[index],label}));
+  }
   if (!recipes[id]) throw new Error('Ingredienti mancanti: '+id);
   if(lang==='es'||lang==='zh'||lang==='ja') return recipes[id].map(key=>({id:key,label:newIngredients[key][{es:0,zh:1,ja:2}[lang]]}));
   const index={it:0,en:1,de:2,fr:3}[lang];

@@ -4,21 +4,6 @@
     "name": "Le Toscane",
     "products": [
       {
-        "id": "la-sbriciolona",
-        "name": "La Sbriciolona",
-        "image": "/images/menu-digitale/la-sbriciolona.jpg",
-        "description": {
-          "it": "Sbriciolona artigianale Scarpaccia del Casentino, pecorino Toscano e cipolla caramellata. Schiacciata artigianale del Forno Coverciano.",
-          "en": "Traditional Tuscan fennel salami from Scarpaccia in Casentino, Tuscan pecorino cheese and caramelized onions. Artisan Tuscan flatbread from Forno Coverciano.",
-          "de": "Handwerkliche Sbriciolona von Scarpaccia aus dem Casentino, toskanischer Pecorino und karamellisierte Zwiebeln. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Sbriciolona artisanale de Scarpaccia dans le Casentino, pecorino toscan et oignons caramélisés. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Sbriciolona artesanal de Scarpaccia del Casentino (salami toscano con hinojo), Pecorino Toscano (queso de oveja) y Cebolla caramelizada. En schiacciata artesanal de Forno Coverciano.",
-          "zh": "Scarpaccia del Casentino 手工 Sbriciolona 茴香萨拉米香肠、Pecorino Toscano 托斯卡纳绵羊奶酪、焦糖洋葱，夹入 Forno Coverciano 的手工意式扁面包中。",
-          "ja": "Scarpaccia del Casentino の手作り Sbriciolona（フェンネル入りサラミ）、Pecorino Toscano（トスカーナの羊乳チーズ）、玉ねぎのキャラメリゼを、Forno Coverciano の手作りスキアッチャータで挟みました。"
-        },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/42372500216/d95627fd-3976-4869-a586-2f1698758729.jpg"
-      },
-      {
         "id": "la-classica",
         "name": "La Classica",
         "image": "/images/menu-digitale/la-classica.jpg",
@@ -35,7 +20,7 @@
       },
       {
         "id": "la-salamina-toscana",
-        "name": "La Salamina Toscana",
+        "name": "La Toscana",
         "image": "/images/menu-digitale/la-salamina-toscana.jpg",
         "description": {
           "it": "Salame Toscano artigianale Scarpaccia del Casentino, pecorino Toscano e marmellata di fichi. Il tutto racchiuso nella fragrante schiacciata toscana con olio del Forno Coverciano.",
@@ -49,19 +34,34 @@
         "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/b7e1e38e-04b8-4119-8a57-0eb1e3edd7d4.jpg"
       },
       {
-        "id": "la-premiata",
-        "name": "La Premiata",
-        "image": "/images/menu-digitale/la-premiata.jpg",
+        "id": "la-sbriciolona",
+        "name": "La Sbriciolona",
+        "image": "/images/menu-digitale/la-sbriciolona.jpg",
         "description": {
-          "it": "Prosciutto Crudo Toscano Scarpaccia del Casentino stagionato, gorgonzola cremoso e miele. Schiacciata artigianale del Forno Coverciano.",
-          "en": "Aged Tuscan cured ham from Scarpaccia in Casentino, creamy gorgonzola cheese and honey. Artisan Tuscan flatbread from Forno Coverciano.",
-          "de": "Gereifter toskanischer Rohschinken von Scarpaccia aus dem Casentino, cremiger Gorgonzola und Honig. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Jambon cru toscan affiné de Scarpaccia dans le Casentino, gorgonzola crémeux et miel. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Jamón curado toscano de Scarpaccia del Casentino, madurado, Gorgonzola (queso azul) cremoso y Miel. En schiacciata artesanal de Forno Coverciano.",
-          "zh": "Scarpaccia del Casentino 熟成托斯卡纳风干火腿、Gorgonzola 蓝纹奶酪、蜂蜜，夹入 Forno Coverciano 的手工意式扁面包中。",
-          "ja": "Scarpaccia del Casentino の熟成トスカーナ産生ハム、Gorgonzola（ゴルゴンゾーラチーズ）、はちみつを、Forno Coverciano の手作りスキアッチャータで挟みました。"
+          "it": "Sbriciolona artigianale Scarpaccia del Casentino, pecorino Toscano e cipolla caramellata. Schiacciata artigianale del Forno Coverciano.",
+          "en": "Traditional Tuscan fennel salami from Scarpaccia in Casentino, Tuscan pecorino cheese and caramelized onions. Artisan Tuscan flatbread from Forno Coverciano.",
+          "de": "Handwerkliche Sbriciolona von Scarpaccia aus dem Casentino, toskanischer Pecorino und karamellisierte Zwiebeln. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Sbriciolona artisanale de Scarpaccia dans le Casentino, pecorino toscan et oignons caramélisés. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Sbriciolona artesanal de Scarpaccia del Casentino (salami toscano con hinojo), Pecorino Toscano (queso de oveja) y Cebolla caramelizada. En schiacciata artesanal de Forno Coverciano.",
+          "zh": "Scarpaccia del Casentino 手工 Sbriciolona 茴香萨拉米香肠、Pecorino Toscano 托斯卡纳绵羊奶酪、焦糖洋葱，夹入 Forno Coverciano 的手工意式扁面包中。",
+          "ja": "Scarpaccia del Casentino の手作り Sbriciolona（フェンネル入りサラミ）、Pecorino Toscano（トスカーナの羊乳チーズ）、玉ねぎのキャラメリゼを、Forno Coverciano の手作りスキアッチャータで挟みました。"
         },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/78bde9c2-065d-482a-bb06-56f275fabe14.jpg"
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/42372500216/d95627fd-3976-4869-a586-2f1698758729.jpg"
+      },
+      {
+        "id": "la-rustica-del-casentino",
+        "name": "La Rustica del Casentino",
+        "image": "/images/menu-digitale/la-rustica-del-casentino.jpg",
+        "description": {
+          "it": "Salame Toscano di Scarpaccia, pecorino toscano e cipolla caramellata. Schiacciata del Forno Coverciano.",
+          "en": "Tuscan salami from Scarpaccia, Tuscan pecorino cheese and caramelized onions. Schiacciata from Forno Coverciano.",
+          "de": "Toskanische Salami von Scarpaccia, toskanischer Pecorino und karamellisierte Zwiebeln. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Salami toscan de Scarpaccia, pecorino toscan et oignons caramélisés. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Salami toscano de Scarpaccia, Pecorino Toscano (queso de oveja) y Cebolla caramelizada. En schiacciata artesanal de Forno Coverciano.",
+          "zh": "Scarpaccia 托斯卡纳萨拉米香肠、Pecorino Toscano 托斯卡纳绵羊奶酪、焦糖洋葱，夹入 Forno Coverciano 的手工意式扁面包中。",
+          "ja": "Scarpaccia のトスカーナサラミ、Pecorino Toscano（トスカーナの羊乳チーズ）、玉ねぎのキャラメリゼを、Forno Coverciano の手作りスキアッチャータで挟みました。"
+        },
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/816246c9-ccce-4b83-9194-3be87dfc0d26.jpg"
       },
       {
         "id": "la-castellana",
@@ -79,115 +79,70 @@
         "sourceImage": "user-provided: Schiacciata rustica con prosciutto e rucola.png"
       },
       {
-        "id": "la-sbriciolona-golosa",
-        "name": "La Sbriciolona Golosa",
-        "image": "/images/menu-digitale/la-sbriciolona-golosa.jpg",
+        "id": "la-premiata",
+        "name": "La Premiata",
+        "image": "/images/menu-digitale/la-premiata.jpg",
         "description": {
-          "it": "Sbriciolona artigianale Scarpaccia del Casentino, stracciatella cremosa e melanzane grigliate. Schiacciata artigianale del Forno Coverciano.",
-          "en": "Traditional Tuscan fennel salami from Scarpaccia in Casentino, creamy stracciatella cheese and grilled aubergines. Artisan Tuscan flatbread from Forno Coverciano.",
-          "de": "Handwerkliche Sbriciolona von Scarpaccia aus dem Casentino, cremige Stracciatella und gegrillte Auberginen. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Sbriciolona artisanale de Scarpaccia dans le Casentino, stracciatella crémeuse et aubergines grillées. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Sbriciolona artesanal de Scarpaccia del Casentino (salami toscano con hinojo), Stracciatella (queso fresco con nata) cremosa y Berenjena a la parrilla. En schiacciata artesanal de Forno Coverciano.",
-          "zh": "Scarpaccia del Casentino 手工 Sbriciolona 茴香萨拉米香肠、Stracciatella 奶油奶酪丝、烤茄子，夹入 Forno Coverciano 的手工意式扁面包中。",
-          "ja": "Scarpaccia del Casentino の手作り Sbriciolona（フェンネル入りサラミ）、Stracciatella（生クリームと細く裂いたモッツァレラのフレッシュチーズ）、グリルしたなすを、Forno Coverciano の手作りスキアッチャータで挟みました。"
+          "it": "Prosciutto Crudo Toscano Scarpaccia del Casentino stagionato, gorgonzola cremoso e miele. Schiacciata artigianale del Forno Coverciano.",
+          "en": "Aged Tuscan cured ham from Scarpaccia in Casentino, creamy gorgonzola cheese and honey. Artisan Tuscan flatbread from Forno Coverciano.",
+          "de": "Gereifter toskanischer Rohschinken von Scarpaccia aus dem Casentino, cremiger Gorgonzola und Honig. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Jambon cru toscan affiné de Scarpaccia dans le Casentino, gorgonzola crémeux et miel. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Jamón curado toscano de Scarpaccia del Casentino, madurado, Gorgonzola (queso azul) cremoso y Miel. En schiacciata artesanal de Forno Coverciano.",
+          "zh": "Scarpaccia del Casentino 熟成托斯卡纳风干火腿、Gorgonzola 蓝纹奶酪、蜂蜜，夹入 Forno Coverciano 的手工意式扁面包中。",
+          "ja": "Scarpaccia del Casentino の熟成トスカーナ産生ハム、Gorgonzola（ゴルゴンゾーラチーズ）、はちみつを、Forno Coverciano の手作りスキアッチャータで挟みました。"
         },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/92031c7b-3862-4365-8162-410d849caeaf.jpg"
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/78bde9c2-065d-482a-bb06-56f275fabe14.jpg"
       },
       {
-        "id": "la-rustica-del-casentino",
-        "name": "La Rustica del Casentino",
-        "image": "/images/menu-digitale/la-rustica-del-casentino.jpg",
+        "id": "la-delicata",
+        "name": "La Delicata",
+        "image": "/images/menu-digitale/la-delicata.jpg",
         "description": {
-          "it": "Salame Toscano di Scarpaccia, pecorino toscano e cipolla caramellata. Schiacciata del Forno Coverciano.",
-          "en": "Tuscan salami from Scarpaccia, Tuscan pecorino cheese and caramelized onions. Schiacciata from Forno Coverciano.",
-          "de": "Toskanische Salami von Scarpaccia, toskanischer Pecorino und karamellisierte Zwiebeln. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Salami toscan de Scarpaccia, pecorino toscan et oignons caramélisés. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Salami toscano de Scarpaccia, Pecorino Toscano (queso de oveja) y Cebolla caramelizada. En schiacciata artesanal de Forno Coverciano.",
-          "zh": "Scarpaccia 托斯卡纳萨拉米香肠、Pecorino Toscano 托斯卡纳绵羊奶酪、焦糖洋葱，夹入 Forno Coverciano 的手工意式扁面包中。",
-          "ja": "Scarpaccia のトスカーナサラミ、Pecorino Toscano（トスカーナの羊乳チーズ）、玉ねぎのキャラメリゼを、Forno Coverciano の手作りスキアッチャータで挟みました。"
+          "it": "Tacchino arrosto, stracciatella cremosa e rucola fresca. Il tutto racchiuso nella fragrante schiacciata toscana con olio del Forno Coverciano.",
+          "en": "Roasted turkey, creamy stracciatella cheese and fresh rocket. All served in our fragrant Tuscan olive oil schiacciata from Forno Coverciano.",
+          "de": "Gebratener Truthahn, cremige Stracciatella und frischer Rucola. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Dinde rôtie, stracciatella crémeuse et roquette fraîche. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Pavo asado, Stracciatella (queso fresco con nata) cremosa y Rúcula fresca. En schiacciata artesanal con aceite de oliva de Forno Coverciano.",
+          "zh": "烤火鸡肉、Stracciatella 奶油奶酪丝、新鲜芝麻菜，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。",
+          "ja": "ローストターキー、Stracciatella（生クリームと細く裂いたモッツァレラのフレッシュチーズ）、フレッシュルッコラを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。"
         },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/816246c9-ccce-4b83-9194-3be87dfc0d26.jpg"
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/70ccae30-f007-45e7-a437-c3abc150e05c.jpg"
       }
     ]
   },
   {
-    "id": "le-vegetariane",
-    "name": "Le Vegetariane",
+    "id": "le-classiche",
+    "name": "Le Classiche",
     "products": [
       {
-        "id": "la-mediterranea",
-        "name": "La Mediterranea",
-        "image": "/images/menu-digitale/la-mediterranea.jpg",
+        "id": "cotto-gran-biscotto-fontina",
+        "name": "Cotto Gran Biscotto Rovagnati & Fontina",
+        "image": "/images/menu-digitale/cotto-gran-biscotto-fontina.jpg",
         "description": {
-          "it": "Mozzarella fiordilatte, melanzane grigliate, pomodori secchi e rucola fresca. Schiacciata artigianale del Forno Coverciano.",
-          "en": "Fresh mozzarella, grilled eggplant, sun-dried tomatoes and fresh rocket. Artisan Tuscan flatbread from Forno Coverciano.",
-          "de": "Fior-di-latte-Mozzarella, gegrillte Auberginen, getrocknete Tomaten und frischer Rucola. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Mozzarella fior di latte, aubergines grillées, tomates séchées et roquette fraîche. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Mozzarella fiordilatte (de leche de vaca), Berenjena a la parrilla, Tomates secos y Rúcula fresca. En schiacciata artesanal de Forno Coverciano.",
-          "zh": "Mozzarella fiordilatte 牛奶马苏里拉奶酪、烤茄子、番茄干、新鲜芝麻菜，夹入 Forno Coverciano 的手工意式扁面包中。",
-          "ja": "Mozzarella fiordilatte（牛乳のモッツァレラ）、グリルしたなす、ドライトマト、フレッシュルッコラを、Forno Coverciano の手作りスキアッチャータで挟みました。"
+          "it": "Prosciutto cotto Gran Biscotto Rovagnati e fontina filante. Il tutto racchiuso nella fragrante schiacciata toscana all'olio del Forno Coverciano.",
+          "en": "Gran Biscotto Rovagnati cooked ham and melted Fontina cheese. All wrapped in our fragrant Tuscan olive oil schiacciata from Forno Coverciano.",
+          "de": "Kochschinken Gran Biscotto Rovagnati und geschmolzener Fontina. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Jambon cuit Gran Biscotto Rovagnati et fontina fondante. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Jamón cocido Gran Biscotto Rovagnati y Fontina (queso de leche de vaca) fundida. En schiacciata artesanal con aceite de oliva de Forno Coverciano.",
+          "zh": "Gran Biscotto Rovagnati 熟火腿、Fontina 芳提娜奶酪，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。",
+          "ja": "Gran Biscotto Rovagnati の加熱ハム、Fontina（フォンティーナチーズ）を、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。"
         },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/e7c7b6ca-2295-4a41-b5c7-6f40612fa274.jpg"
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/afe802be-b52b-4551-a28b-7f2bb31f0ae3.jpg"
       },
       {
-        "id": "la-stracciatella",
-        "name": "La Stracciatella",
-        "image": "/images/menu-digitale/la-stracciatella.jpg",
+        "id": "crudo-mozzarella",
+        "name": "Crudo & Mozzarella",
+        "image": "/images/menu-digitale/crudo-mozzarella.jpg",
         "description": {
-          "it": "Stracciatella cremosa, pomodoro fresco e rucola fresca. Schiacciata artigianale all'olio del Forno Coverciano.",
-          "en": "Creamy stracciatella cheese, fresh tomatoes and rocket. Artisan Tuscan flatbread from Forno Coverciano.",
-          "de": "Cremige Stracciatella, frische Tomaten und frischer Rucola. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Stracciatella crémeuse, tomates fraîches et roquette fraîche. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Stracciatella (queso fresco con nata) cremosa, Tomate fresco y Rúcula fresca. En schiacciata artesanal con aceite de oliva de Forno Coverciano.",
-          "zh": "Stracciatella 奶油奶酪丝、新鲜番茄、新鲜芝麻菜，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。",
-          "ja": "Stracciatella（生クリームと細く裂いたモッツァレラのフレッシュチーズ）、フレッシュトマト、フレッシュルッコラを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。"
+          "it": "Prosciutto crudo Toscano, mozzarella fiordilatte e rucola fresca. Il tutto racchiuso nella fragrante schiacciata toscana con olio del Forno Coverciano.",
+          "en": "Tuscan cured ham, fresh mozzarella and rocket. All served in our fragrant Tuscan olive oil schiacciata from Forno Coverciano.",
+          "de": "Toskanischer Rohschinken, Fior-di-latte-Mozzarella und frischer Rucola. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Jambon cru toscan, mozzarella fior di latte et roquette fraîche. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Jamón curado toscano, Mozzarella fiordilatte (de leche de vaca) y Rúcula fresca. En schiacciata artesanal con aceite de oliva de Forno Coverciano.",
+          "zh": "托斯卡纳风干火腿、Mozzarella fiordilatte 牛奶马苏里拉奶酪、新鲜芝麻菜，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。",
+          "ja": "トスカーナ産生ハム、Mozzarella fiordilatte（牛乳のモッツァレラ）、フレッシュルッコラを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。"
         },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/546f724a-ab4d-47e1-a0bc-00e64b9bcbc9.jpg"
-      },
-      {
-        "id": "la-bufalina",
-        "name": "La Bufalina",
-        "image": "/images/menu-digitale/la-bufalina.jpg",
-        "description": {
-          "it": "Mozzarella di bufala di Battipaglia, pomodoro fresco e rucola fresca. Schiacciata artigianale all'olio del Forno Coverciano.",
-          "en": "Buffalo mozzarella from Battipaglia, fresh tomatoes and rocket. Artisan Tuscan flatbread from Forno Coverciano.",
-          "de": "Büffelmozzarella aus Battipaglia, frische Tomaten und frischer Rucola. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Mozzarella de bufflonne de Battipaglia, tomates fraîches et roquette fraîche. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Mozzarella de búfala de Battipaglia, Tomate fresco y Rúcula fresca. En schiacciata artesanal con aceite de oliva de Forno Coverciano.",
-          "zh": "Battipaglia 水牛奶马苏里拉奶酪、新鲜番茄、新鲜芝麻菜，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。",
-          "ja": "Battipaglia 産の水牛乳モッツァレラ、フレッシュトマト、フレッシュルッコラを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。"
-        },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/3ca63c4c-6b14-4390-8746-2b63ad47f3f0.jpg"
-      },
-      {
-        "id": "la-caprina",
-        "name": "La Caprina",
-        "image": "/images/menu-digitale/la-caprina.jpg",
-        "description": {
-          "it": "Formaggio di capra dal gusto intenso, pomodori secchi e rucola fresca. Schiacciata artigianale del Forno Coverciano.",
-          "en": "Goat cheese with a rich flavor, sun-dried tomatoes and fresh rocket. Artisan Tuscan flatbread from Forno Coverciano.",
-          "de": "Aromatischer Ziegenkäse, getrocknete Tomaten und frischer Rucola. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Fromage de chèvre au goût intense, tomates séchées et roquette fraîche. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Queso de cabra, de sabor intenso, Tomates secos y Rúcula fresca. En schiacciata artesanal de Forno Coverciano.",
-          "zh": "山羊奶酪、番茄干、新鲜芝麻菜，夹入 Forno Coverciano 的手工意式扁面包中。",
-          "ja": "山羊乳のチーズ、ドライトマト、フレッシュルッコラを、Forno Coverciano の手作りスキアッチャータで挟みました。"
-        },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/278744ca-48a2-4e5f-bb9d-76ff47081e28.jpg"
-      },
-      {
-        "id": "la-cecina",
-        "name": "La Cecina",
-        "image": "/images/menu-digitale/la-cecina.jpg",
-        "description": {
-          "it": "Cecina toscana di farina di ceci, melanzane grigliate e rucola fresca. Schiacciata artigianale all'olio del Forno Coverciano.",
-          "en": "Traditional Tuscan chickpea flatbread, grilled eggplant and fresh rocket. Artisan Tuscan flatbread from Forno Coverciano.",
-          "de": "Toskanische Cecina aus Kichererbsenmehl, gegrillte Auberginen und frischer Rucola. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Cecina toscane à la farine de pois chiches, aubergines grillées et roquette fraîche. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Cecina toscana (torta de harina de garbanzos), Berenjena a la parrilla y Rúcula fresca. En schiacciata artesanal con aceite de oliva de Forno Coverciano.",
-          "zh": "托斯卡纳 Cecina 鹰嘴豆粉薄饼、烤茄子、新鲜芝麻菜，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。",
-          "ja": "トスカーナの Cecina（ひよこ豆粉の薄焼き）、グリルしたなす、フレッシュルッコラを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。"
-        },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/91f1d42b-5aff-4f31-a7f5-7400fdd770c8.jpg"
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/7d3b1023-59c8-43dd-b60b-4c9993dec959.jpg"
       },
       {
         "id": "la-ligure",
@@ -207,45 +162,38 @@
     ]
   },
   {
-    "id": "le-vegane",
-    "name": "Le Vegane",
-    "products": [
-      {
-        "id": "l-ortolana",
-        "name": "L'Ortolana",
-        "image": "/images/menu-digitale/l-ortolana.jpg",
-        "description": {
-          "it": "Melanzane grigliate, pomodori secchi, pomodoro fresco e rucola fresca. Schiacciata artigianale all'olio del Forno Coverciano.",
-          "en": "Grilled eggplant, sun-dried tomatoes, fresh tomatoes and rocket. Artisan Tuscan flatbread from Forno Coverciano.",
-          "de": "Gegrillte Auberginen, getrocknete Tomaten, frische Tomaten und frischer Rucola. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Aubergines grillées, tomates séchées, tomates fraîches et roquette fraîche. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Berenjena a la parrilla, Tomates secos, Tomate fresco y Rúcula fresca. En schiacciata artesanal con aceite de oliva de Forno Coverciano.",
-          "zh": "烤茄子、番茄干、新鲜番茄、新鲜芝麻菜，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。",
-          "ja": "グリルしたなす、ドライトマト、フレッシュトマト、フレッシュルッコラを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。"
-        },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/e6369e00-35af-4354-ac03-9390e8290a96.jpg"
-      },
-      {
-        "id": "l-avocado",
-        "name": "L’Avocado",
-        "image": "/images/menu-digitale/l-avocado.jpg",
-        "description": {
-          "it": "Avocado, melanzane grigliate, pomodoro fresco e rucola fresca. Schiacciata artigianale all'olio del Forno Coverciano.",
-          "en": "Avocado, grilled eggplant, fresh tomatoes and rocket. Artisan Tuscan flatbread from Forno Coverciano.",
-          "de": "Avocado, gegrillte Auberginen, frische Tomaten und frischer Rucola. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Avocat, aubergines grillées, tomates fraîches et roquette fraîche. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Aguacate, Berenjena a la parrilla, Tomate fresco y Rúcula fresca. En schiacciata artesanal con aceite de oliva de Forno Coverciano.",
-          "zh": "牛油果、烤茄子、新鲜番茄、新鲜芝麻菜，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。",
-          "ja": "アボカド、グリルしたなす、フレッシュトマト、フレッシュルッコラを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。"
-        },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/3aef4eb9-1880-4f46-a92a-231d372ba355.jpg"
-      }
-    ]
-  },
-  {
     "id": "le-speciali",
     "name": "Le Speciali",
     "products": [
+      {
+        "id": "la-boscaiola",
+        "name": "La Boscaiola",
+        "image": "/images/menu-digitale/la-boscaiola.webp",
+        "description": {
+          "it": "Prosciutto cotto Gran Biscotto, stracciatella, funghi trifolati con porcini, rucola. Schiacciata del Forno Coverciano.",
+          "en": "Gran Biscotto cooked ham, Stracciatella cheese, Sautéed mushrooms with porcini, Rocket. Schiacciata from Forno Coverciano.",
+          "de": "Gran Biscotto Kochschinken, Stracciatella, Gebratene Pilze mit Steinpilzen, Rucola. Schiacciata vom Forno Coverciano.",
+          "fr": "Jambon cuit Gran Biscotto, Stracciatella, Champignons sautés avec des cèpes, Roquette. Schiacciata du Forno Coverciano.",
+          "es": "Jamón cocido Gran Biscotto, Stracciatella, Setas salteadas con porcini, Rúcula. Schiacciata de Forno Coverciano.",
+          "zh": "Gran Biscotto 熟火腿、Stracciatella 奶油奶酪丝、含牛肝菌的香炒蘑菇、芝麻菜。Forno Coverciano 的 Schiacciata 意式扁面包。",
+          "ja": "Gran Biscotto の加熱ハム、ストラッチャテッラ、ポルチーニ入りきのこのソテー、ルッコラ。Forno Coverciano のスキアッチャータ。"
+        }
+      },
+      {
+        "id": "la-sbriciolona-golosa",
+        "name": "La Sbriciolona Golosa",
+        "image": "/images/menu-digitale/la-sbriciolona-golosa.jpg",
+        "description": {
+          "it": "Sbriciolona artigianale Scarpaccia del Casentino, stracciatella cremosa e melanzane grigliate. Schiacciata artigianale del Forno Coverciano.",
+          "en": "Traditional Tuscan fennel salami from Scarpaccia in Casentino, creamy stracciatella cheese and grilled aubergines. Artisan Tuscan flatbread from Forno Coverciano.",
+          "de": "Handwerkliche Sbriciolona von Scarpaccia aus dem Casentino, cremige Stracciatella und gegrillte Auberginen. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Sbriciolona artisanale de Scarpaccia dans le Casentino, stracciatella crémeuse et aubergines grillées. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Sbriciolona artesanal de Scarpaccia del Casentino (salami toscano con hinojo), Stracciatella (queso fresco con nata) cremosa y Berenjena a la parrilla. En schiacciata artesanal de Forno Coverciano.",
+          "zh": "Scarpaccia del Casentino 手工 Sbriciolona 茴香萨拉米香肠、Stracciatella 奶油奶酪丝、烤茄子，夹入 Forno Coverciano 的手工意式扁面包中。",
+          "ja": "Scarpaccia del Casentino の手作り Sbriciolona（フェンネル入りサラミ）、Stracciatella（生クリームと細く裂いたモッツァレラのフレッシュチーズ）、グリルしたなすを、Forno Coverciano の手作りスキアッチャータで挟みました。"
+        },
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/92031c7b-3862-4365-8162-410d849caeaf.jpg"
+      },
       {
         "id": "la-bresaola",
         "name": "La Bresaola",
@@ -292,6 +240,20 @@
         "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/65a1f51c-c3a8-4813-ac01-cf73dfb98601.jpg"
       },
       {
+        "id": "la-golosa",
+        "name": "La Golosa",
+        "image": "/images/menu-digitale/la-golosa.webp",
+        "description": {
+          "it": "Porchetta di Ariccia IGP, Pecorino, Rucola. Schiacciata del Forno Coverciano.",
+          "en": "Porchetta di Ariccia IGP roast pork, Pecorino cheese, Rocket. Schiacciata from Forno Coverciano.",
+          "de": "Porchetta di Ariccia IGP Schweinebraten, Pecorino, Rucola. Schiacciata vom Forno Coverciano.",
+          "fr": "Porchetta di Ariccia IGP, Pecorino, Roquette. Schiacciata du Forno Coverciano.",
+          "es": "Porchetta di Ariccia IGP, Queso pecorino, Rúcula. Schiacciata de Forno Coverciano.",
+          "zh": "Porchetta di Ariccia IGP 阿里恰烤猪肉、Pecorino 羊奶酪、芝麻菜. Forno Coverciano 的 Schiacciata 意式扁面包.",
+          "ja": "Porchetta di Ariccia IGP のローストポーク、ペコリーノ、ルッコラ. Forno Coverciano のスキアッチャータ."
+        }
+      },
+      {
         "id": "la-battipaglia",
         "name": "La Battipaglia",
         "image": "/images/menu-digitale/la-battipaglia.jpg",
@@ -305,6 +267,213 @@
           "ja": "Scarpaccia del Casentino のトスカーナ産生ハム、Battipaglia 産の水牛乳モッツァレラ、フレッシュトマト、フレッシュルッコラを、Forno Coverciano の手作りスキアッチャータで挟みました。"
         },
         "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/83b48426-2a23-4316-98e2-5684005da259.jpg"
+      },
+      {
+        "id": "la-caprina",
+        "name": "La Caprina",
+        "image": "/images/menu-digitale/la-caprina.jpg",
+        "description": {
+          "it": "Formaggio di capra dal gusto intenso, pomodori secchi e rucola fresca. Schiacciata artigianale del Forno Coverciano.",
+          "en": "Goat cheese with a rich flavor, sun-dried tomatoes and fresh rocket. Artisan Tuscan flatbread from Forno Coverciano.",
+          "de": "Aromatischer Ziegenkäse, getrocknete Tomaten und frischer Rucola. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Fromage de chèvre au goût intense, tomates séchées et roquette fraîche. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Queso de cabra, de sabor intenso, Tomates secos y Rúcula fresca. En schiacciata artesanal de Forno Coverciano.",
+          "zh": "山羊奶酪、番茄干、新鲜芝麻菜，夹入 Forno Coverciano 的手工意式扁面包中。",
+          "ja": "山羊乳のチーズ、ドライトマト、フレッシュルッコラを、Forno Coverciano の手作りスキアッチャータで挟みました。"
+        },
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/278744ca-48a2-4e5f-bb9d-76ff47081e28.jpg"
+      },
+      {
+        "id": "la-mediterranea",
+        "name": "La Mediterranea",
+        "image": "/images/menu-digitale/la-mediterranea.jpg",
+        "description": {
+          "it": "Mozzarella fiordilatte, melanzane grigliate, pomodori secchi e rucola fresca. Schiacciata artigianale del Forno Coverciano.",
+          "en": "Fresh mozzarella, grilled eggplant, sun-dried tomatoes and fresh rocket. Artisan Tuscan flatbread from Forno Coverciano.",
+          "de": "Fior-di-latte-Mozzarella, gegrillte Auberginen, getrocknete Tomaten und frischer Rucola. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Mozzarella fior di latte, aubergines grillées, tomates séchées et roquette fraîche. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Mozzarella fiordilatte (de leche de vaca), Berenjena a la parrilla, Tomates secos y Rúcula fresca. En schiacciata artesanal de Forno Coverciano.",
+          "zh": "Mozzarella fiordilatte 牛奶马苏里拉奶酪、烤茄子、番茄干、新鲜芝麻菜，夹入 Forno Coverciano 的手工意式扁面包中。",
+          "ja": "Mozzarella fiordilatte（牛乳のモッツァレラ）、グリルしたなす、ドライトマト、フレッシュルッコラを、Forno Coverciano の手作りスキアッチャータで挟みました。"
+        },
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/e7c7b6ca-2295-4a41-b5c7-6f40612fa274.jpg"
+      },
+      {
+        "id": "la-stracciatella",
+        "name": "La Stracciatella",
+        "image": "/images/menu-digitale/la-stracciatella.jpg",
+        "description": {
+          "it": "Stracciatella cremosa, pomodoro fresco e rucola fresca. Schiacciata artigianale all'olio del Forno Coverciano.",
+          "en": "Creamy stracciatella cheese, fresh tomatoes and rocket. Artisan Tuscan flatbread from Forno Coverciano.",
+          "de": "Cremige Stracciatella, frische Tomaten und frischer Rucola. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Stracciatella crémeuse, tomates fraîches et roquette fraîche. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Stracciatella (queso fresco con nata) cremosa, Tomate fresco y Rúcula fresca. En schiacciata artesanal con aceite de oliva de Forno Coverciano.",
+          "zh": "Stracciatella 奶油奶酪丝、新鲜番茄、新鲜芝麻菜，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。",
+          "ja": "Stracciatella（生クリームと細く裂いたモッツァレラのフレッシュチーズ）、フレッシュトマト、フレッシュルッコラを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。"
+        },
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/546f724a-ab4d-47e1-a0bc-00e64b9bcbc9.jpg"
+      },
+      {
+        "id": "la-bufalina",
+        "name": "La Bufalina",
+        "image": "/images/menu-digitale/la-bufalina.jpg",
+        "description": {
+          "it": "Mozzarella di bufala di Battipaglia, pomodoro fresco e rucola fresca. Schiacciata artigianale all'olio del Forno Coverciano.",
+          "en": "Buffalo mozzarella from Battipaglia, fresh tomatoes and rocket. Artisan Tuscan flatbread from Forno Coverciano.",
+          "de": "Büffelmozzarella aus Battipaglia, frische Tomaten und frischer Rucola. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Mozzarella de bufflonne de Battipaglia, tomates fraîches et roquette fraîche. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Mozzarella de búfala de Battipaglia, Tomate fresco y Rúcula fresca. En schiacciata artesanal con aceite de oliva de Forno Coverciano.",
+          "zh": "Battipaglia 水牛奶马苏里拉奶酪、新鲜番茄、新鲜芝麻菜，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。",
+          "ja": "Battipaglia 産の水牛乳モッツァレラ、フレッシュトマト、フレッシュルッコラを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。"
+        },
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/3ca63c4c-6b14-4390-8746-2b63ad47f3f0.jpg"
+      }
+    ]
+  },
+  {
+    "id": "le-vegane",
+    "name": "Le Vegane",
+    "products": [
+      {
+        "id": "la-cecina",
+        "name": "La Cecina",
+        "image": "/images/menu-digitale/la-cecina.jpg",
+        "description": {
+          "it": "Cecina toscana di farina di ceci, melanzane grigliate e rucola fresca. Schiacciata artigianale all'olio del Forno Coverciano.",
+          "en": "Traditional Tuscan chickpea flatbread, grilled eggplant and fresh rocket. Artisan Tuscan flatbread from Forno Coverciano.",
+          "de": "Toskanische Cecina aus Kichererbsenmehl, gegrillte Auberginen und frischer Rucola. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Cecina toscane à la farine de pois chiches, aubergines grillées et roquette fraîche. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Cecina toscana (torta de harina de garbanzos), Berenjena a la parrilla y Rúcula fresca. En schiacciata artesanal con aceite de oliva de Forno Coverciano.",
+          "zh": "托斯卡纳 Cecina 鹰嘴豆粉薄饼、烤茄子、新鲜芝麻菜，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。",
+          "ja": "トスカーナの Cecina（ひよこ豆粉の薄焼き）、グリルしたなす、フレッシュルッコラを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。"
+        },
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/91f1d42b-5aff-4f31-a7f5-7400fdd770c8.jpg"
+      },
+      {
+        "id": "l-avocado",
+        "name": "L’Avocado",
+        "image": "/images/menu-digitale/l-avocado.jpg",
+        "description": {
+          "it": "Avocado, melanzane grigliate, pomodoro fresco e rucola fresca. Schiacciata artigianale all'olio del Forno Coverciano.",
+          "en": "Avocado, grilled eggplant, fresh tomatoes and rocket. Artisan Tuscan flatbread from Forno Coverciano.",
+          "de": "Avocado, gegrillte Auberginen, frische Tomaten und frischer Rucola. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Avocat, aubergines grillées, tomates fraîches et roquette fraîche. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Aguacate, Berenjena a la parrilla, Tomate fresco y Rúcula fresca. En schiacciata artesanal con aceite de oliva de Forno Coverciano.",
+          "zh": "牛油果、烤茄子、新鲜番茄、新鲜芝麻菜，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。",
+          "ja": "アボカド、グリルしたなす、フレッシュトマト、フレッシュルッコラを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。"
+        },
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/3aef4eb9-1880-4f46-a92a-231d372ba355.jpg"
+      },
+      {
+        "id": "l-ortolana",
+        "name": "L'Ortolana",
+        "image": "/images/menu-digitale/l-ortolana.jpg",
+        "description": {
+          "it": "Melanzane grigliate, pomodori secchi, pomodoro fresco e rucola fresca. Schiacciata artigianale all'olio del Forno Coverciano.",
+          "en": "Grilled eggplant, sun-dried tomatoes, fresh tomatoes and rocket. Artisan Tuscan flatbread from Forno Coverciano.",
+          "de": "Gegrillte Auberginen, getrocknete Tomaten, frische Tomaten und frischer Rucola. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Aubergines grillées, tomates séchées, tomates fraîches et roquette fraîche. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Berenjena a la parrilla, Tomates secos, Tomate fresco y Rúcula fresca. En schiacciata artesanal con aceite de oliva de Forno Coverciano.",
+          "zh": "烤茄子、番茄干、新鲜番茄、新鲜芝麻菜，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。",
+          "ja": "グリルしたなす、ドライトマト、フレッシュトマト、フレッシュルッコラを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。"
+        },
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/e6369e00-35af-4354-ac03-9390e8290a96.jpg"
+      }
+    ]
+  },
+  {
+    "id": "le-mortadelle-d-eccellenza",
+    "name": "Le Mortadelle d'Eccellenza",
+    "products": [
+      {
+        "id": "la-favola-miglior-mortadella-d-italia",
+        "name": "La Favola – Miglior Mortadella d'Italia",
+        "image": "/images/menu-digitale/la-favola-miglior-mortadella-d-italia.jpg",
+        "description": {
+          "it": "Mortadella Favola Palmieri Gran Riserva, Stracciatella, Pesto di pistacchio, Granella di pistacchio. Schiacciata del Forno Coverciano.",
+          "en": "Favola Palmieri Gran Riserva mortadella, Stracciatella cheese, Pistachio pesto, Chopped pistachios. Schiacciata from Forno Coverciano.",
+          "de": "Mortadella Favola Palmieri Gran Riserva, Stracciatella, Pistazienpesto, Gehackte Pistazien. Schiacciata vom Forno Coverciano.",
+          "fr": "Mortadelle Favola Palmieri Gran Riserva, Stracciatella, Pesto de pistaches, Éclats de pistache. Schiacciata du Forno Coverciano.",
+          "es": "Mortadela Favola Palmieri Gran Riserva, Stracciatella, Pesto de pistacho, Pistachos picados. Schiacciata de Forno Coverciano.",
+          "zh": "Favola Palmieri Gran Riserva 莫塔德拉香肠、Stracciatella 奶油奶酪丝、开心果青酱、开心果碎. Forno Coverciano 的 Schiacciata 意式扁面包.",
+          "ja": "Favola Palmieri Gran Riserva のモルタデッラ、ストラッチャテッラ、ピスタチオペースト、刻んだピスタチオ. Forno Coverciano のスキアッチャータ."
+        },
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/6cd8d821-4b1b-449a-9847-a81833798a9b.jpg"
+      },
+      {
+        "id": "la-genovese-miglior-mortadella-d-italia",
+        "name": "La Genovese – Miglior Mortadella d'Italia",
+        "image": "/images/menu-digitale/la-genovese-miglior-mortadella-d-italia.jpg",
+        "description": {
+          "it": "Mortadella Favola Palmieri Gran Riserva, Burrata, Pesto genovese. Schiacciata del Forno Coverciano.",
+          "en": "Favola Palmieri Gran Riserva mortadella, Burrata cheese, Genoese basil pesto. Schiacciata from Forno Coverciano.",
+          "de": "Mortadella Favola Palmieri Gran Riserva, Burrata, Pesto alla genovese. Schiacciata vom Forno Coverciano.",
+          "fr": "Mortadelle Favola Palmieri Gran Riserva, Burrata, Pesto à la génoise. Schiacciata du Forno Coverciano.",
+          "es": "Mortadela Favola Palmieri Gran Riserva, Burrata, Pesto a la genovesa. Schiacciata de Forno Coverciano.",
+          "zh": "Favola Palmieri Gran Riserva 莫塔德拉香肠、Burrata 布拉塔奶酪、热那亚式罗勒青酱. Forno Coverciano 的 Schiacciata 意式扁面包.",
+          "ja": "Favola Palmieri Gran Riserva のモルタデッラ、ブッラータ、ジェノヴァ風バジルペースト. Forno Coverciano のスキアッチャータ."
+        },
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/a59f46cc-2628-45b7-bc32-f4518e45d741.jpg"
+      },
+      {
+        "id": "mortadella-al-tartufo-e-stracciatella",
+        "name": "La Tartufata",
+        "image": "/images/menu-digitale/mortadella-al-tartufo-e-stracciatella.jpg",
+        "description": {
+          "it": "Mortadella al tartufo, Stracciatella, Salsa al tartufo. Schiacciata del Forno Coverciano.",
+          "en": "Truffle mortadella, Stracciatella cheese, Truffle sauce. Schiacciata from Forno Coverciano.",
+          "de": "Trüffelmortadella, Stracciatella, Trüffelsauce. Schiacciata vom Forno Coverciano.",
+          "fr": "Mortadelle à la truffe, Stracciatella, Sauce à la truffe. Schiacciata du Forno Coverciano.",
+          "es": "Mortadela con trufa, Stracciatella, Salsa de trufa. Schiacciata de Forno Coverciano.",
+          "zh": "松露莫塔德拉香肠、Stracciatella 奶油奶酪丝、松露酱. Forno Coverciano 的 Schiacciata 意式扁面包.",
+          "ja": "トリュフ入りモルタデッラ、ストラッチャテッラ、トリュフソース. Forno Coverciano のスキアッチャータ."
+        },
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/193f566c-2939-49a6-8eb5-4771d25ba471.jpg"
+      },
+      {
+        "id": "la-tartufina-lilly",
+        "name": "La Tartufina – Lilly",
+        "image": "/images/menu-digitale/la-tartufina-lilly.jpg",
+        "description": {
+          "it": "Dedicata alla nostra amica Lilly, che al tartufo non sa proprio resistere! Mortadella al tartufo, burrata cremosa e scaglie di tartufo, nella fragrante schiacciata toscana del Forno Coverciano.",
+          "en": "Dedicated to our friend Lilly, who simply cannot resist truffles! Truffle mortadella, creamy burrata and truffle shavings in our crispy Tuscan flatbread from Forno Coverciano.",
+          "de": "Unserer Freundin Lilly gewidmet, die Trüffeln einfach nicht widerstehen kann! Trüffelmortadella, cremige Burrata und Trüffelspäne. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Dédiée à notre amie Lilly, qui ne résiste jamais à la truffe ! Mortadelle à la truffe, burrata crémeuse et copeaux de truffe. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "¡Dedicada a nuestra amiga Lilly, que no puede resistirse a la trufa! Mortadela con trufa, Burrata (queso fresco relleno de nata) cremosa y Láminas de trufa. En schiacciata artesanal de Forno Coverciano.",
+          "zh": "献给我们无法抗拒松露美味的朋友 Lilly！松露莫塔德拉香肠、Burrata 布拉塔奶酪、松露薄片，夹入 Forno Coverciano 的手工意式扁面包中。",
+          "ja": "トリュフが大好きな友人 Lilly に捧げる一品です。トリュフ入りモルタデッラ、Burrata（ブッラータチーズ）、トリュフのスライスを、Forno Coverciano の手作りスキアッチャータで挟みました。"
+        },
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/42373729949/b6833ff3-0c40-415b-a8a5-c0cfd71cb260.jpg"
+      },
+      {
+        "id": "favola-semplice-miglior-mortadella-d-italia",
+        "name": "Favola Semplice – Miglior Mortadella d'Italia",
+        "image": "/images/menu-digitale/favola-semplice-miglior-mortadella-d-italia.jpg",
+        "description": {
+          "it": "Mortadella Favola Palmieri Gran Riserva, premiata come Miglior Mortadella d'Italia. Servita in fragrante schiacciata toscana all'olio del Forno Coverciano.",
+          "en": "Favola Palmieri Gran Riserva mortadella, awarded Best Mortadella in Italy. Served in crispy Tuscan olive oil flatbread from Forno Coverciano.",
+          "de": "Mortadella Favola Palmieri Gran Riserva, als beste Mortadella Italiens ausgezeichnet. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Mortadelle Favola Palmieri Gran Riserva, récompensée comme meilleure mortadelle d’Italie. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Mortadela Favola Palmieri Gran Riserva. En schiacciata artesanal con aceite de oliva de Forno Coverciano. Con mortadela Favola Palmieri Gran Riserva, premiada como la mejor mortadela de Italia.",
+          "zh": "Favola Palmieri Gran Riserva 莫塔德拉香肠，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。选用曾获意大利最佳莫塔德拉香肠荣誉的 Favola Palmieri Gran Riserva。",
+          "ja": "Favola Palmieri Gran Riserva のモルタデッラを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。イタリア最高のモルタデッラに選ばれた Favola Palmieri Gran Riserva を使用しています。"
+        },
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/873d6210-e5f1-48ce-bc9e-32370fee0a9a.jpg"
+      },
+      {
+        "id": "mortadella-al-tartufo-semplice",
+        "name": "Mortadella al Tartufo Semplice",
+        "image": "/images/menu-digitale/mortadella-al-tartufo-semplice.jpg",
+        "description": {
+          "it": "Mortadella al tartufo dal gusto delicato e dal profumo intenso. Servita in fragrante schiacciata toscana all'olio del Forno Coverciano.",
+          "en": "Truffle mortadella with a delicate taste and rich aroma. Served in crispy Tuscan olive oil flatbread from Forno Coverciano.",
+          "de": "Trüffelmortadella mit mildem Geschmack und intensivem Aroma. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Mortadelle à la truffe au goût délicat et au parfum intense. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Mortadela con trufa. En schiacciata artesanal con aceite de oliva de Forno Coverciano. Una mortadela de sabor delicado y aroma intenso.",
+          "zh": "松露莫塔德拉香肠，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。莫塔德拉香肠口感细腻，松露香气浓郁。",
+          "ja": "トリュフ入りモルタデッラを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。やさしい味わいのモルタデッラに、芳醇なトリュフの香りが広がります。"
+        },
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/e3bac4b7-3284-4d2c-aaf9-aa57a9fdbd19.jpg"
       }
     ]
   },
@@ -312,21 +481,6 @@
     "id": "pastrami",
     "name": "Pastrami",
     "products": [
-      {
-        "id": "pastrami-cheddar-melt",
-        "name": "Pastrami Cheddar Melt",
-        "image": "/images/menu-digitale/pastrami-cheddar-melt-croccante.png",
-        "description": {
-          "it": "Pastrami di vitello, cheddar, cetriolini, cipolla caramellata e salsa alla senape, nella schiacciata del Forno Coverciano.",
-          "en": "Veal pastrami, cheddar, pickles, caramelized onion and mustard sauce, served in schiacciata from Forno Coverciano.",
-          "de": "Kalbspastrami, Cheddar, Gewürzgurken, karamellisierte Zwiebeln und Senfsauce. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Pastrami de veau, cheddar, cornichons, oignons caramélisés et sauce à la moutarde. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Pastrami de ternera, Cheddar, Pepinillos, Cebolla caramelizada y Salsa de mostaza. En schiacciata artesanal de Forno Coverciano.",
-          "zh": "小牛肉 Pastrami 香料腌肉、Cheddar 切达奶酪、腌小黄瓜、焦糖洋葱、芥末酱汁，夹入 Forno Coverciano 的手工意式扁面包中。",
-          "ja": "仔牛肉のパストラミ、Cheddar（チェダーチーズ）、きゅうりのピクルス、玉ねぎのキャラメリゼ、マスタードソースを、Forno Coverciano の手作りスキアッチャータで挟みました。"
-        },
-        "sourceImage": "user-provided: Pastrami Cheddar Melt Croccante.png"
-      },
       {
         "id": "pastrami-fresh",
         "name": "Pastrami Fresh",
@@ -341,57 +495,36 @@
           "ja": "仔牛肉のパストラミ、フレッシュトマト、フレッシュルッコラ、きゅうりのピクルス、マスタードを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。"
         },
         "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/42372500462/e4bdc372-dea2-4330-8fd9-63cac61d2816.jpg"
-      }
-    ]
-  },
-  {
-    "id": "le-classiche",
-    "name": "Le Classiche",
-    "products": [
-      {
-        "id": "la-delicata",
-        "name": "La Delicata",
-        "image": "/images/menu-digitale/la-delicata.jpg",
-        "description": {
-          "it": "Tacchino arrosto, stracciatella cremosa e rucola fresca. Il tutto racchiuso nella fragrante schiacciata toscana con olio del Forno Coverciano.",
-          "en": "Roasted turkey, creamy stracciatella cheese and fresh rocket. All served in our fragrant Tuscan olive oil schiacciata from Forno Coverciano.",
-          "de": "Gebratener Truthahn, cremige Stracciatella und frischer Rucola. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Dinde rôtie, stracciatella crémeuse et roquette fraîche. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Pavo asado, Stracciatella (queso fresco con nata) cremosa y Rúcula fresca. En schiacciata artesanal con aceite de oliva de Forno Coverciano.",
-          "zh": "烤火鸡肉、Stracciatella 奶油奶酪丝、新鲜芝麻菜，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。",
-          "ja": "ローストターキー、Stracciatella（生クリームと細く裂いたモッツァレラのフレッシュチーズ）、フレッシュルッコラを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。"
-        },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/70ccae30-f007-45e7-a437-c3abc150e05c.jpg"
       },
       {
-        "id": "cotto-gran-biscotto-fontina",
-        "name": "Cotto Gran Biscotto Rovagnati & Fontina",
-        "image": "/images/menu-digitale/cotto-gran-biscotto-fontina.jpg",
+        "id": "pastrami-cheddar-melt",
+        "name": "Pastrami Cheddar Melt",
+        "image": "/images/menu-digitale/pastrami-cheddar-melt-croccante.png",
         "description": {
-          "it": "Prosciutto cotto Gran Biscotto Rovagnati e fontina filante. Il tutto racchiuso nella fragrante schiacciata toscana all'olio del Forno Coverciano.",
-          "en": "Gran Biscotto Rovagnati cooked ham and melted Fontina cheese. All wrapped in our fragrant Tuscan olive oil schiacciata from Forno Coverciano.",
-          "de": "Kochschinken Gran Biscotto Rovagnati und geschmolzener Fontina. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Jambon cuit Gran Biscotto Rovagnati et fontina fondante. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Jamón cocido Gran Biscotto Rovagnati y Fontina (queso de leche de vaca) fundida. En schiacciata artesanal con aceite de oliva de Forno Coverciano.",
-          "zh": "Gran Biscotto Rovagnati 熟火腿、Fontina 芳提娜奶酪，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。",
-          "ja": "Gran Biscotto Rovagnati の加熱ハム、Fontina（フォンティーナチーズ）を、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。"
+          "it": "Pastrami di vitello, cheddar, cipolla caramellata, cetriolini e senape. Schiacciata del Forno Coverciano.",
+          "en": "Veal pastrami, Cheddar, Caramelised onion, Pickles, Mustard. Schiacciata from Forno Coverciano.",
+          "de": "Kalbspastrami, Cheddar, Karamellisierte Zwiebeln, Gewürzgurken, Senf. Schiacciata vom Forno Coverciano.",
+          "fr": "Pastrami de veau, Cheddar, Oignons caramélisés, Cornichons, Moutarde. Schiacciata du Forno Coverciano.",
+          "es": "Pastrami de ternera, Cheddar, Cebolla caramelizada, Pepinillos, Mostaza. Schiacciata de Forno Coverciano.",
+          "zh": "小牛肉 Pastrami 香料腌肉、Cheddar 切达奶酪、焦糖洋葱、腌小黄瓜、芥末。Forno Coverciano 的 Schiacciata 意式扁面包。",
+          "ja": "仔牛肉のパストラミ、チェダーチーズ、玉ねぎのキャラメリゼ、きゅうりのピクルス、マスタード。Forno Coverciano のスキアッチャータ。"
         },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/afe802be-b52b-4551-a28b-7f2bb31f0ae3.jpg"
+        "sourceImage": "user-provided: Pastrami Cheddar Melt Croccante.png"
       },
       {
-        "id": "crudo-mozzarella",
-        "name": "Crudo & Mozzarella",
-        "image": "/images/menu-digitale/crudo-mozzarella.jpg",
+        "id": "pastrami-semplice",
+        "name": "Pastrami Semplice",
+        "image": "/images/menu-digitale/pastrami-semplice.jpg",
         "description": {
-          "it": "Prosciutto crudo Toscano, mozzarella fiordilatte e rucola fresca. Il tutto racchiuso nella fragrante schiacciata toscana con olio del Forno Coverciano.",
-          "en": "Tuscan cured ham, fresh mozzarella and rocket. All served in our fragrant Tuscan olive oil schiacciata from Forno Coverciano.",
-          "de": "Toskanischer Rohschinken, Fior-di-latte-Mozzarella und frischer Rucola. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Jambon cru toscan, mozzarella fior di latte et roquette fraîche. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Jamón curado toscano, Mozzarella fiordilatte (de leche de vaca) y Rúcula fresca. En schiacciata artesanal con aceite de oliva de Forno Coverciano.",
-          "zh": "托斯卡纳风干火腿、Mozzarella fiordilatte 牛奶马苏里拉奶酪、新鲜芝麻菜，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。",
-          "ja": "トスカーナ産生ハム、Mozzarella fiordilatte（牛乳のモッツァレラ）、フレッシュルッコラを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。"
+          "it": "Pastrami di vitello e schiacciata Forno Coverciano.",
+          "en": "Veal pastrami and Forno Coverciano schiacciata.",
+          "de": "Kalbspastrami. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Pastrami de veau. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Pastrami de ternera. En schiacciata artesanal de Forno Coverciano.",
+          "zh": "小牛肉 Pastrami 香料腌肉，夹入 Forno Coverciano 的手工意式扁面包中。",
+          "ja": "仔牛肉のパストラミを、Forno Coverciano の手作りスキアッチャータで挟みました。"
         },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/7d3b1023-59c8-43dd-b60b-4c9993dec959.jpg"
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/4ff2eb97-3de4-46c7-a08f-e72b1dd33c3c.jpg"
       }
     ]
   },
@@ -413,6 +546,20 @@
           "ja": "Gran Biscotto Rovagnati の加熱ハムを、Forno Coverciano の手作りスキアッチャータで挟みました。"
         },
         "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/1ae46e9c-8f76-49e3-9481-893447a56ba8.jpg"
+      },
+      {
+        "id": "san-daniele-semplice",
+        "name": "San Daniele Semplice",
+        "image": "/images/menu-digitale/san-daniele-semplice.webp",
+        "description": {
+          "it": "Prosciutto San Daniele. Schiacciata del Forno Coverciano.",
+          "en": "San Daniele cured ham. Schiacciata from Forno Coverciano.",
+          "de": "San-Daniele-Schinken. Schiacciata vom Forno Coverciano.",
+          "fr": "Jambon San Daniele. Schiacciata du Forno Coverciano.",
+          "es": "Jamón San Daniele. Schiacciata de Forno Coverciano.",
+          "zh": "San Daniele 风干火腿. Forno Coverciano 的 Schiacciata 意式扁面包.",
+          "ja": "サン・ダニエーレ産生ハム. Forno Coverciano のスキアッチャータ."
+        }
       },
       {
         "id": "crudo-toscano-semplice",
@@ -445,19 +592,19 @@
         "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/4a703188-2a9c-48ee-a3d6-017e3b0d0c91.jpg"
       },
       {
-        "id": "galantina-semplice",
-        "name": "Galantina Semplice",
-        "image": "/images/menu-digitale/galantina-semplice.jpg",
+        "id": "bresaola-semplice",
+        "name": "Bresaola Semplice",
+        "image": "/images/menu-digitale/bresaola-semplice.jpg",
         "description": {
-          "it": "Galantina di pollo. Schiacciata Forno Coverciano.",
-          "en": "Chicken galantine. Schiacciata bread from Forno Coverciano",
-          "de": "Hühnergalantine. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Galantine de poulet. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Galantina de pollo. En schiacciata artesanal de Forno Coverciano.",
-          "zh": "鸡肉冻卷，夹入 Forno Coverciano 的手工意式扁面包中。",
-          "ja": "鶏肉のガランティーヌを、Forno Coverciano の手作りスキアッチャータで挟みました。"
+          "it": "Bresaola e schiacciata Forno Coverciano.",
+          "en": "Bresaola and Forno Coverciano schiacciata.",
+          "de": "Bresaola. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Bresaola. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Bresaola (carne de vacuno curada). En schiacciata artesanal de Forno Coverciano.",
+          "zh": "Bresaola 风干牛肉，夹入 Forno Coverciano 的手工意式扁面包中。",
+          "ja": "Bresaola（牛肉の生ハム）を、Forno Coverciano の手作りスキアッチャータで挟みました。"
         },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/03f359b4-b523-48db-a01f-f28c44effde5.jpg"
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/e3aba31b-b4e6-4bb0-8692-3c767fc47224.jpg"
       },
       {
         "id": "tacchino-arrosto-semplice",
@@ -475,130 +622,19 @@
         "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/6b116f19-195c-4c79-9c66-eb8f38b5dfcf.jpg"
       },
       {
-        "id": "bresaola-semplice",
-        "name": "Bresaola Semplice",
-        "image": "/images/menu-digitale/bresaola-semplice.jpg",
+        "id": "galantina-semplice",
+        "name": "Galantina Semplice",
+        "image": "/images/menu-digitale/galantina-semplice.jpg",
         "description": {
-          "it": "Bresaola e schiacciata Forno Coverciano.",
-          "en": "Bresaola and Forno Coverciano schiacciata.",
-          "de": "Bresaola. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Bresaola. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Bresaola (carne de vacuno curada). En schiacciata artesanal de Forno Coverciano.",
-          "zh": "Bresaola 风干牛肉，夹入 Forno Coverciano 的手工意式扁面包中。",
-          "ja": "Bresaola（牛肉の生ハム）を、Forno Coverciano の手作りスキアッチャータで挟みました。"
+          "it": "Galantina di pollo. Schiacciata Forno Coverciano.",
+          "en": "Chicken galantine. Schiacciata bread from Forno Coverciano",
+          "de": "Hühnergalantine. In handwerklicher Schiacciata vom Forno Coverciano.",
+          "fr": "Galantine de poulet. Dans une schiacciata artisanale du Forno Coverciano.",
+          "es": "Galantina de pollo. En schiacciata artesanal de Forno Coverciano.",
+          "zh": "鸡肉冻卷，夹入 Forno Coverciano 的手工意式扁面包中。",
+          "ja": "鶏肉のガランティーヌを、Forno Coverciano の手作りスキアッチャータで挟みました。"
         },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/e3aba31b-b4e6-4bb0-8692-3c767fc47224.jpg"
-      },
-      {
-        "id": "pastrami-semplice",
-        "name": "Pastrami Semplice",
-        "image": "/images/menu-digitale/pastrami-semplice.jpg",
-        "description": {
-          "it": "Pastrami di vitello e schiacciata Forno Coverciano.",
-          "en": "Veal pastrami and Forno Coverciano schiacciata.",
-          "de": "Kalbspastrami. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Pastrami de veau. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Pastrami de ternera. En schiacciata artesanal de Forno Coverciano.",
-          "zh": "小牛肉 Pastrami 香料腌肉，夹入 Forno Coverciano 的手工意式扁面包中。",
-          "ja": "仔牛肉のパストラミを、Forno Coverciano の手作りスキアッチャータで挟みました。"
-        },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/4ff2eb97-3de4-46c7-a08f-e72b1dd33c3c.jpg"
-      }
-    ]
-  },
-  {
-    "id": "le-mortadelle-d-eccellenza",
-    "name": "Le Mortadelle d'Eccellenza",
-    "products": [
-      {
-        "id": "mortadella-al-tartufo-semplice",
-        "name": "Mortadella al Tartufo Semplice",
-        "image": "/images/menu-digitale/mortadella-al-tartufo-semplice.jpg",
-        "description": {
-          "it": "Mortadella al tartufo dal gusto delicato e dal profumo intenso. Servita in fragrante schiacciata toscana all'olio del Forno Coverciano.",
-          "en": "Truffle mortadella with a delicate taste and rich aroma. Served in crispy Tuscan olive oil flatbread from Forno Coverciano.",
-          "de": "Trüffelmortadella mit mildem Geschmack und intensivem Aroma. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Mortadelle à la truffe au goût délicat et au parfum intense. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Mortadela con trufa. En schiacciata artesanal con aceite de oliva de Forno Coverciano. Una mortadela de sabor delicado y aroma intenso.",
-          "zh": "松露莫塔德拉香肠，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。莫塔德拉香肠口感细腻，松露香气浓郁。",
-          "ja": "トリュフ入りモルタデッラを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。やさしい味わいのモルタデッラに、芳醇なトリュフの香りが広がります。"
-        },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/e3bac4b7-3284-4d2c-aaf9-aa57a9fdbd19.jpg"
-      },
-      {
-        "id": "favola-semplice-miglior-mortadella-d-italia",
-        "name": "Favola Semplice – Miglior Mortadella d'Italia",
-        "image": "/images/menu-digitale/favola-semplice-miglior-mortadella-d-italia.jpg",
-        "description": {
-          "it": "Mortadella Favola Palmieri Gran Riserva, premiata come Miglior Mortadella d'Italia. Servita in fragrante schiacciata toscana all'olio del Forno Coverciano.",
-          "en": "Favola Palmieri Gran Riserva mortadella, awarded Best Mortadella in Italy. Served in crispy Tuscan olive oil flatbread from Forno Coverciano.",
-          "de": "Mortadella Favola Palmieri Gran Riserva, als beste Mortadella Italiens ausgezeichnet. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Mortadelle Favola Palmieri Gran Riserva, récompensée comme meilleure mortadelle d’Italie. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Mortadela Favola Palmieri Gran Riserva. En schiacciata artesanal con aceite de oliva de Forno Coverciano. Con mortadela Favola Palmieri Gran Riserva, premiada como la mejor mortadela de Italia.",
-          "zh": "Favola Palmieri Gran Riserva 莫塔德拉香肠，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。选用曾获意大利最佳莫塔德拉香肠荣誉的 Favola Palmieri Gran Riserva。",
-          "ja": "Favola Palmieri Gran Riserva のモルタデッラを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。イタリア最高のモルタデッラに選ばれた Favola Palmieri Gran Riserva を使用しています。"
-        },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/873d6210-e5f1-48ce-bc9e-32370fee0a9a.jpg"
-      },
-      {
-        "id": "la-tartufina-lilly",
-        "name": "La Tartufina – Lilly",
-        "image": "/images/menu-digitale/la-tartufina-lilly.jpg",
-        "description": {
-          "it": "Dedicata alla nostra amica Lilly, che al tartufo non sa proprio resistere! Mortadella al tartufo, burrata cremosa e scaglie di tartufo, nella fragrante schiacciata toscana del Forno Coverciano.",
-          "en": "Dedicated to our friend Lilly, who simply cannot resist truffles! Truffle mortadella, creamy burrata and truffle shavings in our crispy Tuscan flatbread from Forno Coverciano.",
-          "de": "Unserer Freundin Lilly gewidmet, die Trüffeln einfach nicht widerstehen kann! Trüffelmortadella, cremige Burrata und Trüffelspäne. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Dédiée à notre amie Lilly, qui ne résiste jamais à la truffe ! Mortadelle à la truffe, burrata crémeuse et copeaux de truffe. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "¡Dedicada a nuestra amiga Lilly, que no puede resistirse a la trufa! Mortadela con trufa, Burrata (queso fresco relleno de nata) cremosa y Láminas de trufa. En schiacciata artesanal de Forno Coverciano.",
-          "zh": "献给我们无法抗拒松露美味的朋友 Lilly！松露莫塔德拉香肠、Burrata 布拉塔奶酪、松露薄片，夹入 Forno Coverciano 的手工意式扁面包中。",
-          "ja": "トリュフが大好きな友人 Lilly に捧げる一品です。トリュフ入りモルタデッラ、Burrata（ブッラータチーズ）、トリュフのスライスを、Forno Coverciano の手作りスキアッチャータで挟みました。"
-        },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/42373729949/b6833ff3-0c40-415b-a8a5-c0cfd71cb260.jpg"
-      },
-      {
-        "id": "mortadella-al-tartufo-e-stracciatella",
-        "name": "Mortadella al Tartufo e Stracciatella",
-        "image": "/images/menu-digitale/mortadella-al-tartufo-e-stracciatella.jpg",
-        "description": {
-          "it": "Mortadella Favola al Tartufo Palmieri, stracciatella cremosa e crema di funghi tartufata. Un incontro di sapori raffinati nella fragrante schiacciata toscana all'olio del Forno Coverciano.",
-          "en": "Palmieri Favola Truffle Mortadella, creamy stracciatella cheese and truffle mushroom cream. A delicious combination served in crispy Tuscan olive oil flatbread from Forno Coverciano.",
-          "de": "Mortadella Favola al Tartufo von Palmieri, cremige Stracciatella und getrüffelte Pilzcreme. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Mortadelle Favola à la truffe Palmieri, stracciatella crémeuse et crème de champignons à la truffe. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Mortadela Favola al Tartufo de Palmieri, Stracciatella (queso fresco con nata) cremosa y Crema de setas con trufa. En schiacciata artesanal con aceite de oliva de Forno Coverciano. Una combinación de sabores refinados.",
-          "zh": "Palmieri 的 Favola al Tartufo 松露莫塔德拉香肠、Stracciatella 奶油奶酪丝、松露蘑菇酱，夹入 Forno Coverciano 的橄榄油手工意式扁面包中。带来细腻丰富的风味搭配。",
-          "ja": "Palmieri の Favola al Tartufo（トリュフ入りモルタデッラ）、Stracciatella（生クリームと細く裂いたモッツァレラのフレッシュチーズ）、トリュフ風味のきのこクリームを、Forno Coverciano のオリーブオイルを使った手作りスキアッチャータで挟みました。洗練された味わいの組み合わせをお楽しみください。"
-        },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/193f566c-2939-49a6-8eb5-4771d25ba471.jpg"
-      },
-      {
-        "id": "la-favola-miglior-mortadella-d-italia",
-        "name": "La Favola – Miglior Mortadella d'Italia",
-        "image": "/images/menu-digitale/la-favola-miglior-mortadella-d-italia.jpg",
-        "description": {
-          "it": "Mortadella Favola gran Riserva -La Miglior Mortadella d'Italia, stracciatella e granella di pistacchio, nella schiacciata del Forno Coverciano.",
-          "en": "Mortadella, stracciatella cheese and chopped pistachios, served in schiacciata from Forno Coverciano.",
-          "de": "Mortadella Favola Gran Riserva, als beste Mortadella Italiens ausgezeichnet, mit Stracciatella und gehackten Pistazien. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Mortadelle Favola Gran Riserva, récompensée comme meilleure mortadelle d’Italie, stracciatella et éclats de pistache. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Mortadela Favola Palmieri Gran Riserva, Stracciatella (queso fresco con nata) y Pistachos picados. En schiacciata artesanal de Forno Coverciano. Con mortadela Favola Palmieri Gran Riserva, premiada como la mejor mortadela de Italia.",
-          "zh": "Favola Palmieri Gran Riserva 莫塔德拉香肠、Stracciatella 奶油奶酪丝、开心果碎，夹入 Forno Coverciano 的手工意式扁面包中。选用曾获意大利最佳莫塔德拉香肠荣誉的 Favola Palmieri Gran Riserva。",
-          "ja": "Favola Palmieri Gran Riserva のモルタデッラ、Stracciatella（生クリームと細く裂いたモッツァレラのフレッシュチーズ）、刻んだピスタチオを、Forno Coverciano の手作りスキアッチャータで挟みました。イタリア最高のモルタデッラに選ばれた Favola Palmieri Gran Riserva を使用しています。"
-        },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/6cd8d821-4b1b-449a-9847-a81833798a9b.jpg"
-      },
-      {
-        "id": "la-genovese-miglior-mortadella-d-italia",
-        "name": "La Genovese – Miglior Mortadella d'Italia",
-        "image": "/images/menu-digitale/la-genovese-miglior-mortadella-d-italia.jpg",
-        "description": {
-          "it": "Mortadella Favola Palmieri Gran Riserva, premiata come miglior mortadella d'Italia, stracciatella cremosa e pesto alla genovese. Schiacciata artigianale del Forno Coverciano.",
-          "en": "Mortadella Favola Palmieri Gran Riserva, awarded Best Mortadella in Italy, creamy stracciatella cheese and Genoese basil pesto. Artisan Tuscan flatbread from Forno Coverciano.",
-          "de": "Mortadella Favola Palmieri Gran Riserva, als beste Mortadella Italiens ausgezeichnet, cremige Stracciatella und Pesto alla genovese. In handwerklicher Schiacciata vom Forno Coverciano.",
-          "fr": "Mortadelle Favola Palmieri Gran Riserva, récompensée comme meilleure mortadelle d’Italie, stracciatella crémeuse et pesto à la génoise. Dans une schiacciata artisanale du Forno Coverciano.",
-          "es": "Mortadela Favola Palmieri Gran Riserva, Stracciatella (queso fresco con nata) cremosa y Pesto a la genovesa. En schiacciata artesanal de Forno Coverciano. Con mortadela Favola Palmieri Gran Riserva, premiada como la mejor mortadela de Italia.",
-          "zh": "Favola Palmieri Gran Riserva 莫塔德拉香肠、Stracciatella 奶油奶酪丝、热那亚式罗勒青酱，夹入 Forno Coverciano 的手工意式扁面包中。选用曾获意大利最佳莫塔德拉香肠荣誉的 Favola Palmieri Gran Riserva。",
-          "ja": "Favola Palmieri Gran Riserva のモルタデッラ、Stracciatella（生クリームと細く裂いたモッツァレラのフレッシュチーズ）、ジェノヴァ風バジルペーストを、Forno Coverciano の手作りスキアッチャータで挟みました。イタリア最高のモルタデッラに選ばれた Favola Palmieri Gran Riserva を使用しています。"
-        },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/a59f46cc-2628-45b7-bc32-f4518e45d741.jpg"
+        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/03f359b4-b523-48db-a01f-f28c44effde5.jpg"
       }
     ]
   },
