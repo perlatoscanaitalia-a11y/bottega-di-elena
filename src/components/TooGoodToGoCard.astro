@@ -1,0 +1,15 @@
+---
+import BrandServiceCard from './BrandServiceCard.astro';
+import {tooGoodToGo,tooGoodToGoCopy} from '../data/too-good-to-go';
+const {href,image,width,height}=tooGoodToGo;
+---
+<BrandServiceCard id="too-good-to-go" kind="tgtg" {href} {image} {width} {height} alt={tooGoodToGoCopy.it.alt} title="Too Good To Go" description={tooGoodToGoCopy.it.description}/>
+<script>
+import {tooGoodToGoCopy} from '../data/too-good-to-go';
+document.querySelectorAll<HTMLElement>('[data-tgtg-card]').forEach(card=>{
+ const apply=(lang:string)=>{if(!(lang in tooGoodToGoCopy))return;const t=tooGoodToGoCopy[lang as keyof typeof tooGoodToGoCopy];card.lang=lang==='zh'?'zh-Hans':lang;card.querySelector<HTMLImageElement>('img')!.alt=t.alt;card.querySelector<HTMLElement>('[data-tgtg-description]')!.textContent=t.description;};
+ window.addEventListener('elena:language-change',event=>{const lang=(event as CustomEvent<{lang:string}>).detail?.lang;if(lang)apply(lang);});
+ const select=document.querySelector<HTMLSelectElement>('[data-site-language]');if(select)apply(select.value.split('/')[2]);
+});
+</script>
+

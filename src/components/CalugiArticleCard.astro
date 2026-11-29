@@ -1,0 +1,6 @@
+---
+import {articlePath} from '../data/calugi/config';
+import {ui} from '../data/calugi/ui';
+---
+<a class="calugi-card" href={articlePath('it')}><img src="/images/calugi/tagliolini-800.webp" srcset="/images/calugi/tagliolini-480.webp 480w, /images/calugi/tagliolini-800.webp 800w, /images/calugi/tagliolini-1200.webp 1200w" sizes="(min-width: 800px) 42vw, 92vw" width="1536" height="1024" alt={ui.it.alts[0]} loading="lazy" decoding="async"/><div><p class="eyebrow">Dal blog · Stefania Calugi</p><h2>{ui.it.card}</h2><p>Affettato di tartufo estivo in olio di semi di girasole: come sceglierlo, dosarlo e portarlo in tavola.</p><span class="text-link">{ui.it.read} →</span><small>{ui.it.photo}</small></div></a>
+<style>.calugi-card{display:grid;grid-template-columns:1fr 1.2fr;gap:2rem;align-items:center;background:#f4eee3;border:1px solid #d9c69e;border-radius:1.2rem;overflow:hidden;text-decoration:none;color:inherit;margin:1.5rem 0}.calugi-card img{width:100%;height:auto;display:block}.calugi-card div{padding:1.6rem 1.6rem 1.6rem 0}.calugi-card h2{font-size:clamp(1.6rem,2.5vw,2.3rem);line-height:1.15}.calugi-card small{display:block;font-size:.75rem;color:#685d52;margin-top:.8rem}@media(max-width:700px){.calugi-card{grid-template-columns:1fr;gap:0}.calugi-card div{padding:1.3rem}}</style>

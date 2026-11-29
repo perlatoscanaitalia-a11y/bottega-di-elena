@@ -1,0 +1,7 @@
+---
+import CalugiArticle from '../../../components/CalugiArticle.astro';
+import {languages,type CalugiLanguage} from '../../../data/calugi/config';
+export function getStaticPaths(){return languages.filter(lang=>lang!=='it').map(lang=>({params:{lang},props:{lang}}));}
+const {lang}=Astro.props as {lang:CalugiLanguage};
+---
+<CalugiArticle {lang}/>

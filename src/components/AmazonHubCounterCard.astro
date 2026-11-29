@@ -1,0 +1,13 @@
+---
+import BrandServiceCard from './BrandServiceCard.astro';
+import {amazonHubCounter,amazonHubCounterCopy} from '../data/amazon-hub-counter';
+---
+<BrandServiceCard id="amazon-hub-counter" kind="amazon" {...amazonHubCounter} alt={amazonHubCounterCopy.it.alt} title="Amazon Hub Counter" description={amazonHubCounterCopy.it.description}/>
+<script>
+import {amazonHubCounterCopy} from '../data/amazon-hub-counter';
+document.querySelectorAll<HTMLElement>('[data-amazon-card]').forEach(card=>{
+ const apply=(lang:string)=>{if(!(lang in amazonHubCounterCopy))return;const t=amazonHubCounterCopy[lang as keyof typeof amazonHubCounterCopy];card.lang=lang==='zh'?'zh-Hans':lang;card.querySelector<HTMLImageElement>('img')!.alt=t.alt;card.querySelector<HTMLElement>('[data-service-description]')!.textContent=t.description;};
+ window.addEventListener('elena:language-change',event=>{const lang=(event as CustomEvent<{lang:string}>).detail?.lang;if(lang)apply(lang);});
+ const select=document.querySelector<HTMLSelectElement>('[data-site-language]');if(select)apply(select.value.split('/')[2]);
+});
+</script>

@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BottegaSeason from './BottegaSeason.astro';
+import {languages,texts,pagePath,giftPath,giftOrder,selection,type Language} from '../data/bottega-season';
+import {site} from '../data/site';
+interface Props{lang:Language;giftPage?:boolean}
+const {lang,giftPage=false}=Astro.props,t=texts[lang],path=giftPage?giftPath(lang):pagePath(lang),title=giftPage?t.giftTitle:t.title,description=giftPage?t.giftIntro:t.intro;
+const localizedPath=giftPage?giftPath:pagePath;
+const products=selection.filter(p=>p.enabled).sort((a,b)=>{const rank=(id:string)=>giftOrder.indexOf(id)<0?giftOrder.length:giftOrder.indexOf(id);return rank(a.id)-rank(b.id)});
+const schema={'@context':'https://schema.org','@type':'CollectionPage',name:title,description,inLanguage:lang,url:new URL(path,site.url).href,mainEntity:{'@type':'ItemList',itemListElement:products.map((p,i)=>({'@type':'ListItem',position:i+1,name:p.id==='oil'?t.oilPromoName:t[p.title],url:new URL(giftPath(lang)+'#'+p.id,site.url).href}))}};
+---
+<BaseLayout lang={lang} title={title+' | PANIFICIO ELENA Firenze'} {description} {path} structuredData={schema}>
+ <Fragment slot="head">{languages.map(code=><link rel="alternate" hreflang={code==='zh'?'zh-Hans':code} href={new URL(localizedPath(code),site.url)}/>)}<link rel="alternate" hreflang="x-default" href={new URL(localizedPath('it'),site.url)}/></Fragment>
+ <BottegaSeason {lang} {giftPage}/>
+</BaseLayout>

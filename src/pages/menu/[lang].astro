@@ -10,6 +10,8 @@ import { ingredientsFor } from '../../data/menu-digitale/ingredienti';
 import { orderCopy } from '../../data/menu-digitale/ordini';
 import MenuDietBadge from '../../components/MenuDietBadge.astro';
 import { verifiedDietFor } from '../../data/menu-digitale/verifica-diete';
+import {articlePath} from '../../data/calugi/config';
+import {ui as calugiUi} from '../../data/calugi/ui';
 export function getStaticPaths() { return languages.map(lang=>({params:{lang}})); }
 const lang = Astro.params.lang as Language;
 const t = copy[lang];
@@ -49,6 +51,7 @@ const schema = {'@context':'https://schema.org','@type':'Menu','@id':site.url+`/
             <img src={product.image.replace(/\.[^.]+$/, '-optimized.webp')} alt={product.name} width="1000" height="750" loading={index===0&&i<2?'eager':'lazy'} fetchpriority={index===0&&i===0?'high':'auto'} decoding="async"/>
           </div>
           <div class="product-copy"><p class="product-description">{product.description[lang]}</p><p class="ingredient-label">{t.ingredients}</p><ul class="ingredients-list">{ingredientsFor(product.id,lang).map(ingredient=><li>{ingredient.label}</li>)}</ul></div>
+          {product.id === 'la-tartufina-lilly' && <p class="product-description"><a href={articlePath(lang)}>{calugiUi[lang].menuLink} →</a></p>}
           <MenuOrder product={product} lang={lang} ingredients={ingredientsFor(product.id,lang)}/>
         </article>)}</div>
       </section>)}

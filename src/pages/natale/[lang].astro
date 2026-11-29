@@ -1,0 +1,7 @@
+---
+import NatalePage from '../../components/NatalePage.astro';
+import {languages} from '../../data/bottega-season';
+export function getStaticPaths(){return languages.filter(l=>l!=='it').map(lang=>({params:{lang},props:{lang}}));}
+const {lang}=Astro.props;
+---
+<NatalePage {lang}/>

@@ -1,0 +1,54 @@
+---
+import {texts as seasonTexts,pagePath} from '../data/bottega-season';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import {site} from '../data/site';
+import {languages,languageNames,articlePath,published,promotionEnds,sources,type CalugiLanguage} from '../data/calugi/config';
+import {ui} from '../data/calugi/ui';
+import {getArticle,renderMarkdown,escapeHtml} from '../data/calugi/render';
+interface Props {lang:CalugiLanguage}
+const {lang}=Astro.props,t=ui[lang],a=getArticle(lang),path=articlePath(lang),canonical=new URL(path,site.url).href;
+// Commercial information is maintained on the seasonal page; recipes stay unchanged.
+a.faqs.at(-1)!.answer=seasonTexts[lang].contact;
+const srcset=(id:string)=>[480,800,1200,1536].map(w=>`/images/calugi/${id}-${w}.webp ${w}w`).join(', ');
+let body=renderMarkdown(a.body);
+a.recipes.forEach((r,i)=>{
+ // The heading includes its human-readable recipe number in the Markdown.
+ const original=`<h3>${i+1}. ${escapeHtml(r.title)}</h3>`;
+ const image=`<figure class="calugi-recipe-photo"><img src="/images/calugi/${r.id}-800.webp" srcset="${srcset(r.id)}" sizes="(min-width: 1000px) 820px, 94vw" width="1536" height="1024" alt="${escapeHtml(t.alts[i])}" loading="lazy" decoding="async"/><figcaption>${escapeHtml(t.photo)}</figcaption></figure>`;
+ body=body.replace(original,`<h3 id="${r.id}">${i+1}. ${escapeHtml(r.title)}</h3>`+image);
+});
+const product={'@type':'Product','@id':canonical+'#product',name:t.product+' · '+t.portion,description:t.portion,image:site.url+'/images/calugi/barattolo-originale.webp',brand:{'@type':'Brand',name:'Stefania Calugi'},isRelatedTo:{'@id':site.url+'/#attivita'}};
+const graph={'@context':'https://schema.org','@graph':[
+ {'@type':'BlogPosting','@id':canonical+'#article',headline:a.title,description:t.description,inLanguage:t.locale,datePublished:published,dateModified:published,mainEntityOfPage:canonical,image:site.url+'/images/calugi/tagliolini-1536.webp',author:{'@type':'Organization',name:'PANIFICIO ELENA',url:site.url},publisher:{'@id':site.url+'/#attivita'},citation:sources.map(s=>s.url),about:{'@id':canonical+'#product'},hasPart:a.recipes.map(r=>({'@id':canonical+'#'+r.id}))},
+ {'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:site.url+'/'},{'@type':'ListItem',position:2,name:'Blog',item:site.url+'/blog/'},{'@type':'ListItem',position:3,name:a.title,item:canonical}]},
+ product,
+ ...a.recipes.map(r=>({'@type':'Recipe','@id':canonical+'#'+r.id,name:r.title,description:r.title,inLanguage:t.locale,image:[site.url+`/images/calugi/${r.id}-1536.webp`],author:{'@type':'Organization',name:'PANIFICIO ELENA'},recipeYield:'2',prepTime:`PT${r.prep}M`,cookTime:`PT${r.cook}M`,totalTime:`PT${r.prep+r.cook}M`,recipeCuisine:'Italian',recipeIngredient:r.ingredients,recipeInstructions:r.steps.map((text,i)=>({'@type':'HowToStep',position:i+1,text}))})),
+ {'@type':'FAQPage','@id':canonical+'#faq',mainEntity:a.faqs.map(f=>({'@type':'Question',name:f.question,acceptedAnswer:{'@type':'Answer',text:f.answer}}))}
+]};
+const whatsapp=`https://wa.me/${site.phoneHref.replace(/\D/g,'')}?text=${encodeURIComponent(t.message)}`;
+---
+<BaseLayout lang={t.locale} ogLocale={t.og} title={t.title} description={t.description} {path} image="/images/calugi/tagliolini-1536.webp" imageAlt={t.alts[0]} imageWidth={1536} imageHeight={1024} ogType="article">
+ <Fragment slot="head">
+  {languages.map(code=><link rel="alternate" hreflang={code==='zh'?'zh-Hans':code} href={new URL(articlePath(code),site.url)}/>)}
+  <link rel="alternate" hreflang="x-default" href={new URL(articlePath('it'),site.url)}/>
+ </Fragment>
+ <script is:inline id="calugi-schema" type="application/ld+json" set:html={JSON.stringify(graph).replace(/</g,'\u003c')}/>
+ <article class="calugi-article shell" lang={t.locale} data-calugi-article data-promo-end={promotionEnds} data-price-answer={t.priceAnswer}>
+  <nav class="calugi-top" aria-label={t.language}><a href="/blog/">Blog</a><div>{languages.map((code,i)=><a href={articlePath(code)} lang={code} hreflang={code==='zh'?'zh-Hans':code} aria-current={code===lang?'page':undefined}>{languageNames[i]}</a>)}</div></nav>
+  <header class="calugi-hero"><div><p class="eyebrow">{t.eyebrow}</p><h1>{a.title}</h1><p class="calugi-date">{t.date}</p><a class="button" href={`/menu/${lang}/`}>{t.menu}</a></div><figure class="calugi-jar"><div class="calugi-jar-stage"><div class="calugi-jar-light"><img src="/images/calugi/barattolo-originale.webp" width="262" height="401" alt={t.jarAlt} fetchpriority="high" decoding="async"/></div></div><figcaption>{t.jar}</figcaption><a class="calugi-original" href="/images/calugi/barattolo-originale.webp" aria-label={t.jarAlt}>↗</a></figure></header>
+  <div class="calugi-reading">
+   <div class="calugi-intro" set:html={renderMarkdown(a.intro)}/>
+   <p><a class="button" href={pagePath(lang)}>{seasonTexts[lang].title} · {seasonTexts[lang].contact}</a></p>
+   <div class="calugi-prose" set:html={body}/>
+   <section class="calugi-faq" id="faq"><h2>{t.faq}</h2>{a.faqs.map((f,i)=><details><summary>{f.question}</summary><p data-calugi-price-faq={i===a.faqs.length-1?'':undefined}>{f.answer}</p></details>)}</section>
+   <aside class="calugi-visit"><h2>{t.visit}</h2><p><strong>{site.name}</strong><br/>{site.address.street} · {site.address.postalCode} {site.address.city}<br/>{site.address.note}</p><p><a href={site.phoneHref}>{site.phone}</a> · <a href={site.emailHref}>{site.email}</a></p>{site.hours.map((h,i)=><p>{t.days[i]}: <strong>{h.ranges.length?h.ranges.map(r=>r.opens+'–'+r.closes).join(' / '):t.closed}</strong></p>)}<div class="calugi-actions"><a class="button" href={`/menu/${lang}/`}>{t.menu}</a><a class="button" href={whatsapp}>{t.cta}</a><a class="button button-outline" href={site.mapsUrl}>{t.directions}</a></div></aside>
+   <p><a href={`/blog/tartufo-nero-estivo-ricette/${lang==='it'?'':lang+'/'}`}>{t.related} →</a></p>
+   <section class="calugi-sources"><h2>{t.sources}</h2><p>{t.editorial}</p><ul>{sources.map(s=><li><a href={s.url}>{s.name}</a></li>)}</ul></section>
+  </div>
+ </article>
+</BaseLayout>
+
+<style>
+ .calugi-article{padding-top:2rem;padding-bottom:4rem;color:#352a25}.calugi-top{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;font-size:.9rem}.calugi-top div{display:flex;gap:.55rem;flex-wrap:wrap}.calugi-top a{padding:.4rem .6rem;border-radius:4px}.calugi-top [aria-current=page]{background:#731e32;color:white}.calugi-hero{display:grid;grid-template-columns:1.4fr .8fr;align-items:center;gap:3rem;margin:2rem 0 3rem}.calugi-hero h1{font-size:clamp(2.2rem,4.3vw,4.6rem);line-height:1.1;max-width:19ch}.calugi-date{font-size:.9rem;margin:1.5rem 0}.calugi-jar{margin:0;position:relative}.calugi-jar-stage{border-radius:1.1rem;min-height:420px;display:grid;place-items:center;background:radial-gradient(ellipse at 45% 15%,#fffdf7,#e5d7c6);overflow:hidden}.calugi-jar-light{filter:drop-shadow(0 12px 12px #4e382544)}.calugi-jar img{display:block;width:262px;height:401px;max-width:100%;object-fit:contain;filter:brightness(1.09);clip-path:polygon(6% 7%,16% 4.5%,33% 4%,68% 4.5%,86% 7%,89% 10%,87% 15%,83% 18%,84% 27%,85% 44%,83% 58%,81% 70%,77% 77%,70% 80%,57% 82%,39% 81%,23% 79%,17% 74%,13% 66%,10% 54%,9% 38%,11% 27%,14% 20%,12% 16%,6% 14%)}.calugi-original{position:absolute;bottom:.5rem;right:.5rem}.calugi-jar figcaption,.calugi-recipe-photo figcaption{font-size:.82rem;line-height:1.5;margin-top:.6rem;color:#65594e}.calugi-reading{max-width:840px;margin:auto;font-size:1.06rem;line-height:1.8}.calugi-reading p{margin:1rem 0}.calugi-intro{font-size:1.14rem}.calugi-prose :global(h2),.calugi-faq h2,.calugi-sources h2{font-size:clamp(1.7rem,3vw,2.2rem);line-height:1.2;margin:3rem 0 1rem}.calugi-prose :global(h3){font-size:1.65rem;margin:3rem 0 1rem;scroll-margin-top:7rem}.calugi-prose :global(li){margin:.7rem 0}.calugi-prose :global(ol){padding-left:1.6rem}.calugi-prose :global(.calugi-recipe-photo){margin:1.2rem 0}.calugi-prose :global(.calugi-recipe-photo img){display:block;width:100%;height:auto;border-radius:1rem}.calugi-prose :global(.calugi-recipe-photo figcaption){font-size:.82rem;line-height:1.5;color:#65594e;margin-top:.5rem}.calugi-prose :global(.calugi-table){overflow:auto;margin:1.5rem 0}.calugi-prose :global(table){border-collapse:collapse;width:100%;font-size:.94rem}.calugi-prose :global(td),.calugi-prose :global(th){padding:.8rem;border:1px solid #dfd4c7;text-align:left;vertical-align:top}.calugi-prose :global(th){background:#f3ecdf}.calugi-promo{background:linear-gradient(130deg,#521023,#7f263a);color:#fff7df;border:2px solid #d8b761;border-radius:1.2rem;padding:2rem;margin:2rem 0;box-shadow:0 12px 28px #52102317}.calugi-promo h2{color:#f5d476;font-size:2rem;margin:.4rem 0}.calugi-promo .eyebrow{color:#f4d57e}.calugi-portion{font-weight:650}.calugi-price{display:flex;gap:2rem;flex-wrap:wrap;align-items:center}.calugi-price strong{font-size:3.6rem;line-height:1.2;color:#f6d475;display:block}.calugi-saving{color:#f6d475;font-size:1.2rem;font-weight:750}.calugi-expiry{font-weight:650;border-top:1px solid #d8b76166;padding-top:1rem}.calugi-promo .button{background:#f0cf77;color:#4e1022;border-color:#f0cf77;white-space:normal;text-align:center}.calugi-faq details{border-bottom:1px solid #daccba;padding:1rem 0}.calugi-faq summary{cursor:pointer;font-weight:700;line-height:1.5}.calugi-visit{background:#f3ecdf;padding:1.5rem;border-radius:1rem;margin:3rem 0}.calugi-visit h2{font-size:1.8rem}.calugi-actions{display:flex;gap:.8rem;flex-wrap:wrap}.calugi-actions .button{white-space:normal}.calugi-sources{border-top:1px solid #daccba;margin-top:2.5rem;font-size:.9rem;overflow-wrap:anywhere}.calugi-reading a{overflow-wrap:anywhere}.calugi-article a:focus-visible,.calugi-article summary:focus-visible{outline:3px solid #a66b15;outline-offset:4px}
+ @media(max-width:700px){.calugi-hero{grid-template-columns:1fr;gap:1.5rem;margin-top:1.7rem}.calugi-hero h1{max-width:none}.calugi-jar-stage{min-height:355px}.calugi-jar img{width:235px;height:auto}.calugi-reading{font-size:1rem}.calugi-promo{padding:1.3rem}.calugi-price{gap:1rem}.calugi-price strong{font-size:3.2rem}.calugi-prose :global(th),.calugi-prose :global(td){padding:.55rem}.calugi-actions{display:grid}.calugi-top div{gap:.25rem}.calugi-top a{padding:.35rem}.calugi-visit{padding:1.2rem}}
+</style>
