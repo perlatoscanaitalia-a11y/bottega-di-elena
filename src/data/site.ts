@@ -24,8 +24,8 @@
     note: 'Altezza Via Masaccio 184 nero',
   },
   hours: [
-    { label: 'Lunedì–Venerdì', display: '8:00–14:00 e 16:00–19:30', days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], ranges: [{ opens: '08:00', closes: '14:00' }, { opens: '16:00', closes: '19:30' }] },
-    { label: 'Sabato', display: '9:00–13:30', days: ['Saturday'], ranges: [{ opens: '09:00', closes: '13:30' }] },
+    { label: 'Lunedì–Venerdì', display: '07:30–14:00 e 16:00–19:30', days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], ranges: [{ opens: '07:30', closes: '14:00' }, { opens: '16:00', closes: '19:30' }] },
+    { label: 'Sabato', display: '09:00–13:30', days: ['Saturday'], ranges: [{ opens: '09:00', closes: '13:30' }] },
     { label: 'Domenica', display: 'Chiuso', days: ['Sunday'], ranges: [] },
   ],
   elena: { enabled: false, url: '', label: 'Fai la spesa con PANIFICIO ELENA' },

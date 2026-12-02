@@ -120,7 +120,7 @@ Chez **PANIFICIO ELENA – Bottega dei Sapori Toscani**, **Via Masaccio 16 Rosso
 
 Téléphone et WhatsApp : [+39 327 003 4324](tel:+393270034324). Courriel : [info@bottegadielena.it](mailto:info@bottegadielena.it).
 
-Horaires habituels : lundi–vendredi **8:00–14:00 et 16:00–19:30** ; samedi **9:00–13:30** ; fermé le dimanche. Faites confirmer le retrait pendant les fêtes sans supposer d’ouverture exceptionnelle.
+Horaires habituels : lundi–vendredi **07:30–14:00 et 16:00–19:30** ; samedi **09:00–13:30** ; fermé le dimanche. Faites confirmer le retrait pendant les fêtes sans supposer d’ouverture exceptionnelle.
 
 [Itinéraire](https://www.google.com/maps?cid=11883190092574391768) · [Menu des schiacciate](/menu/fr/) · [Précédent guide général de la truffe](/blog/tartufo-nero-estivo-ricette/fr/).
 
