@@ -1,0 +1,27 @@
+---
+import copy from '../data/menu-digitale/ritiro-i18n.json';
+import type { Language } from '../data/menu-digitale/lingue';
+import '../styles/menu-pickup.css';
+interface Props { lang: Language; productId: string; }
+const {lang,productId} = Astro.props;
+const t = copy[lang];
+---
+<section class="pickup-card">
+  <div class="pickup-offer">
+    <strong>{t.discount}</strong>
+    <p class="pickup-scope"><b>{t.scope}</b></p>
+    <p>{t.request}</p>
+    <p class="pickup-loyalty">{t.loyalty}</p>
+  </div>
+  <div class="pickup-action">
+    <div class="pickup-fields" data-pickup-fields hidden id={`pickup-${productId}`}>
+      <label><span>{t.date}</span><input type="date" data-pickup-date required /></label>
+      <label><span>{t.time}</span><select data-pickup-time required disabled><option value="">{t.placeholder}</option></select></label>
+    </div>
+    <p class="pickup-availability" data-pickup-availability role="status" hidden>{t.unavailable}</p>
+    <a class="order-whatsapp" data-whatsapp data-pickup-link href={`#pickup-${productId}`} aria-disabled="true" target="_blank" rel="noopener noreferrer">{t.whatsapp}</a>
+    <p class="pickup-confirm">{t.confirm}</p>
+    <noscript><p class="pickup-confirm">{t.noScript}</p></noscript>
+  </div>
+</section>
+<p class="pickup-delivery">{t.delivery}</p>

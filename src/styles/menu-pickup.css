@@ -1,0 +1,101 @@
+.pickup-card {
+  background: #eaf0e8;
+  border: 1px solid #aa9158;
+  border-radius: 0.8rem;
+  color: #203d31;
+  overflow: hidden;
+}
+.pickup-offer {
+  background: #254d3d;
+  color: #fffaf0;
+  padding: 1rem 1.1rem;
+}
+.pickup-offer p, .pickup-confirm, .pickup-delivery, .pickup-availability {
+  margin: 0;
+}
+.pickup-offer > * + * {
+  margin-top: 0.38rem;
+}
+.pickup-offer strong {
+  display: block;
+  color: #f5d992;
+  font-size: clamp(1.15rem, 3vw, 1.5rem);
+  line-height: 1.25;
+  letter-spacing: 0.025em;
+}
+.pickup-loyalty {
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+.pickup-comparison {
+  color: #efe3cd;
+  font-size: 0.81rem;
+  line-height: 1.5;
+}
+.pickup-action {
+  display: grid;
+  gap: 0.65rem;
+  padding: 0.9rem;
+}
+.pickup-action [hidden] {
+  display: none;
+}
+.pickup-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+  gap: 0.55rem;
+}
+.pickup-fields label {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+.pickup-fields input, .pickup-fields select {
+  display: block;
+  min-width: 0;
+  width: 100%;
+  min-height: 2.75rem;
+  border: 1px solid #829489;
+  border-radius: 0.5rem;
+  background: #fffdf6;
+  color: #203d31;
+  padding: 0.45rem 0.5rem;
+  font: inherit;
+  font-size: 1rem;
+}
+.pickup-card .pickup-action .order-whatsapp {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.9rem;
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border-radius: 0.55rem;
+  background: #254d3d;
+  color: #fffaf0;
+  font-weight: 750;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.pickup-card .pickup-action .order-whatsapp:hover {
+  background: #1b392d;
+}
+.pickup-action :focus-visible {
+  outline: 3px solid #755724;
+  outline-offset: 3px;
+}
+.pickup-confirm, .pickup-availability {
+  font-size: 0.83rem;
+  line-height: 1.45;
+}
+.pickup-availability {
+  color: #7e2920;
+}
+.pickup-delivery {
+  margin-top: 0.7rem;
+  font-size: 0.9rem;
+  font-weight: 650;
+}

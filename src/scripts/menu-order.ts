@@ -1,5 +1,8 @@
 import { formatOrder, validQuantity, whatsappHref } from '../data/menu-digitale/ordini';
 import type { Language } from '../data/menu-digitale/lingue';
+import { bindPickup } from './menu-pickup';
+
+const refreshPickups: (()=>void)[]=[];
 
 document.querySelectorAll<HTMLElement>('[data-order]').forEach(card=>{
   const quantity=card.querySelector<HTMLInputElement>('[data-quantity]')!;
@@ -11,6 +14,7 @@ document.querySelectorAll<HTMLElement>('[data-order]').forEach(card=>{
   const checks=Array.from(card.querySelectorAll<HTMLInputElement>('[data-remove]'));
   const preview=card.querySelector<HTMLElement>('[data-message-preview]')!;
   const counter=card.querySelector<HTMLElement>('[data-custom-count]')!;
+  const pickup=bindPickup(card);
   const update=()=>{
     const amount=Number(quantity.value);
     const valid=validQuantity(amount);
@@ -19,8 +23,10 @@ document.querySelectorAll<HTMLElement>('[data-order]').forEach(card=>{
     if(!valid){link.removeAttribute('href');link.setAttribute('aria-disabled','true');return;}
     link.removeAttribute('aria-disabled');
     const removed=checks.filter(input=>input.checked).map(input=>input.value);
-    const message=formatOrder({name:card.dataset.product!,quantity:amount,removed,additions:additions.value,substitutions:substitutions.value,notes:notes.value},card.dataset.language as Language);
-    link.href=whatsappHref(card.dataset.phone!,message);
+    const baseMessage=formatOrder({name:card.dataset.product!,quantity:amount,removed,additions:additions.value,substitutions:substitutions.value,notes:notes.value},card.dataset.language as Language);
+    const message=pickup ? pickup.appendTo(baseMessage) : baseMessage;
+    link.href=pickup && !pickup.ready ? '#' : whatsappHref(card.dataset.phone!,message);
+    if(pickup && !pickup.ready)link.setAttribute('aria-disabled','true');
     preview.textContent=message;
     const count=removed.length+[additions,substitutions,notes].filter(input=>input.value.trim()).length;
     counter.hidden=count===0;
@@ -28,7 +34,10 @@ document.querySelectorAll<HTMLElement>('[data-order]').forEach(card=>{
   };
   card.addEventListener('input',update);
   card.addEventListener('change',update);
-  link.addEventListener('click',event=>{if(!validQuantity(Number(quantity.value))){event.preventDefault();quantity.reportValidity();quantity.focus();}});
+  link.addEventListener('click',event=>{
+    if(!validQuantity(Number(quantity.value))){event.preventDefault();quantity.reportValidity();quantity.focus();return;}
+    if(pickup){pickup.refresh();update();if(!pickup.ready){event.preventDefault();pickup.reportValidity();}}
+  });
   card.querySelector<HTMLButtonElement>('[data-reset]')!.addEventListener('click',()=>{
     checks.forEach(input=>input.checked=false);
     [additions,substitutions,notes].forEach(input=>input.value='');
@@ -36,8 +45,14 @@ document.querySelectorAll<HTMLElement>('[data-order]').forEach(card=>{
   });
   card.querySelector<HTMLElement>('[data-personalization]')!.hidden=false;
   card.querySelector<HTMLElement>('[data-message-panel]')!.hidden=false;
+  if(pickup)refreshPickups.push(()=>{pickup.refresh();update();});
   update();
 });
+
+const refreshAllPickups=()=>refreshPickups.forEach(refresh=>refresh());
+window.addEventListener('pageshow',refreshAllPickups);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshAllPickups();});
+setInterval(()=>{if(!document.hidden)refreshAllPickups();},60000);
 
 document.querySelectorAll<HTMLElement>('[data-category-scroller]').forEach(wrapper=>{
   const nav=wrapper.querySelector<HTMLElement>('.category-links')!;

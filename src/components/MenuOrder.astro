@@ -3,9 +3,11 @@ import { site } from '../data/site';
 import { mortadellaChannels } from '../data/mortadella';
 import { orderCopy, formatOrder, whatsappHref } from '../data/menu-digitale/ordini';
 import type { Language } from '../data/menu-digitale/lingue';
+import MenuPickup from './MenuPickup.astro';
 interface Props { product:{id:string;name:string}; lang:Language; ingredients:{id:string;label:string}[]; }
 const {product,lang,ingredients}=Astro.props;
 const t=orderCopy[lang];
+const hasPickup=product.id!=='schiacciata-solo-olio';
 const initial=formatOrder({name:product.name,quantity:1,removed:[],additions:'',substitutions:'',notes:''},lang);
 ---
 <div class="menu-order" data-order data-product={product.name} data-language={lang} data-phone={site.phone}>
@@ -24,10 +26,11 @@ const initial=formatOrder({name:product.name,quantity:1,removed:[],additions:'',
       </div>
     </details>
   </div>
+  {hasPickup && <MenuPickup lang={lang} productId={product.id} />}
   <div class="order-buttons">
     <a class="order-deliveroo" href={mortadellaChannels.deliveroo} target="_blank" rel="noopener noreferrer">{t.deliveroo}<span aria-hidden="true">↗</span></a>
     <a class="order-glovo" href={mortadellaChannels.glovo} target="_blank" rel="noopener noreferrer">{t.glovo}<span aria-hidden="true">↗</span></a>
-    <a class="order-whatsapp" data-whatsapp href={whatsappHref(site.phone,initial)} target="_blank" rel="noopener noreferrer">{t.whatsapp}<span aria-hidden="true">↗</span></a>
+    {!hasPickup && <a class="order-whatsapp" data-whatsapp href={whatsappHref(site.phone,initial)} target="_blank" rel="noopener noreferrer">{t.whatsapp}<span aria-hidden="true">↗</span></a>}
   </div>
   <p class="supplement-note">{t.supplements}</p>
   <details class="message-preview" data-message-panel hidden><summary>{t.preview}</summary><pre data-message-preview>{initial}</pre></details>
