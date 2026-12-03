@@ -1,79 +1,338 @@
 {
   "it": {
-    "title": "Favola Gran Riserva – La qualità si riconosce dagli ingredienti",
-    "intro": "Per le nostre schiacciate scegliamo la Favola Gran Riserva Palmieri: una ricetta curata, con carni suine 100% italiane e materie prime selezionate.",
+    "title": "Favola Gran Riserva – La Miglior Mortadella d’Italia",
+    "intro": "Per le nostre schiacciate scegliamo l'eccellenza della Mortadella Favola Gran Riserva Palmieri: carni suine 100% italiane, sale dolce di Cervia, miele d’acacia e lenta cottura nella cotenna naturale.",
     "ingredients": "Sale marino integrale dolce di Cervia, miele, pepe, spezie e aromi naturali completano la ricetta.",
     "craft": "Insaccata nella cotenna cucita e legata a mano, timbrata a fuoco: un involucro brevettato che distingue la lavorazione Favola.",
     "free": "Senza glutammato monosodico e polifosfati aggiunti. Senza glutine, lattosio e derivati del latte.",
     "additives": "Contiene il conservante E250 e l’antiossidante E301.",
-    "quote": "Non tutte le mortadelle sono uguali. Perché una buona schiacciata nasce prima di tutto dalla scelta degli ingredienti.",
+    "quote": "Una qualità straordinaria che si riconosce al primo morso.",
     "source": "Scheda tecnica Palmieri · revisione 8 del 26/01/2026",
-    "scope": "Queste caratteristiche si riferiscono alla mortadella Favola Gran Riserva, non alla schiacciata completa."
+    "scope": "Queste caratteristiche si riferiscono alla mortadella Favola Gran Riserva, non alla schiacciata completa.",
+    "recognition": "Pluripremiata dal 2017, riconfermata Miglior Mortadella d’Italia dalla Guida Salumi d’Italia 2027.",
+    "badge": "Miglior Mortadella d’Italia · Guida Salumi d’Italia 2027",
+    "awardSource": "Fonte ufficiale Palmieri · 9 novembre 2026",
+    "historySource": "Premi dal 2017 e lavorazione",
+    "languageLabel": "Lingua del riconoscimento",
+    "awards": [
+      {
+        "title": "Miglior Mortadella d’Italia",
+        "issuer": "Guida Salumi d’Italia 2027",
+        "source": "https://palmierisalumi.it/mortadella-favola-gran-riserva-e-ancora-una-volta-la-miglior-mortadella-ditalia/",
+        "note": ""
+      },
+      {
+        "title": "Miglior Salume d’Italia",
+        "issuer": "Guida Salumi d’Italia 2025",
+        "source": "https://palmierisalumi.it/2025/wp-content/uploads/2025/09/BILANCIO-PALMIERI_REV-5-singole-sito-ok.pdf#page=26",
+        "note": ""
+      },
+      {
+        "title": "Miglior Mortadella",
+        "issuer": "Luxury Food & Beverage Quality Awards 2025",
+        "source": "https://palmierisalumi.it/favola-gran-riserva-premiata-ai-luxury-food-beverage-quality-awards-come-miglior-mortadella/",
+        "note": "Assegnato da una giuria di chef stellati."
+      }
+    ],
+    "jury": "Assegnato da una giuria di chef stellati.",
+    "awardSourceLabel": "Fonte ufficiale Palmieri",
+    "slogan": "Noi non risparmiamo sulla qualità. Facciamo risparmiare te.",
+    "freeTitle": "La qualità si riconosce anche da ciò che non c'è.",
+    "freeClaims": [
+      "Senza glutammato monosodico e polifosfati aggiunti.",
+      "Senza glutine, lattosio e derivati del latte."
+    ],
+    "productSourceLabel": "Scheda ufficiale del produttore",
+    "ctaTitle": "Assaggia l’eccellenza italiana nelle nostre schiacciate!",
+    "ctaText": "Prenota online, ritira in bottega, salta la fila e risparmia fino al 40% sulle schiacciate selezionate.",
+    "ctaButton": "Scopri le schiacciate con Mortadella Favola"
   },
   "en": {
-    "title": "Favola Gran Riserva – Quality starts with the ingredients",
-    "intro": "For our schiacciate we choose Palmieri Favola Gran Riserva: a carefully crafted recipe made with 100% Italian pork and selected raw ingredients.",
+    "title": "Favola Gran Riserva – Italy’s Best Mortadella",
+    "intro": "For our schiacciate, we choose the excellence of Palmieri Favola Gran Riserva mortadella: 100% Italian pork, sweet Cervia salt, acacia honey and slow cooking in natural pork rind.",
     "ingredients": "Sweet whole sea salt from Cervia, honey, pepper, spices and natural flavourings complete the recipe.",
     "craft": "Encased in sewn pork rind, tied by hand and fire-branded: a patented casing that distinguishes the Favola production process.",
     "free": "No added monosodium glutamate or polyphosphates. Free from gluten, lactose and milk derivatives.",
     "additives": "Contains preservative E250 and antioxidant E301.",
-    "quote": "Not all mortadellas are the same. Because a good schiacciata starts, above all, with the choice of ingredients.",
+    "quote": "Outstanding quality you can taste from the very first bite.",
     "source": "Palmieri technical data sheet · revision 8 dated 26 January 2026",
-    "scope": "These characteristics apply to Favola Gran Riserva mortadella, not to the complete schiacciata."
+    "scope": "These characteristics apply to Favola Gran Riserva mortadella, not to the complete schiacciata.",
+    "recognition": "An award winner since 2017, once again named Italy’s Best Mortadella by the Guida Salumi d’Italia 2027.",
+    "badge": "Italy’s Best Mortadella · Guida Salumi d’Italia 2027",
+    "awardSource": "Official Palmieri source · 9 November 2026",
+    "historySource": "Awards since 2017 and production",
+    "languageLabel": "Recognition language",
+    "awards": [
+      {
+        "title": "Italy’s Best Mortadella",
+        "issuer": "Guida Salumi d’Italia 2027",
+        "source": "https://palmierisalumi.it/mortadella-favola-gran-riserva-e-ancora-una-volta-la-miglior-mortadella-ditalia/",
+        "note": ""
+      },
+      {
+        "title": "Italy’s Best Cured Meat",
+        "issuer": "Guida Salumi d’Italia 2025",
+        "source": "https://palmierisalumi.it/2025/wp-content/uploads/2025/09/BILANCIO-PALMIERI_REV-5-singole-sito-ok.pdf#page=26",
+        "note": ""
+      },
+      {
+        "title": "Best Mortadella",
+        "issuer": "Luxury Food & Beverage Quality Awards 2025",
+        "source": "https://palmierisalumi.it/favola-gran-riserva-premiata-ai-luxury-food-beverage-quality-awards-come-miglior-mortadella/",
+        "note": "Awarded by a panel of Michelin-starred chefs."
+      }
+    ],
+    "jury": "Awarded by a panel of Michelin-starred chefs.",
+    "awardSourceLabel": "Official Palmieri source",
+    "slogan": "We never compromise on quality. We help you save.",
+    "freeTitle": "Quality also shows in what we leave out.",
+    "freeClaims": [
+      "No added monosodium glutamate or polyphosphates.",
+      "Free from gluten, lactose and milk derivatives."
+    ],
+    "productSourceLabel": "Official producer’s product information",
+    "ctaTitle": "Taste Italian excellence in our schiacciate!",
+    "ctaText": "Book online, collect in store, skip the queue and save up to 40% on selected schiacciate.",
+    "ctaButton": "Discover our schiacciate with Mortadella Favola"
   },
   "de": {
-    "title": "Favola Gran Riserva – Qualität beginnt bei den Zutaten",
-    "intro": "Für unsere Schiacciate wählen wir Favola Gran Riserva von Palmieri: eine sorgfältig abgestimmte Rezeptur mit 100 % italienischem Schweinefleisch und ausgewählten Rohstoffen.",
+    "title": "Favola Gran Riserva – Italiens beste Mortadella",
+    "intro": "Für unsere Schiacciate wählen wir die Spitzenqualität der Favola Gran Riserva Mortadella von Palmieri: 100 % italienisches Schweinefleisch, mildes Salz aus Cervia, Akazienhonig und langsames Garen in natürlicher Schweineschwarte.",
     "ingredients": "Mildes, naturbelassenes Meersalz aus Cervia, Honig, Pfeffer, Gewürze und natürliche Aromen vervollständigen die Rezeptur.",
     "craft": "In eine genähte Schweineschwarte gefüllt, von Hand gebunden und mit einem Brandstempel versehen: eine patentierte Hülle, die das Favola-Verfahren auszeichnet.",
     "free": "Ohne zugesetztes Mononatriumglutamat und ohne zugesetzte Polyphosphate. Glutenfrei sowie frei von Laktose und Milchbestandteilen.",
     "additives": "Enthält den Konservierungsstoff E250 und das Antioxidationsmittel E301.",
-    "quote": "Mortadella ist nicht gleich Mortadella. Denn eine gute Schiacciata beginnt vor allem mit der Auswahl der Zutaten.",
+    "quote": "Eine außergewöhnliche Qualität, die man beim ersten Bissen erkennt.",
     "source": "Technisches Datenblatt Palmieri · Revision 8 vom 26.01.2026",
-    "scope": "Diese Eigenschaften beziehen sich auf die Mortadella Favola Gran Riserva, nicht auf die gesamte Schiacciata."
+    "scope": "Diese Eigenschaften beziehen sich auf die Mortadella Favola Gran Riserva, nicht auf die gesamte Schiacciata.",
+    "recognition": "Seit 2017 vielfach ausgezeichnet und von der Guida Salumi d’Italia 2027 erneut als Italiens beste Mortadella bestätigt.",
+    "badge": "Italiens beste Mortadella · Guida Salumi d’Italia 2027",
+    "awardSource": "Offizielle Palmieri-Quelle · 9. November 2026",
+    "historySource": "Auszeichnungen seit 2017 und Herstellung",
+    "languageLabel": "Sprache der Auszeichnung",
+    "awards": [
+      {
+        "title": "Italiens beste Mortadella",
+        "issuer": "Guida Salumi d’Italia 2027",
+        "source": "https://palmierisalumi.it/mortadella-favola-gran-riserva-e-ancora-una-volta-la-miglior-mortadella-ditalia/",
+        "note": ""
+      },
+      {
+        "title": "Italiens beste Wurstspezialität",
+        "issuer": "Guida Salumi d’Italia 2025",
+        "source": "https://palmierisalumi.it/2025/wp-content/uploads/2025/09/BILANCIO-PALMIERI_REV-5-singole-sito-ok.pdf#page=26",
+        "note": ""
+      },
+      {
+        "title": "Beste Mortadella",
+        "issuer": "Luxury Food & Beverage Quality Awards 2025",
+        "source": "https://palmierisalumi.it/favola-gran-riserva-premiata-ai-luxury-food-beverage-quality-awards-come-miglior-mortadella/",
+        "note": "Vergeben von einer Jury aus Sterneköchen."
+      }
+    ],
+    "jury": "Vergeben von einer Jury aus Sterneköchen.",
+    "awardSourceLabel": "Offizielle Palmieri-Quelle",
+    "slogan": "Bei der Qualität sparen wir nicht. Dafür sparst du.",
+    "freeTitle": "Qualität erkennt man auch daran, was nicht drin ist.",
+    "freeClaims": [
+      "Ohne zugesetztes Mononatriumglutamat und ohne zugesetzte Polyphosphate.",
+      "Glutenfrei sowie frei von Laktose und Milchbestandteilen."
+    ],
+    "productSourceLabel": "Offizielle Produktinformationen des Herstellers",
+    "ctaTitle": "Genieße italienische Spitzenqualität in unseren Schiacciate!",
+    "ctaText": "Online vorbestellen, im Laden abholen, die Warteschlange überspringen und bis zu 40 % auf ausgewählte Schiacciate sparen.",
+    "ctaButton": "Entdecke unsere Schiacciate mit Mortadella Favola"
   },
   "fr": {
-    "title": "Favola Gran Riserva – La qualité commence par les ingrédients",
-    "intro": "Pour nos schiacciate, nous choisissons la Favola Gran Riserva Palmieri : une recette soignée, élaborée avec de la viande de porc 100 % italienne et des matières premières sélectionnées.",
+    "title": "Favola Gran Riserva – La meilleure mortadelle d’Italie",
+    "intro": "Pour nos schiacciate, nous choisissons l’excellence de la mortadelle Favola Gran Riserva Palmieri : viande de porc 100 % italienne, sel doux de Cervia, miel d’acacia et cuisson lente dans une couenne naturelle.",
     "ingredients": "Sel marin intégral doux de Cervia, miel, poivre, épices et arômes naturels complètent la recette.",
     "craft": "Emballée dans une couenne cousue, ficelée à la main et marquée au feu : une enveloppe brevetée qui distingue le procédé Favola.",
     "free": "Sans glutamate monosodique ni polyphosphates ajoutés. Sans gluten, lactose ni dérivés du lait.",
     "additives": "Contient le conservateur E250 et l’antioxydant E301.",
-    "quote": "Toutes les mortadelles ne se valent pas. Car une bonne schiacciata commence avant tout par le choix des ingrédients.",
+    "quote": "Une qualité extraordinaire qui se reconnaît dès la première bouchée.",
     "source": "Fiche technique Palmieri · révision 8 du 26/01/2026",
-    "scope": "Ces caractéristiques concernent la mortadelle Favola Gran Riserva, et non la schiacciata complète."
+    "scope": "Ces caractéristiques concernent la mortadelle Favola Gran Riserva, et non la schiacciata complète.",
+    "recognition": "Plusieurs fois primée depuis 2017, à nouveau sacrée meilleure mortadelle d’Italie par la Guida Salumi d’Italia 2027.",
+    "badge": "Meilleure mortadelle d’Italie · Guida Salumi d’Italia 2027",
+    "awardSource": "Source officielle Palmieri · 9 novembre 2026",
+    "historySource": "Distinctions depuis 2017 et fabrication",
+    "languageLabel": "Langue de la distinction",
+    "awards": [
+      {
+        "title": "Meilleure mortadelle d’Italie",
+        "issuer": "Guida Salumi d’Italia 2027",
+        "source": "https://palmierisalumi.it/mortadella-favola-gran-riserva-e-ancora-una-volta-la-miglior-mortadella-ditalia/",
+        "note": ""
+      },
+      {
+        "title": "Meilleure charcuterie d’Italie",
+        "issuer": "Guida Salumi d’Italia 2025",
+        "source": "https://palmierisalumi.it/2025/wp-content/uploads/2025/09/BILANCIO-PALMIERI_REV-5-singole-sito-ok.pdf#page=26",
+        "note": ""
+      },
+      {
+        "title": "Meilleure mortadelle",
+        "issuer": "Luxury Food & Beverage Quality Awards 2025",
+        "source": "https://palmierisalumi.it/favola-gran-riserva-premiata-ai-luxury-food-beverage-quality-awards-come-miglior-mortadella/",
+        "note": "Décerné par un jury de chefs étoilés."
+      }
+    ],
+    "jury": "Décerné par un jury de chefs étoilés.",
+    "awardSourceLabel": "Source officielle Palmieri",
+    "slogan": "Nous ne faisons pas d’économies sur la qualité. Nous vous faisons économiser.",
+    "freeTitle": "La qualité se reconnaît aussi à ce qu’il n’y a pas.",
+    "freeClaims": [
+      "Sans glutamate monosodique ni polyphosphates ajoutés.",
+      "Sans gluten, lactose ni dérivés du lait."
+    ],
+    "productSourceLabel": "Fiche officielle du fabricant",
+    "ctaTitle": "Savourez l’excellence italienne dans nos schiacciate !",
+    "ctaText": "Réservez en ligne, retirez en boutique, évitez la file d’attente et économisez jusqu’à 40 % sur une sélection de schiacciate.",
+    "ctaButton": "Découvrez nos schiacciate à la Mortadella Favola"
   },
   "es": {
-    "title": "Favola Gran Riserva – La calidad empieza por los ingredientes",
-    "intro": "Para nuestras schiacciate elegimos Favola Gran Riserva Palmieri: una receta cuidada, con carne de cerdo 100 % italiana y materias primas seleccionadas.",
+    "title": "Favola Gran Riserva – La mejor mortadela de Italia",
+    "intro": "Para nuestras schiacciate elegimos la excelencia de la mortadela Favola Gran Riserva Palmieri: carne de cerdo 100 % italiana, sal dulce de Cervia, miel de acacia y cocción lenta en corteza de cerdo natural.",
     "ingredients": "Sal marina integral dulce de Cervia, miel, pimienta, especias y aromas naturales completan la receta.",
     "craft": "Embutida en corteza de cerdo cosida, atada a mano y marcada a fuego: una envoltura patentada que distingue la elaboración Favola.",
     "free": "Sin glutamato monosódico ni polifosfatos añadidos. Sin gluten, lactosa ni derivados de la leche.",
     "additives": "Contiene el conservante E250 y el antioxidante E301.",
-    "quote": "No todas las mortadelas son iguales. Porque una buena schiacciata nace, ante todo, de la elección de los ingredientes.",
+    "quote": "Una calidad extraordinaria que se reconoce desde el primer bocado.",
     "source": "Ficha técnica Palmieri · revisión 8 del 26/01/2026",
-    "scope": "Estas características corresponden a la mortadela Favola Gran Riserva, no a la schiacciata completa."
+    "scope": "Estas características corresponden a la mortadela Favola Gran Riserva, no a la schiacciata completa.",
+    "recognition": "Multipremiada desde 2017, reconfirmada como la mejor mortadela de Italia por la Guida Salumi d’Italia 2027.",
+    "badge": "Mejor mortadela de Italia · Guida Salumi d’Italia 2027",
+    "awardSource": "Fuente oficial Palmieri · 9 de noviembre de 2026",
+    "historySource": "Premios desde 2017 y elaboración",
+    "languageLabel": "Idioma del reconocimiento",
+    "awards": [
+      {
+        "title": "Mejor mortadela de Italia",
+        "issuer": "Guida Salumi d’Italia 2027",
+        "source": "https://palmierisalumi.it/mortadella-favola-gran-riserva-e-ancora-una-volta-la-miglior-mortadella-ditalia/",
+        "note": ""
+      },
+      {
+        "title": "Mejor producto de charcutería de Italia",
+        "issuer": "Guida Salumi d’Italia 2025",
+        "source": "https://palmierisalumi.it/2025/wp-content/uploads/2025/09/BILANCIO-PALMIERI_REV-5-singole-sito-ok.pdf#page=26",
+        "note": ""
+      },
+      {
+        "title": "Mejor mortadela",
+        "issuer": "Luxury Food & Beverage Quality Awards 2025",
+        "source": "https://palmierisalumi.it/favola-gran-riserva-premiata-ai-luxury-food-beverage-quality-awards-come-miglior-mortadella/",
+        "note": "Otorgado por un jurado de chefs con estrellas Michelin."
+      }
+    ],
+    "jury": "Otorgado por un jurado de chefs con estrellas Michelin.",
+    "awardSourceLabel": "Fuente oficial Palmieri",
+    "slogan": "Nosotros no ahorramos en calidad. Hacemos que ahorres tú.",
+    "freeTitle": "La calidad también se reconoce por lo que no lleva.",
+    "freeClaims": [
+      "Sin glutamato monosódico ni polifosfatos añadidos.",
+      "Sin gluten, lactosa ni derivados de la leche."
+    ],
+    "productSourceLabel": "Ficha oficial del fabricante",
+    "ctaTitle": "¡Saborea la excelencia italiana en nuestras schiacciate!",
+    "ctaText": "Reserva online, recoge en la tienda, evita la cola y ahorra hasta un 40 % en las schiacciate seleccionadas.",
+    "ctaButton": "Descubre nuestras schiacciate con Mortadella Favola"
   },
   "zh": {
-    "title": "Favola Gran Riserva——好品质，从原料开始",
-    "intro": "我们为意式夹心扁面包选用 Palmieri 的 Favola Gran Riserva 莫塔德拉香肠：以 100% 意大利猪肉和精选原料，成就精心调配的配方。",
+    "title": "Favola Gran Riserva——意大利最佳莫塔德拉香肠",
+    "intro": "我们为意式夹心扁面包精选 Palmieri Favola Gran Riserva 莫塔德拉香肠：采用100%意大利猪肉、Cervia 温和海盐及洋槐蜂蜜，以天然猪皮包裹并慢火烹制。",
     "ingredients": "配方加入 Cervia 的温和风味全海盐、蜂蜜、胡椒、香辛料和天然香料。",
     "craft": "采用缝制猪皮包裹，手工捆扎并以烙印标记；这一专利外衣是 Favola 制作工艺的特色。",
     "free": "不额外添加谷氨酸钠或多聚磷酸盐。不含麸质、乳糖及乳制品成分。",
     "additives": "含防腐剂 E250 和抗氧化剂 E301。",
-    "quote": "并非所有莫塔德拉香肠都一样。因为一份好的意式夹心扁面包，首先源自对原料的用心选择。",
+    "quote": "非凡品质，第一口便能品味。",
     "source": "Palmieri 产品技术资料 · 第 8 次修订，2026 年 1 月 26 日",
-    "scope": "以上特点仅适用于 Favola Gran Riserva 莫塔德拉香肠，不适用于整份夹心扁面包。"
+    "scope": "以上特点仅适用于 Favola Gran Riserva 莫塔德拉香肠，不适用于整份夹心扁面包。",
+    "recognition": "自2017年起屡获殊荣，再度荣获《Guida Salumi d’Italia 2027》授予的“意大利最佳莫塔德拉香肠”称号。",
+    "badge": "意大利最佳莫塔德拉香肠 · Guida Salumi d’Italia 2027",
+    "awardSource": "Palmieri 官方来源 · 2026年11月9日",
+    "historySource": "2017年以来的奖项与制作工艺",
+    "languageLabel": "获奖介绍语言",
+    "awards": [
+      {
+        "title": "意大利最佳莫塔德拉香肠",
+        "issuer": "Guida Salumi d’Italia 2027",
+        "source": "https://palmierisalumi.it/mortadella-favola-gran-riserva-e-ancora-una-volta-la-miglior-mortadella-ditalia/",
+        "note": ""
+      },
+      {
+        "title": "意大利最佳腌制肉品",
+        "issuer": "Guida Salumi d’Italia 2025",
+        "source": "https://palmierisalumi.it/2025/wp-content/uploads/2025/09/BILANCIO-PALMIERI_REV-5-singole-sito-ok.pdf#page=26",
+        "note": ""
+      },
+      {
+        "title": "最佳莫塔德拉香肠",
+        "issuer": "Luxury Food & Beverage Quality Awards 2025",
+        "source": "https://palmierisalumi.it/favola-gran-riserva-premiata-ai-luxury-food-beverage-quality-awards-come-miglior-mortadella/",
+        "note": "由米其林星级厨师组成的评审团评选。"
+      }
+    ],
+    "jury": "由米其林星级厨师组成的评审团评选。",
+    "awardSourceLabel": "Palmieri 官方来源",
+    "slogan": "品质不打折，实惠留给你。",
+    "freeTitle": "好品质，也体现在不添加什么。",
+    "freeClaims": [
+      "不额外添加谷氨酸钠或多聚磷酸盐。",
+      "不含麸质、乳糖及乳制品成分。"
+    ],
+    "productSourceLabel": "生产商官方产品资料",
+    "ctaTitle": "在我们的意式佛卡夏夹心饼中，品味意大利卓越品质！",
+    "ctaText": "在线预订，到店自取，免去排队，精选意式佛卡夏夹心饼最高可省40%。",
+    "ctaButton": "探索搭配 Favola 莫塔德拉香肠的意式佛卡夏夹心饼"
   },
   "ja": {
-    "title": "Favola Gran Riserva — 品質は原材料から",
-    "intro": "当店のスキアッチャータには Palmieri の Favola Gran Riserva を選んでいます。100％イタリア産の豚肉と厳選した原材料を使い、丁寧に仕上げた配合です。",
+    "title": "Favola Gran Riserva ― イタリア最高のモルタデッラ",
+    "intro": "当店のスキアッチャータには、卓越した品質の Palmieri Favola Gran Riserva モルタデッラを選んでいます。100％イタリア産の豚肉、チェルヴィアのまろやかな塩、アカシアはちみつを使い、天然の豚皮で包んでじっくり加熱しています。",
     "ingredients": "チェルヴィア産のまろやかな未精製海塩、はちみつ、胡椒、香辛料、天然香料が味わいを引き立てます。",
     "craft": "縫い合わせた豚皮に詰め、手作業で紐をかけ、焼き印を施します。この特許取得の外皮が Favola の製法を特徴づけています。",
     "free": "グルタミン酸ナトリウムおよびポリリン酸塩の添加なし。グルテン、乳糖、乳由来成分を含みません。",
     "additives": "保存料 E250 および酸化防止剤 E301 を含みます。",
-    "quote": "モルタデッラは、どれも同じではありません。おいしいスキアッチャータは、何よりも原材料選びから始まるからです。",
+    "quote": "ひと口目から伝わる、格別の品質。",
     "source": "Palmieri 製品仕様書 · 改訂第8版、2026年1月26日",
-    "scope": "これらの特徴は Favola Gran Riserva モルタデッラについてのもので、スキアッチャータ全体に当てはまるものではありません。"
+    "scope": "これらの特徴は Favola Gran Riserva モルタデッラについてのもので、スキアッチャータ全体に当てはまるものではありません。",
+    "recognition": "2017年から数々の賞を受賞し、『Guida Salumi d’Italia 2027』でも「イタリア最高のモルタデッラ」に再び選ばれました。",
+    "badge": "イタリア最高のモルタデッラ · Guida Salumi d’Italia 2027",
+    "awardSource": "Palmieri 公式情報 · 2026年11月9日",
+    "historySource": "2017年からの受賞歴と製法",
+    "languageLabel": "受賞紹介の言語",
+    "awards": [
+      {
+        "title": "イタリア最高のモルタデッラ",
+        "issuer": "Guida Salumi d’Italia 2027",
+        "source": "https://palmierisalumi.it/mortadella-favola-gran-riserva-e-ancora-una-volta-la-miglior-mortadella-ditalia/",
+        "note": ""
+      },
+      {
+        "title": "イタリア最高のサルーミ",
+        "issuer": "Guida Salumi d’Italia 2025",
+        "source": "https://palmierisalumi.it/2025/wp-content/uploads/2025/09/BILANCIO-PALMIERI_REV-5-singole-sito-ok.pdf#page=26",
+        "note": ""
+      },
+      {
+        "title": "最優秀モルタデッラ",
+        "issuer": "Luxury Food & Beverage Quality Awards 2025",
+        "source": "https://palmierisalumi.it/favola-gran-riserva-premiata-ai-luxury-food-beverage-quality-awards-come-miglior-mortadella/",
+        "note": "ミシュランの星を持つシェフによる審査員団が選出。"
+      }
+    ],
+    "jury": "ミシュランの星を持つシェフによる審査員団が選出。",
+    "awardSourceLabel": "Palmieri 公式情報",
+    "slogan": "品質には妥協しません。お得をお届けします。",
+    "freeTitle": "入っていないものにも、品質が表れます。",
+    "freeClaims": [
+      "グルタミン酸ナトリウムおよびポリリン酸塩の添加なし。",
+      "グルテン、乳糖、乳由来成分を含みません。"
+    ],
+    "productSourceLabel": "メーカー公式製品情報",
+    "ctaTitle": "当店のスキアッチャータで、イタリアの逸品を味わってください！",
+    "ctaText": "オンラインで予約して店頭で受け取り。列に並ばず、対象のスキアッチャータが最大40％お得になります。",
+    "ctaButton": "モルタデッラ・ファーヴォラのスキアッチャータを見る"
   }
 }

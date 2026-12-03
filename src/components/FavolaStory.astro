@@ -1,0 +1,70 @@
+---
+import quality from '../data/favola-quality.json';
+interface Props { lang?: keyof typeof quality; interactive?: boolean; panel?: boolean; technical?: boolean; level?: 'h2'|'h3'; id?: string; }
+const {lang='it',interactive=false,panel=false,technical=false,level='h3',id}=Astro.props;
+const languages=interactive ? Object.keys(quality) as (keyof typeof quality)[] : [lang];
+const names={it:'Italiano',en:'English',de:'Deutsch',fr:'Français',es:'Español',zh:'简体中文',ja:'日本語'};
+const Heading=level;
+const Subheading=level==='h2'?'h3':'h4';
+const source='https://palmierisalumi.it/mortadella-favola-gran-riserva-e-ancora-una-volta-la-miglior-mortadella-ditalia/';
+const history='https://palmierisalumi.it/mortadella-favola-gran-riserva-e-la-migliore-mortadella-ditalia/';
+---
+<div class:list={['favola-story',{'favola-story-panel':panel}]} data-favola-story id={id}>
+ {interactive && <label class="favola-story-language"><span data-favola-language-label>{quality[lang].languageLabel}</span><select data-favola-language aria-label={quality[lang].languageLabel}>{languages.map(l=><option value={l} selected={l===lang}>{names[l]}</option>)}</select></label>}
+ {languages.map(l=>{const t=quality[l];return <div lang={l==='zh'?'zh-Hans':l} data-favola-panel={l} data-language-label={t.languageLabel} hidden={l!==lang}>
+  <Heading>{t.title}</Heading>
+  <p class="favola-award-history"><strong>{t.recognition}</strong></p>
+  <div class="favola-awards-grid" data-favola-awards>
+   {t.awards.map(award=><section class="favola-award-card favola-award-highlight" data-favola-award>
+    <svg class="favola-trophy" viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10v5a5 5 0 0 1-10 0V3Z"/><path d="M7 5H4v2a4 4 0 0 0 4 4M17 5h3v2a4 4 0 0 1-4 4M12 13v5M8 21h8M9 18h6v3H9z"/></svg>
+    <div class="favola-award-copy"><Subheading class="favola-award-title">{award.title}</Subheading><p class="favola-award-issuer">{award.issuer}</p>{award.note&&<p class="favola-award-jury">{award.note}</p>}<a class="favola-award-source" href={award.source}>{t.awardSourceLabel}</a></div>
+   </section>)}
+  </div>
+  <p class="favola-story-intro">{t.intro}</p>
+  <p class="favola-story-closing"><strong>{t.quote}</strong></p>
+  <p class="favola-slogan"><strong>{t.slogan}</strong></p>
+  <section class="favola-claims" aria-label={t.freeTitle} data-favola-claims>
+   <Subheading class="favola-claims-title">{t.freeTitle}</Subheading>
+   <ul>{t.freeClaims.map(claim=><li><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L20 5"/></svg><strong>{claim}</strong></li>)}</ul>
+   <p class="favola-claims-scope"><strong>{t.scope}</strong></p>
+   <a class="favola-claims-source" href="https://palmierisalumi.it/prodotto/mortadella-favola-gran-riserva/">{t.productSourceLabel}</a>
+  </section>
+  <p class="favola-story-sources"><a href={source}>{t.awardSource}</a><span aria-hidden="true"> · </span><a href={history}>{t.historySource}</a></p>
+  {technical && <div class="favola-story-technical"><p>{t.ingredients}</p><p>{t.craft}</p><p>{t.additives}</p><p class="favola-story-sources">{t.source}</p></div>}
+  <section class="favola-cta" data-favola-cta>
+   <Subheading>{t.ctaTitle}</Subheading>
+   <p>{t.ctaText}</p>
+   <a class="favola-cta-button" href={`/menu/${l}/#la-favola-miglior-mortadella-d-italia`}>{t.ctaButton}</a>
+  </section>
+ </div>})}
+</div>
+<script>
+document.querySelectorAll<HTMLElement>('[data-favola-story]').forEach(story=>{
+ const select=story.querySelector<HTMLSelectElement>('[data-favola-language]');
+ if(!select)return;
+ const apply=(lang:string)=>{
+  const active=story.querySelector<HTMLElement>(`[data-favola-panel="${lang}"]`);
+  if(!active)return;
+  story.querySelectorAll<HTMLElement>('[data-favola-panel]').forEach(panel=>panel.hidden=panel!==active);
+  select.value=lang;
+  const label=active.dataset.languageLabel!;
+  story.querySelector<HTMLElement>('[data-favola-language-label]')!.textContent=label;
+  select.setAttribute('aria-label',label);
+ };
+ select.addEventListener('change',()=>{apply(select.value);story.dispatchEvent(new CustomEvent('elena:favola-language-change',{bubbles:true,detail:{lang:select.value}}));});
+});
+</script>
+<style>
+.favola-story{min-width:0;color:#18372c;scroll-margin-top:6rem}.favola-story [hidden]{display:none!important}.favola-story-panel{padding:clamp(1.25rem,3vw,2rem);background:#fffdf8;border:1px solid #b58b42;border-radius:.85rem;margin-block:1.5rem 2rem}.favola-story h2,.favola-story h3{color:#18372c;font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.25;margin:0 0 1rem;overflow-wrap:break-word}.favola-story p{font-size:1rem;line-height:1.65;margin:0 0 1rem}.favola-story .favola-award-highlight{background:#254d3d;color:#f5d992;border:1px solid #b58b42;border-radius:.55rem;padding:1rem 1.15rem;font-size:1.05rem;line-height:1.55}.favola-story-closing{color:#254d3d}.favola-story .favola-story-sources{font-size:.875rem;line-height:1.6;margin-bottom:0}.favola-story-sources a{color:#466240;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.favola-story-language{display:flex;justify-content:flex-end;align-items:center;gap:.65rem;flex-wrap:wrap;font-size:.875rem;color:#254d3d;margin-bottom:1.2rem}.favola-story-language select{font:inherit;color:#254d3d;background:#fffdf8;border:1px solid #b58b42;border-radius:.4rem;padding:.5rem .65rem;min-height:44px;max-width:100%}.favola-story :focus-visible{outline:3px solid #b58b42;outline-offset:3px}
+@media(max-width:600px){.favola-story h2,.favola-story h3{font-size:1.5rem}.favola-story .favola-award-highlight{padding:.9rem;font-size:1rem}.favola-story-language{justify-content:flex-start}.favola-story-panel{padding:1.1rem}}
+</style>
+<style>.favola-claims li strong{min-width:0;overflow-wrap:anywhere;hyphens:auto}</style>
+<style>.favola-story-technical{border-top:1px solid #d8c99e;margin-top:1.25rem;padding-top:1.25rem}.favola-story-technical p:last-child{margin-bottom:0}</style>
+<style>
+.favola-award-history{border-left:3px solid #b58b42;padding-left:1rem;color:#254d3d}.favola-awards-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:1.25rem 0 1.5rem}.favola-story .favola-award-card{display:flex;flex-direction:column;gap:.8rem;margin:0;padding:1rem;min-width:0}.favola-trophy{flex:none;color:#f5d992}.favola-award-copy{display:flex;flex:1;flex-direction:column;gap:.65rem;min-width:0}.favola-story .favola-award-title{font-family:Georgia,serif;font-size:1.2rem;line-height:1.3;font-weight:700;color:#f5d992;margin:0;overflow-wrap:break-word}.favola-story .favola-award-issuer,.favola-story .favola-award-jury{font-size:1rem;line-height:1.5;color:#fffaf0;margin:0}.favola-story .favola-award-source{font-size:.875rem;line-height:1.5;color:#f5d992;text-decoration:underline;text-underline-offset:3px;margin-top:auto;padding-top:.3rem;overflow-wrap:anywhere}.favola-story .favola-slogan{background:#f4eedf;color:#254d3d;border:1px solid #b58b42;border-radius:.65rem;padding:1.1rem 1.2rem;margin:1.25rem 0;font:700 clamp(1.15rem,2vw,1.4rem)/1.5 Georgia,serif}.favola-claims{background:#fffaf0;border:1px solid #b58b42;border-radius:.75rem;padding:clamp(1.1rem,2.5vw,1.6rem);margin:1.5rem 0;color:#254d3d;box-shadow:0 4px 16px #254d3d0a}.favola-story .favola-claims-title{font:700 clamp(1.25rem,2vw,1.6rem)/1.35 Georgia,serif;color:#254d3d;margin:0 0 1.15rem}.favola-claims ul{display:grid;gap:1rem;list-style:none;padding:0;margin:0}.favola-claims li{display:flex;align-items:flex-start;gap:.7rem;font-size:clamp(1.15rem,1.8vw,1.35rem);line-height:1.5;font-weight:700}.favola-claims li svg{flex:none;color:#287444;margin-top:.15rem}.favola-story .favola-claims-scope{font-size:1rem;line-height:1.6;margin:1.25rem 0 .75rem;padding-top:1rem;border-top:1px solid #d8c99e}.favola-claims-source{font-size:.875rem;line-height:1.5;color:#355b40;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+@media(max-width:600px){.favola-awards-grid{grid-template-columns:minmax(0,1fr);gap:.75rem}.favola-story .favola-award-card{flex-direction:row;align-items:flex-start;gap:.9rem}.favola-trophy{width:30px;height:30px;margin-top:.1rem}.favola-story .favola-award-title{font-size:1.2rem}.favola-claims li{font-size:1.15rem}.favola-story .favola-slogan{padding:1rem;font-size:1.2rem}.favola-claims{padding:1.1rem}}
+</style>
+
+<style>
+.favola-cta{margin-top:1.5rem;padding:1.25rem;background:#fffaf0;border:1px solid #b58b42;border-radius:.75rem}.favola-story .favola-cta h3,.favola-story .favola-cta h4{font:700 clamp(1.25rem,2vw,1.6rem)/1.35 Georgia,serif;color:#254d3d;margin:0 0 .85rem}.favola-story .favola-cta p{margin:0 0 1rem}.favola-cta-button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;box-sizing:border-box;max-width:100%;padding:.85rem 1.15rem;border:1px solid #b58b42;border-radius:.45rem;background:#254d3d;color:#fffaf0;text-decoration:none;text-align:center;font-size:1rem;font-weight:700;line-height:1.5;overflow-wrap:anywhere}.favola-cta-button:hover{background:#18372c}.favola-cta-button:focus-visible{outline:3px solid #b58b42;outline-offset:3px}@media(max-width:600px){.favola-cta{padding:1.1rem}.favola-cta-button{width:100%}}
+</style>

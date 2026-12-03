@@ -1,13 +1,14 @@
 ---
 import quality from '../data/favola-quality.json';
+import FavolaStory from './FavolaStory.astro';
 interface Props { lang?: keyof typeof quality; }
 const { lang = 'it' } = Astro.props;
-const t = quality[lang];
 ---
 <aside class="favola-quality" lang={lang === 'zh' ? 'zh-Hans' : lang} id="favola-qualita">
   <img src="/images/favola-gran-riserva-palmieri-luminosa.webp" alt="Favola Gran Riserva Palmieri" width="1200" height="800" loading="lazy" />
-  <div><h3>{t.title}</h3><p>{t.intro}</p><p>{t.ingredients}</p><p>{t.craft}</p><p>{t.free}</p><p>{t.additives}</p><p><strong>{t.quote}</strong></p><p class="source">{t.source}</p><p class="source">{t.scope}</p></div>
+  <div><FavolaStory lang={lang} technical/></div>
 </aside>
 <style>
 .favola-quality{display:grid;gap:1.5rem;padding:1.5rem;margin-block:1rem 2rem;border:1px solid #d8d4c9;border-radius:.7rem;background:#fffdf8;color:#18372c;min-width:0}.favola-quality img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:.5rem}.favola-quality h3{font-size:1.5rem;line-height:1.25;margin:0 0 1rem}.favola-quality p{font-size:1rem;line-height:1.65;margin:0 0 1rem}.favola-quality .source{font-size:.875rem}.favola-quality p:last-child{margin-bottom:0}@media(min-width:980px){.favola-quality{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
 </style>
+<style>.favola-quality{border-color:#b58b42}</style>
