@@ -9,7 +9,7 @@
     "placeholder": "Scegli un orario",
     "unavailable": "Nessun orario disponibile per questo giorno. Scegli un’altra data.",
     "whatsapp": "Prenota su WhatsApp e salta la coda",
-    "confirm": "Orari di apertura del negozio. Attendi la conferma della Bottega su WhatsApp.",
+    "confirm": "Attendi la conferma della Bottega su WhatsApp.",
     "noScript": "Indica giorno e orario di ritiro nel messaggio WhatsApp.",
     "delivery": "Preferisci la consegna a domicilio?"
   },
@@ -23,7 +23,7 @@
     "placeholder": "Choose a time",
     "unavailable": "No collection times are available on this day. Choose another date.",
     "whatsapp": "Reserve on WhatsApp and skip the queue",
-    "confirm": "Shop opening hours. Please wait for the shop to confirm on WhatsApp.",
+    "confirm": "Please wait for the shop to confirm on WhatsApp.",
     "noScript": "Enter your collection date and time in the WhatsApp message.",
     "delivery": "Prefer home delivery?"
   },
@@ -37,7 +37,7 @@
     "placeholder": "Uhrzeit auswählen",
     "unavailable": "An diesem Tag sind keine Abholzeiten verfügbar. Wählen Sie ein anderes Datum.",
     "whatsapp": "Per WhatsApp reservieren und die Warteschlange überspringen",
-    "confirm": "Öffnungszeiten des Geschäfts. Bitte warten Sie auf die Bestätigung des Geschäfts per WhatsApp.",
+    "confirm": "Bitte warten Sie auf die Bestätigung des Geschäfts per WhatsApp.",
     "noScript": "Geben Sie Abholdatum und Abholzeit in der WhatsApp-Nachricht an.",
     "delivery": "Lieber nach Hause liefern lassen?"
   },
@@ -51,7 +51,7 @@
     "placeholder": "Choisissez une heure",
     "unavailable": "Aucun créneau de retrait disponible ce jour-là. Choisissez une autre date.",
     "whatsapp": "Réservez sur WhatsApp et évitez la file d’attente",
-    "confirm": "Horaires d’ouverture de la boutique. Attendez la confirmation de la boutique sur WhatsApp.",
+    "confirm": "Attendez la confirmation de la boutique sur WhatsApp.",
     "noScript": "Indiquez la date et l’heure de retrait dans le message WhatsApp.",
     "delivery": "Vous préférez la livraison à domicile ?"
   },
@@ -65,7 +65,7 @@
     "placeholder": "Elige una hora",
     "unavailable": "No hay horas de recogida disponibles ese día. Elige otra fecha.",
     "whatsapp": "Reserva por WhatsApp y evita la cola",
-    "confirm": "Horario de apertura de la tienda. Espera la confirmación de la tienda por WhatsApp.",
+    "confirm": "Espera la confirmación de la tienda por WhatsApp.",
     "noScript": "Indica la fecha y la hora de recogida en el mensaje de WhatsApp.",
     "delivery": "¿Prefieres la entrega a domicilio?"
   },
@@ -79,7 +79,7 @@
     "placeholder": "请选择时间",
     "unavailable": "当天没有可选的取餐时段，请另选日期。",
     "whatsapp": "通过 WhatsApp 预订，免排队",
-    "confirm": "店铺营业时间。请等待店铺通过 WhatsApp 确认。",
+    "confirm": "请等待店铺通过 WhatsApp 确认。",
     "noScript": "请在 WhatsApp 消息中填写取餐日期和时间。",
     "delivery": "想要送货上门？"
   },
@@ -93,7 +93,7 @@
     "placeholder": "時間を選択",
     "unavailable": "この日は選べる受取時間がありません。別の日を選んでください。",
     "whatsapp": "WhatsAppで予約して、並ばずに受け取る",
-    "confirm": "店舗の営業時間。店舗からの WhatsApp での確認をお待ちください。",
+    "confirm": "店舗からの WhatsApp での確認をお待ちください。",
     "noScript": "WhatsApp のメッセージに受取日と時間をご記入ください。",
     "delivery": "ご自宅への配達をご希望ですか？"
   }

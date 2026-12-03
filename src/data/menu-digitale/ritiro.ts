@@ -1,5 +1,3 @@
-import { site } from '../site';
-
 const clock = new Intl.DateTimeFormat('en-GB', {
   timeZone: 'Europe/Rome', year: 'numeric', month: '2-digit', day: '2-digit',
   hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
@@ -15,12 +13,14 @@ export function pickupTimes(date: string, now = new Date()): string[] {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || date < today.date) return [];
   const selected = new Date(`${date}T12:00:00Z`);
   if (!Number.isFinite(selected.getTime()) || selected.toISOString().slice(0,10) !== date) return [];
-  const weekday = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][selected.getUTCDay()];
-  const ranges = site.hours.find(entry => entry.days.includes(weekday))?.ranges ?? [];
+  // Pickup windows are independent of the shop's opening hours; endpoints are included.
+  const weekday = selected.getUTCDay();
+  const ranges = weekday === 0 ? [] : weekday === 6
+    ? [[9*60, 13*60+30]]
+    : [[7*60+30, 14*60], [16*60+15, 19*60+30]];
   const times: string[] = [];
-  const minutesOf = (time: string) => Number(time.slice(0,2))*60+Number(time.slice(3,5));
-  for (const range of ranges) {
-    for (let minutes=minutesOf(range.opens); minutes<minutesOf(range.closes); minutes+=15) {
+  for (const [opens,closes] of ranges) {
+    for (let minutes=opens; minutes<=closes; minutes+=15) {
       if (date === today.date && minutes <= today.minutes) continue;
       times.push(`${String(Math.floor(minutes/60)).padStart(2,'0')}:${String(minutes%60).padStart(2,'0')}`);
     }
