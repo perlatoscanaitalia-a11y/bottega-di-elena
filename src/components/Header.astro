@@ -1,4 +1,5 @@
 ---
+import Social from '../components/Social.astro';
 import { site } from '../data/site';
 import {texts,pagePath,type Language} from '../data/bottega-season';
 const seasonalLang=(Astro.url.pathname.match(/^\/natale\/(?:idee-regalo\/)?(en|de|fr|es|zh|ja)\//)?.[1]||'it') as Language;
@@ -23,6 +24,7 @@ const seasonal=Astro.url.pathname.startsWith('/natale/');
         <div class="nav-links">
           <a data-season-nav href={pagePath(seasonalLang)}>{texts[seasonalLang].title}</a>
         {site.nav.map((item) => <a href={item.href} aria-current={Astro.url.pathname === item.href ? 'page' : undefined}>{item.label}</a>)}
+          <Social mode="menu" />
         </div>
       </details>
     </nav>
@@ -52,6 +54,7 @@ document.querySelectorAll<HTMLSelectElement>('[data-site-language]').forEach(sel
 </script>
 
 <style>
+  .mobile-nav .nav-menu .nav-links{max-height:calc(100dvh - 175px);overflow-y:auto;overscroll-behavior:contain}
 .header-inner{flex-wrap:wrap;padding-block:.5rem;gap:.5rem 1rem}.brand{min-width:0}.brand small{letter-spacing:.02em}.menu-direct{white-space:nowrap;min-height:48px}.mobile-nav{margin-left:auto}.mobile-nav .nav-menu summary{display:list-item!important}.mobile-nav .nav-links{max-height:70dvh;overflow:auto}
 @media(max-width:650px){.brand{flex:1}.brand strong{font-size:.95rem}.brand small{font-size:.65rem}.original-logo{width:44px!important;height:44px!important}.menu-direct{order:3;flex-basis:100%;width:100%;padding:.65rem 1rem}.mobile-nav summary{font-size:.875rem}.mobile-nav .nav-links{top:100%;left:1rem;right:1rem}.header-inner{min-height:0!important}}
 @media(min-width:1100px){.brand{flex:1}.desktop-nav{order:3;flex-basis:100%!important}.desktop-nav .nav-links{justify-content:center!important}.menu-direct{margin-left:auto}}

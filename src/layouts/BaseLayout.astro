@@ -1,4 +1,5 @@
 ﻿---
+import { sameAs } from '../data/social';
 import '../styles/global.css';
 import '../styles/refinement.css';
 import '../styles/commercial.css';
@@ -45,7 +46,7 @@ const {
 const canonical = new URL(path, site.url).toString();
 const socialImage = new URL(image ?? '/images/banco-elena-ottimizzato.webp', site.url).toString();
 const openingHoursSpecification = businessHours.flatMap((entry) => entry.ranges.map((range) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: entry.days, opens: range.opens, closes: range.closes })));
-const schema = { '@context': 'https://schema.org', '@type': ['GroceryStore', 'Bakery'], '@id': site.url + '/#attivita', hasMenu: site.url + '/menu/', name: site.name, legalName: site.legalName, url: site.url, hasMap: site.mapsUrl, telephone: site.phone, email: site.email, description: 'Bottega alimentare a Firenze con pane del Forno Coverciano, gastronomia, salumi, formaggi, frutta e verdura di stagione e vini sfusi.', address: { '@type': 'PostalAddress', streetAddress: site.address.street, postalCode: site.address.postalCode, addressLocality: site.address.city, addressRegion: site.address.region, addressCountry: site.address.country }, openingHoursSpecification };
+const schema = { '@context': 'https://schema.org', '@type': ['GroceryStore', 'Bakery'], '@id': site.url + '/#attivita', hasMenu: site.url + '/menu/', name: site.name, legalName: site.legalName, url: site.url, sameAs, hasMap: site.mapsUrl, telephone: site.phone, email: site.email, description: 'Bottega alimentare a Firenze con pane del Forno Coverciano, gastronomia, salumi, formaggi, frutta e verdura di stagione e vini sfusi.', address: { '@type': 'PostalAddress', streetAddress: site.address.street, postalCode: site.address.postalCode, addressLocality: site.address.city, addressRegion: site.address.region, addressCountry: site.address.country }, openingHoursSpecification };
 const businessSchema = { ...schema, ...(businessImage ? { image: new URL(businessImage, site.url).toString() } : {}) };
 ---
 <!doctype html>
@@ -80,6 +81,7 @@ const businessSchema = { ...schema, ...(businessImage ? { image: new URL(busines
     {(Array.isArray(structuredData) ? structuredData : [structuredData]).map((item) => (
       <script is:inline type="application/ld+json" set:html={JSON.stringify(item)} />
     ))}
+    {Astro.url.pathname === "/" && <meta name="p:domain_verify" content="852a09ec35b50b0030903d7600bc931e"/>}
   </head>
   <body class:list={{"home-refined": Astro.url.pathname === "/"}}>
     <a class="skip-link" href="#contenuto">Vai al contenuto</a>

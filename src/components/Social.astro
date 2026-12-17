@@ -1,0 +1,49 @@
+---
+import { headings } from '../data/social-labels';
+import { socials } from '../data/social';
+interface Props { mode?: 'footer'|'menu'|'contact' }
+const { mode='footer' } = Astro.props;
+const code = Astro.url.pathname.split('/').find(x => Object.hasOwn(headings,x)) as keyof typeof headings | undefined;
+const lang = code ?? 'it';
+---
+<section class="elena-social" data-placement={mode} lang={lang}>
+  <h2>{headings[lang]}</h2>
+  <div>
+    {socials.map(({name,url,path}) => (
+      <a href={url} target="_blank" rel="noopener noreferrer" aria-label={name} title={name}>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={path}/></svg>
+        {mode !== 'menu' && <span>{name}</span>}
+      </a>
+    ))}
+  </div>
+</section>
+<style>
+  .elena-social{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:1rem 2rem;padding:1.5rem 1rem;background:#112d23;color:#fff8e9}
+  .elena-social h2{color:inherit;margin:0;font:600 1.4rem/1.2 Georgia,serif;text-transform:none;letter-spacing:normal;text-align:center}
+  .elena-social div{display:flex;flex-wrap:wrap;justify-content:center;gap:.55rem}
+  .elena-social div a{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:44px;min-width:44px;border-radius:30px;border:1px solid currentColor;padding:.6rem 1rem;color:inherit;text-decoration:none;font:600 .9rem/1.2 system-ui;transition:background .18s,transform .18s}
+  .elena-social div a:first-child{background:#f4dfae;color:#153a2c;border-color:transparent}
+  .elena-social div a:hover{background:#fff4d8;color:#112d23;transform:translateY(-2px)}
+  .elena-social div a:focus-visible{outline:3px solid #d88a32;outline-offset:3px}
+  .elena-social[data-placement=contact]{background:#f8f2e6;color:#153a2c;border-radius:1rem}
+  .elena-social[data-placement=menu]{background:transparent;color:#153a2c;display:grid;grid-column:1/-1;gap:.6rem;padding:.8rem 0 0;border-top:1px solid #153a2c33}
+  [data-placement=menu] h2{font-size:1.1rem}
+  [data-placement=menu] div a{padding:0}
+  @media(max-width:640px){
+    .elena-social{flex-direction:column}
+    .elena-social div a{flex-direction:column;gap:.35rem;padding:.55rem .35rem;font-size:.75rem;min-width:79px;border-radius:14px}
+    [data-placement=menu] div a{min-width:44px;border-radius:50%}
+  }
+  @media(prefers-reduced-motion:reduce){.elena-social div a{transition:none;transform:none!important}}
+</style>
+<script>
+  import { headings } from '../data/social-labels';
+  window.addEventListener('elena:language-change', event => {
+    const lang = (event as CustomEvent<{lang:keyof typeof headings}>).detail.lang;
+    if (!Object.hasOwn(headings,lang)) return;
+    document.querySelectorAll<HTMLElement>('.elena-social').forEach(section => {
+      section.lang = lang;
+      section.querySelector('h2')!.textContent = headings[lang];
+    });
+  });
+</script>
