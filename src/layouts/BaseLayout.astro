@@ -1,5 +1,6 @@
 ﻿---
 import { sameAs } from '../data/social';
+import Search from '../components/Search.astro';
 import '../styles/global.css';
 import '../styles/refinement.css';
 import '../styles/commercial.css';
@@ -86,6 +87,7 @@ const businessSchema = { ...schema, ...(businessImage ? { image: new URL(busines
   <body class:list={{"home-refined": Astro.url.pathname === "/"}}>
     <a class="skip-link" href="#contenuto">Vai al contenuto</a>
     <Header />
+    <Search lang={lang} />
     <main id="contenuto"><slot /></main>
     <Footer hours={businessHours}><slot name="footer-note" /></Footer>
     <CookiePreferences />

@@ -1,0 +1,144 @@
+#es-bar {
+  background: #faf6ed;
+  padding: 6px 12px;
+  border-block: 1px solid #254d3d22;
+}
+#es-bar button,
+#es-dialog button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  background: transparent;
+  color: #254d3d;
+  border: 0;
+  font: inherit;
+  min-height: 44px;
+}
+#es-bar button {
+  margin: auto;
+  width: min(100%, 520px);
+  border: 1px solid #254d3d44;
+  border-radius: 30px;
+  font: inherit;
+  font-weight: 600;
+}
+#es-bar button:hover,
+#es-dialog a:is(:hover, :focus) {
+  background: #254d3d12;
+}
+#es-dialog {
+  margin: 6dvh auto auto;
+  width: min(94vw, 600px);
+  padding: 16px;
+  border: 0;
+  border-radius: 18px;
+  background: #fffcf5;
+  color: #254d3d;
+  box-sizing: border-box;
+}
+#es-dialog::backdrop {
+  background: #112e25a8;
+}
+#es-dialog > div {
+  display: flex;
+  gap: 6px;
+}
+#es-dialog input {
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  font-size: 16px;
+  padding: 12px;
+  border: 1px solid #254d3d66;
+  border-radius: 12px;
+  background: white;
+  color: inherit;
+}
+#es-dialog button {
+  width: 44px;
+  font-size: 28px;
+}
+#es-dialog small {
+  display: block;
+  margin: 8px;
+}
+#es-dialog section {
+  overflow: auto;
+  max-height: 58dvh;
+  overscroll-behavior: contain;
+  padding: 3px;
+}
+#es-dialog a {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 9px;
+  color: inherit;
+  text-decoration: none;
+  border-top: 1px solid #254d3d22;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+#es-dialog img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex: none;
+}
+body:has(#es-dialog[open]) {
+  overflow: hidden;
+}
+@media (max-width: 650px) {
+  .site-header .header-inner .brand,
+  .site-header .brand span {
+    min-width: 0 !important;
+  }
+  .site-header .header-inner .brand strong {
+    white-space: normal !important;
+    line-height: 1.12;
+    display: block;
+  }
+  .site-header .header-inner .brand small {
+    white-space: normal !important;
+    display: block;
+  }
+  .site-header .header-inner .home-language {
+    flex: none;
+  }
+  .site-header .header-inner .brand img.original-logo {
+    width: clamp(36px, 13vw, 64px) !important;
+    height: auto !important;
+  }
+}
+@media (max-width: 650px) {
+  body .site-header .header-inner:has(.home-language) {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) 90px !important;
+    gap: 4px 8px !important;
+  }
+  .site-header .header-inner .brand {
+    grid-area: 1/1/3 !important;
+    gap: 6px;
+  }
+  .site-header .header-inner .home-language {
+    grid-area: 1/2 !important;
+    margin: 0;
+    justify-content: center;
+  }
+  .site-header .header-inner .mobile-nav {
+    grid-area: 2/2 !important;
+    margin: 0;
+    text-align: center;
+  }
+  .site-header .header-inner .menu-direct {
+    grid-area: 3/1/4/3 !important;
+  }
+}
+
+.catalog-details li:target {
+  scroll-margin-top: 12rem;
+  background: #f8e6bf;
+}

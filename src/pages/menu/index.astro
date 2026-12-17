@@ -1,8 +1,10 @@
 ---
+import Search from '../../components/Search.astro';
 import MenuLayout from '../../layouts/MenuLayout.astro';
 import MenuLanguages from '../../components/MenuLanguages.astro';
 ---
 <MenuLayout title="Menù schiacciate a Firenze | PANIFICIO ELENA" description="Il menù ufficiale di PANIFICIO ELENA a Firenze: fotografie autentiche, ingredienti e schiacciate toscane. Scegli la tua lingua e consulta tutte le proposte." path="/menu/">
+  <Search />
   <main class="language-page">
     <div class="language-photo"><img src="/images/menu-digitale/elena-menu-benvenuto-originale.png" alt="Schiacciata della bottega con il marchio ELENA sullo sfondo" width="412" height="212" fetchpriority="high"/></div>
     <section class="language-welcome">

@@ -1,0 +1,20 @@
+---
+import '../styles/search.css'
+const {lang='it'}=Astro.props
+ const labels={
+  it:['Cerca nella bottega','Chiudi','Nessun risultato','Riprova','Risultati'],
+  en:['Search the shop','Close','No results','Try again','Results'],
+  de:['Im Laden suchen','Schließen','Keine Treffer','Erneut versuchen','Treffer'],
+  fr:['Rechercher dans la boutique','Fermer','Aucun résultat','Réessayer','Résultats'],
+  es:['Buscar en la tienda','Cerrar','Sin resultados','Reintentar','Resultados'],
+  zh:['搜索店内商品和文章','关闭','没有结果','重试','搜索结果'],
+  ja:['商品や記事を検索','閉じる','該当なし','再試行','検索結果']
+ }
+
+const code=lang.split('-')[0] as keyof typeof labels
+const copy=labels[code] || labels.it
+---
+<div id="es-bar" data-lang={code} data-copy={JSON.stringify(copy)}><button type="button"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><span>{copy[0]}</span></button></div>
+<script>
+  import '../scripts/search.js'
+</script>
