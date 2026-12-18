@@ -2,6 +2,7 @@
 import AmazonHubCounterCard from '../components/AmazonHubCounterCard.astro';
 import TooGoodToGoCard from '../components/TooGoodToGoCard.astro';
 import CommercialHome from '../components/CommercialHome.astro';
+import TruffleSelectionCard from '../components/TruffleSelectionCard.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
 import ElenaCta from '../components/ElenaCta.astro';
@@ -27,6 +28,7 @@ const homeSchema = {
 ---
 <BaseLayout title="Schiacciate e gastronomia a Firenze | PANIFICIO ELENA" description="Schiacciate artigianali, pane, salumi e formaggi toscani da PANIFICIO ELENA. Ti aspettiamo in Via Masaccio 16 Rosso/B, zona Campo di Marte a Firenze." image={homeImage} imageAlt={homeImageAlt} imageWidth={1201} imageHeight={1309} businessImage={homeImage} preloadImage structuredData={homeSchema}>
   <CommercialHome />
+  <TruffleSelectionCard />
   <section class="intro-band"><div class="shell band-grid"><p class="quote">“La frutta bella si trova facilmente. Quella buona un po’ meno.”</p><p>Seguiamo stagioni e disponibilità. Quando possibile scegliamo verdure locali, spesso direttamente da contadini, senza promettere ciò che la natura non può mantenere.</p></div></section>
   <section class="specialties-preview section shell" id="specialita">
     <div class="section-heading"><div><p class="eyebrow">Specialità al banco</p><h2>Premiati. Scelti da PANIFICIO ELENA.</h2></div><p>Ci sono prodotti buoni. E poi ci sono quelli che si fanno ricordare. Li abbiamo scelti per il gusto, e qualcuno se n’è accorto anche prima di noi.</p></div>

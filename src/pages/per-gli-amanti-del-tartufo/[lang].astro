@@ -1,0 +1,7 @@
+---
+import TruffleSelectionPage from '../../components/TruffleSelectionPage.astro';
+import {truffleLanguages,type TruffleLanguage} from '../../data/truffle-selection';
+export function getStaticPaths(){return truffleLanguages.filter(lang=>lang!=='it').map(lang=>({params:{lang}}));}
+const lang=Astro.params.lang as TruffleLanguage;
+---
+<TruffleSelectionPage {lang} selection/>

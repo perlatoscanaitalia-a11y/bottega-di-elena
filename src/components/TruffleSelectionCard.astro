@@ -1,0 +1,7 @@
+---
+import {truffleCopy,truffleHero,trufflePath,type TruffleLanguage} from '../data/truffle-selection';
+interface Props {lang?:TruffleLanguage}
+const {lang='it'}=Astro.props,t=truffleCopy[lang];
+---
+<section class="truffle-callout shell" id="per-gli-amanti-del-tartufo"><img src={truffleHero.src} srcset={truffleHero.srcset} sizes="(max-width:700px) 94vw, 48vw" alt={t.productAlts[0]} loading="lazy" width="1536" height="1024"/><div><p class="eyebrow">Bottega di Elena · Firenze</p><h2>{t.section}</h2><p>{t.teaser}</p><div class="links"><a class="button" href={trufflePath(lang,true)}>{t.explore}</a><a href={trufflePath(lang)}>{t.read}</a></div></div></section>
+<style>.truffle-callout{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,4rem);align-items:center;margin-block:3rem;padding-block:2rem}.truffle-callout img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:1rem}.truffle-callout h2{font-size:clamp(1.9rem,3vw,3rem);line-height:1.15}.truffle-callout p{line-height:1.75}.links{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;margin-top:1.5rem}.links a{min-height:44px;display:inline-flex;align-items:center}@media(max-width:700px){.truffle-callout{grid-template-columns:1fr}}</style>

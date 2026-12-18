@@ -1,9 +1,11 @@
 ﻿---
 import BaseLayout from '../layouts/BaseLayout.astro'; import Hero from '../components/Hero.astro'; import ElenaCta from '../components/ElenaCta.astro'; import { categories, products } from '../data/site';
 import Blu61Card from '../components/Blu61Card.astro';
+import TruffleSelectionCard from '../components/TruffleSelectionCard.astro';
 ---
 <BaseLayout title="Prodotti alimentari selezionati a Firenze | PANIFICIO ELENA – Bottega dei Sapori Toscani" description="Scopri pane, gastronomia, salumi, formaggi, dolci, frutta e verdura di stagione e vini sfusi di PANIFICIO ELENA a Firenze.">
   <Hero compact eyebrow="La nostra selezione" title="Prodotti che vale la pena portare a tavola." text="L’assortimento evolve con la stagione e con ciò che troviamo di buono. Qui trovi una panoramica, senza prezzi né promesse di disponibilità fissa." />
+  <TruffleSelectionCard />
   <section class="shell specialties-callout"><div><p class="eyebrow">Dal nostro banco</p><h2>Premiati. Scelti da PANIFICIO ELENA.</h2><p>Due prodotti di punta, scelti prima di tutto perché sono buoni. I riconoscimenti sono arrivati dopo — o quasi.</p></div><a class="button" href="/specialita-scelte/">Scopri le specialità</a></section>
   <section class="section shell" id="categorie"><nav class="product-category-nav" aria-label="Categorie prodotti">{categories.map(c => <a href={c.href}>{c.title}</a>)}<a href="/schiacciate-panini-firenze/">Schiacciate</a><a href="#assortimento">Tutto l’assortimento</a></nav><div class="card-grid">{categories.map((c, i) => <a class="category-card product-photo-card" href={c.href}>{i < 2 && <img src={i === 0 ? "/images/menu-digitale/schiacciata-solo-olio-optimized.webp" : "/images/banco-elena-ottimizzato.webp"} alt={i === 0 ? "Schiacciata all’olio del nostro assortimento" : "Il banco del Panificio Elena"} width="600" height="400" loading="lazy" />}<div class="product-copy"><p class="eyebrow">{c.eyebrow}</p><h2>{c.title}</h2><p>{c.text}</p><span class="text-link">Approfondisci</span></div></a>)}</div></section>
   <section class="shell blu61-selection" id="blu61-salumi-e-formaggi" aria-label="Salumi e formaggi: Blu ’61"><Blu61Card /></section>
