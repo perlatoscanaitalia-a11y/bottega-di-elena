@@ -1,0 +1,7 @@
+---
+import {pastramiCopy,pastramiPath,type PastramiLanguage} from '../data/pastrami';
+const {lang='it'}=Astro.props as {lang?:PastramiLanguage};
+const t=pastramiCopy[lang];
+---
+<aside class="pastrami-discover shell"><a href={pastramiPath(lang)}><img src="/images/pastrami/schiacciata-pastrami-cheddar-melt-firenze-elena-480.webp" alt={t.alts['pastrami-cheddar-melt']} width="480" height="525" loading="lazy" decoding="async"/><div><p class="eyebrow">Bottega di Elena · Firenze</p><h2>{t.seoTitle.split('|')[0].trim()}</h2><p>{t.lead}</p><span>{t.labels.products} →</span></div></a></aside>
+<style>.pastrami-discover{margin-block:3rem}.pastrami-discover>a{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:2rem;align-items:center;padding:clamp(1rem,3vw,2rem);background:#efe2cf;color:#352a24;border:1px solid #d6c6b6;border-radius:1rem;text-decoration:none}.pastrami-discover img{display:block;width:100%;height:auto;max-height:300px;object-fit:cover;border-radius:.7rem}.pastrami-discover h2{font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.2}.pastrami-discover span{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;font-weight:700}@media(max-width:650px){.pastrami-discover>a{grid-template-columns:1fr;gap:1.3rem}}</style>

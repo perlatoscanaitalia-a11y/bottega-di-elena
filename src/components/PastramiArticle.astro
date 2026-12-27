@@ -1,0 +1,55 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import {site} from '../data/site';
+import catalogo from '../data/menu-digitale/catalogo.json';
+import {ingredientsFor} from '../data/menu-digitale/ingredienti';
+import {whatsappHref} from '../data/menu-digitale/ordini';
+import {pastramiCopy,pastramiLanguages,pastramiNames,pastramiPath,pastramiTag,pastramiProductIds,pastramiImages,pastramiSources,type PastramiLanguage} from '../data/pastrami';
+import '../styles/pastrami.css';
+interface Props {lang:PastramiLanguage}
+const {lang}=Astro.props;
+const t=pastramiCopy[lang],path=pastramiPath(lang),canonical=site.url+path;
+const products=pastramiProductIds.map(id=>catalogo.flatMap(c=>c.products).find(p=>p.id===id)!);
+const imageFor=(id:string)=>pastramiImages.find(p=>p.id===id)!;
+const hero=imageFor('pastrami-prodotto').variants.at(-1)!;
+const articleImages=(['pastrami-prodotto','pastrami-cheddar-melt'] as const).map(id=>{const img=imageFor(id).variants.at(-1)!;return {'@type':'ImageObject',url:site.url+img.src,width:img.width,height:img.height,caption:t.captions[id],description:t.alts[id],representativeOfPage:id==='pastrami-prodotto'};});
+const variants=(id:string)=>imageFor(id).variants.map(v=>`${v.src} ${v.width}w`).join(', ');
+const whatsapp=whatsappHref(site.phone,t.message),boxWhatsapp=whatsappHref(site.phone,t.box.message);
+const menu=`/menu/${lang}/`;
+const languageLinks=pastramiLanguages.map((code,i)=>({href:pastramiPath(code),label:pastramiNames[i]}));
+const graph={'@context':'https://schema.org','@graph':[
+ {'@type':'BlogPosting','@id':canonical+'#article',url:canonical,headline:t.title,description:t.meta,inLanguage:t.locale,mainEntityOfPage:{'@type':'WebPage','@id':canonical},author:{'@type':'Organization',name:'Bottega di Elena',url:site.url},publisher:{'@id':site.url+'/#attivita'},image:articleImages,citation:pastramiSources.map(s=>s.url),about:[{'@type':'Thing',name:'Pastrami'},{'@id':site.url+'/#attivita'},{'@type':'Place',name:'Firenze, Italia'}],hasPart:{'@id':canonical+'#schiacciate'}},
+ {'@type':'BreadcrumbList','@id':canonical+'#breadcrumb',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:site.url+'/'},{'@type':'ListItem',position:2,name:'Blog',item:site.url+'/blog/'},{'@type':'ListItem',position:3,name:t.title,item:canonical}]},
+ {'@type':'ItemList','@id':canonical+'#schiacciate',name:t.productsTitle,itemListElement:products.map((p,i)=>({'@type':'ListItem',position:i+1,item:{'@type':'MenuItem','@id':site.url+menu+'#'+p.id,url:site.url+menu+'#'+p.id,name:p.name,description:ingredientsFor(p.id,lang).map(x=>x.label).join(', '),image:site.url+imageFor(p.id).variants.at(-1)!.src}}))},
+ {'@type':'FAQPage','@id':canonical+'#faq',inLanguage:t.locale,mainEntity:t.faqs.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}
+]};
+const dayLabels=[t.labels.weekdays,t.labels.saturday,t.labels.sunday];
+---
+<BaseLayout lang={t.locale} ogLocale={{it:'it_IT',en:'en_GB',de:'de_DE',fr:'fr_FR',es:'es_ES',zh:'zh_CN',ja:'ja_JP'}[lang]} title={t.seoTitle} description={t.meta} {path} image={hero.src} imageAlt={t.alts['pastrami-prodotto']} imageWidth={hero.width} imageHeight={hero.height} ogType="article" structuredData={graph} {languageLinks} languageLabel={t.labels.language} menuHref={menu} menuLabel={t.labels.menu}>
+ <Fragment slot="head">
+  {pastramiLanguages.map(code=><link rel="alternate" hreflang={pastramiTag(code)} href={site.url+pastramiPath(code)}/>)}
+  <link rel="alternate" hreflang="x-default" href={site.url+pastramiPath('it')}/>
+ </Fragment>
+ <article class="pastrami-page shell" data-pastrami-article data-language={lang}>
+  <nav class="pastrami-languages" aria-label={t.labels.language}>{languageLinks.map((item,i)=><a href={item.href} lang={pastramiTag(pastramiLanguages[i])} hreflang={pastramiTag(pastramiLanguages[i])} aria-current={pastramiLanguages[i]===lang?'page':undefined}>{item.label}</a>)}</nav>
+  <nav class="pastrami-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/blog/">Blog</a></nav>
+  <header class="pastrami-hero"><div><p class="eyebrow">Bottega di Elena · Firenze</p><h1>{t.title}</h1><p class="pastrami-lead">{t.lead}</p><div class="pastrami-actions"><a class="button" href="#schiacciate">{t.labels.products}</a><a href={whatsapp} data-pastrami-action="whatsapp" target="_blank" rel="noopener noreferrer">{t.labels.whatsapp} ↗</a></div><p class="pastrami-byline">{t.labels.author}</p></div><figure><img src={hero.src} srcset={variants('pastrami-prodotto')} sizes="(max-width:760px) 94vw, (max-width:1200px) 46vw, 560px" width={hero.width} height={hero.height} alt={t.alts['pastrami-prodotto']} fetchpriority="high" decoding="async"/><figcaption>{t.captions['pastrami-prodotto']} <a href={menu+'#pastrami'}>{t.labels.products} →</a></figcaption></figure></header>
+  <aside class="pastrami-answer" aria-labelledby="pastrami-answer-title"><h2 id="pastrami-answer-title">{t.labels.quick}</h2><p>{t.answer}</p><a href={site.mapsUrl} data-pastrami-action="directions" target="_blank" rel="noopener noreferrer">{t.labels.maps} ↗</a></aside>
+  <nav class="pastrami-toc" aria-label={t.labels.contents}>{t.sections.map(s=><a href={'#'+s.id}>{s.title}</a>)}<a href="#schiacciate">{t.labels.products}</a><a href="#pastrami-box">{t.labels.box}</a><a href="#visita">{t.labels.visit}</a></nav>
+  <div class="pastrami-prose">{t.intro.map(p=><p>{p}</p>)}</div>
+  {t.sections.map((s,i)=><section class="pastrami-prose" id={s.id}><h2>{s.title}</h2>{s.paragraphs.map(p=><p>{p}</p>)}{i===1&&<p class="pastrami-citation"><a href={pastramiSources[0].url}>The Forward</a> · <a href={pastramiSources[1].url}>Serious Eats</a> · <a href={pastramiSources[2].url}>Smithsonian Magazine</a></p>}{i===2&&<p class="pastrami-citation"><a href={pastramiSources[3].url}>Katz’s Delicatessen · Pastrami process</a></p>}</section>)}
+  <section class="pastrami-prose" id="differenze"><h2>{t.comparisonTitle}</h2><table><thead><tr>{t.comparisonHeaders.map(h=><th scope="col">{h}</th>)}</tr></thead><tbody>{t.comparisonRows.map(([name,detail])=><tr><th scope="row">{name}</th><td>{detail}</td></tr>)}</tbody></table></section>
+  <section id="schiacciate" class="pastrami-products"><p class="eyebrow">Forno Coverciano × Pastrami</p><h2>{t.productsTitle}</h2><p class="pastrami-section-lead">{t.productsIntro}</p><div class="pastrami-grid">{products.map(p=>{const img=imageFor(p.id).variants.at(-1)!;return <section class="pastrami-product" id={p.id}><figure><img src={img.src} srcset={variants(p.id)} sizes="(max-width:760px) 94vw, (max-width:1200px) 40vw, 480px" width={img.width} height={img.height} alt={t.alts[p.id as keyof typeof t.alts]} loading="lazy" decoding="async"/>{p.id==='pastrami-cheddar-melt'&&<figcaption>{t.captions['pastrami-cheddar-melt']} <a href={menu+'#'+p.id}>{t.labels.product} →</a></figcaption>}</figure><div><h3>{p.name}</h3><p>{t.productStories[p.id as keyof typeof t.productStories]}</p><h4>{t.labels.ingredients}</h4><ul>{ingredientsFor(p.id,lang).map(i=><li>{i.label}</li>)}</ul><a href={menu+'#'+p.id} data-pastrami-action="menu_product" data-product-id={p.id}>{t.labels.product} →</a></div></section>})}</div><p>{t.labels.price}</p><p class="pastrami-small">{t.labels.allergens}</p><a class="button" href={menu} data-pastrami-action="menu">{t.labels.menu}</a></section>
+  <section id="pastrami-box" class="pastrami-box">{(()=>{const img=imageFor('pastrami-box').variants.at(-1)!;return <figure><img src={img.src} srcset={variants('pastrami-box')} sizes="(max-width:760px) 94vw, 520px" width={img.width} height={img.height} alt={t.alts['pastrami-box']} loading="lazy" decoding="async"/><figcaption>{t.labels.photo}</figcaption></figure>})()}<div><p class="eyebrow">3 · 4 · 5 · 6</p><h2>{t.box.title}</h2><p>{t.box.lead}</p><p>{t.box.ingredients}</p><p class="pastrami-small">{t.box.note}</p><a class="button" href={boxWhatsapp} data-pastrami-action="whatsapp_box" target="_blank" rel="noopener noreferrer">{t.box.cta} ↗</a></div></section>
+  <section id="acquistare" class="pastrami-prose"><h2>{t.buy.title}</h2>{t.buy.paragraphs.map(p=><p>{p}</p>)}<div class="pastrami-actions"><a href="/prodotti/">{t.labels.catalog} →</a><a href={menu}>{t.labels.menu} →</a></div></section>
+  <section id="faq" class="pastrami-faq pastrami-prose"><h2>{t.faqTitle}</h2>{t.faqs.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}</section>
+  <section id="visita" class="pastrami-visit"><div><p class="eyebrow">Firenze · Campo di Marte</p><h2>{t.visitTitle}</h2><p>{t.visitText}</p><address><strong>{site.name}</strong><br/>{site.address.street}<br/>{site.address.postalCode} {site.address.city} · Italia<br/><a href={site.phoneHref}>{site.phone}</a></address><div class="pastrami-actions"><a class="button" href={whatsapp} data-pastrami-action="whatsapp" target="_blank" rel="noopener noreferrer">{t.labels.whatsapp} ↗</a><a href={site.mapsUrl} data-pastrami-action="directions" target="_blank" rel="noopener noreferrer">{t.labels.maps} ↗</a><a href="/dove-siamo/">{t.labels.contact} →</a></div></div><div class="pastrami-hours"><p><strong>{t.labels.hours}</strong></p><dl>{site.hours.map((h,i)=><Fragment><dt>{dayLabels[i]}</dt><dd>{h.ranges.length?h.ranges.map(r=>`${r.opens}–${r.closes}`).join(' / '):t.labels.closed}</dd></Fragment>)}</dl></div></section>
+  <footer class="pastrami-editorial"><h2>{t.labels.sources}</h2><p>{t.editorial}</p><ul>{pastramiSources.map(s=><li><a href={s.url}>{s.name}</a></li>)}</ul><h2>{t.labels.related}</h2><ul><li><a href="/pane-forno-coverciano/">{t.labels.bread}</a></li><li><a href="/salumi-e-formaggi/">{t.labels.coldcuts}</a></li><li><a href="/schiacciate-panini-firenze/">{t.labels.sandwiches}</a></li></ul></footer>
+ </article>
+</BaseLayout>
+<script>
+ // Platform-neutral event hook. No analytics endpoint, storage or account changes.
+ document.querySelectorAll<HTMLAnchorElement>('[data-pastrami-action]').forEach(link=>link.addEventListener('click',()=>{
+  window.dispatchEvent(new CustomEvent('elena:conversion',{detail:{event:'pastrami_cta_click',action:link.dataset.pastramiAction,product:link.dataset.productId||null,language:document.documentElement.lang,page:window.location.pathname}}));
+ }));
+</script>

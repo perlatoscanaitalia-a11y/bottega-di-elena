@@ -8,7 +8,7 @@ const priority=['le-toscane','le-speciali','le-mortadelle-d-eccellenza','pastram
 const homeCategories=[...priority.map(id=>catalogo.find(c=>c.id===id)!),...catalogo.filter(c=>!priority.includes(c.id))];
 const products=catalogo.flatMap(c=>c.products);
 const stars=['la-tartufina-lilly','la-favola-miglior-mortadella-d-italia','pastrami-cheddar-melt'].map(id=>products.find(p=>p.id===id)!);
-const photo=(s:string)=>s.replace(/\.[^.]+$/, '-optimized.webp');
+const photo=(s:string)=>s.endsWith('/schiacciata-pastrami-semplice-firenze.webp')?s:s.replace(/\.[^.]+$/, '-optimized.webp');
 ---
 <section class="lunch-hero shell">
  <div class="lunch-copy"><p class="eyebrow">PANIFICIO ELENA · FIRENZE</p><h1>La pausa pranzo è troppo corta per <em>mangiare male!</em></h1><p class="lunch-subtitle">Schiacciate artigianali, ingredienti selezionati e autentici sapori toscani.</p><a class="button lunch-button" href="/menu/it/">SCEGLI LA TUA SCHIACCIATA</a><p class="queue-note">PRENOTA ONLINE E SALTA LA CODA!</p><a class="lunch-address" href="/dove-siamo/">{site.address.street} · Firenze</a></div>

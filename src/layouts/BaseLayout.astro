@@ -11,6 +11,10 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import CookiePreferences from '../components/CookiePreferences.astro';
 interface Props {
+  languageLinks?: {href:string;label:string}[];
+  languageLabel?: string;
+  menuHref?: string;
+  menuLabel?: string;
   lang?: string;
   ogLocale?: string;
   title: string;
@@ -28,6 +32,10 @@ interface Props {
   businessHours?: typeof site.hours;
 }
 const {
+  languageLinks,
+  languageLabel,
+  menuHref,
+  menuLabel,
   lang = 'it',
   ogLocale = 'it_IT',
   title,
@@ -86,7 +94,7 @@ const businessSchema = { ...schema, ...(businessImage ? { image: new URL(busines
   </head>
   <body class:list={{"home-refined": Astro.url.pathname === "/"}}>
     <a class="skip-link" href="#contenuto">Vai al contenuto</a>
-    <Header />
+    <Header {languageLinks} {languageLabel} {menuHref} {menuLabel} />
     <Search lang={lang} />
     <main id="contenuto"><slot /></main>
     <Footer hours={businessHours}><slot name="footer-note" /></Footer>

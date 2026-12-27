@@ -1,0 +1,127 @@
+[
+  {
+    "id": "pastrami-cheddar-melt",
+    "variants": [
+      {
+        "src": "/images/pastrami/schiacciata-pastrami-cheddar-melt-firenze-elena-480.webp",
+        "width": 480,
+        "height": 525,
+        "bytes": 61552
+      },
+      {
+        "src": "/images/pastrami/schiacciata-pastrami-cheddar-melt-firenze-elena-800.webp",
+        "width": 800,
+        "height": 875,
+        "bytes": 149900
+      },
+      {
+        "src": "/images/pastrami/schiacciata-pastrami-cheddar-melt-firenze-elena-1199.webp",
+        "width": 1199,
+        "height": 1312,
+        "bytes": 266686
+      }
+    ]
+  },
+  {
+    "id": "pastrami-fresh",
+    "variants": [
+      {
+        "src": "/images/pastrami/pastrami-fresh-480.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 51432
+      },
+      {
+        "src": "/images/pastrami/pastrami-fresh-800.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 112562
+      },
+      {
+        "src": "/images/pastrami/pastrami-fresh-868.webp",
+        "width": 868,
+        "height": 868,
+        "bytes": 129692
+      }
+    ]
+  },
+  {
+    "id": "pastrami-semplice",
+    "variants": [
+      {
+        "src": "/images/pastrami/schiacciata-pastrami-semplice-firenze-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 218018,
+        "lossless": true
+      },
+      {
+        "src": "/images/pastrami/schiacciata-pastrami-semplice-firenze-800.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 578968,
+        "lossless": true
+      },
+      {
+        "src": "/images/pastrami/schiacciata-pastrami-semplice-firenze-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 1270544,
+        "lossless": true
+      },
+      {
+        "src": "/images/pastrami/schiacciata-pastrami-semplice-firenze.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1991792,
+        "lossless": true
+      }
+    ]
+  },
+  {
+    "id": "pastrami-box",
+    "variants": [
+      {
+        "src": "/images/pastrami/pastrami-box-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 35894
+      },
+      {
+        "src": "/images/pastrami/pastrami-box-800.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 87380
+      },
+      {
+        "src": "/images/pastrami/pastrami-box-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 176168
+      }
+    ]
+  },
+  {
+    "id": "pastrami-prodotto",
+    "variants": [
+      {
+        "src": "/images/pastrami/pastrami-vitello-firenze-bottega-elena-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 33768
+      },
+      {
+        "src": "/images/pastrami/pastrami-vitello-firenze-bottega-elena-800.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 79420
+      },
+      {
+        "src": "/images/pastrami/pastrami-vitello-firenze-bottega-elena-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 146840
+      }
+    ]
+  }
+]

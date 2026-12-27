@@ -514,7 +514,7 @@
       {
         "id": "pastrami-semplice",
         "name": "Pastrami Semplice",
-        "image": "/images/menu-digitale/pastrami-semplice.jpg",
+        "image": "/images/pastrami/schiacciata-pastrami-semplice-firenze.webp",
         "description": {
           "it": "Pastrami di vitello e schiacciata Forno Coverciano.",
           "en": "Veal pastrami and Forno Coverciano schiacciata.",
@@ -524,7 +524,7 @@
           "zh": "小牛肉 Pastrami 香料腌肉，夹入 Forno Coverciano 的手工意式扁面包中。",
           "ja": "仔牛肉のパストラミを、Forno Coverciano の手作りスキアッチャータで挟みました。"
         },
-        "sourceImage": "https://glovo.dhmedia.io/image/global-menu-service/GV_IT/vendor/974762/product/4ff2eb97-3de4-46c7-a08f-e72b1dd33c3c.jpg"
+        "sourceImage": "user-provided: Panino di pastrami su focaccia rustica.png"
       }
     ]
   },

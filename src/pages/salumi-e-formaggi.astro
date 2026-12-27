@@ -1,4 +1,5 @@
 ﻿---
+import PastramiArticleCard from "../components/PastramiArticleCard.astro";
 import BaseLayout from '../layouts/BaseLayout.astro'; import Hero from '../components/Hero.astro'; import ProductList from '../components/ProductList.astro'; import { products } from '../data/site';
 import Blu61Card from '../components/Blu61Card.astro';
 ---
@@ -7,5 +8,6 @@ import Blu61Card from '../components/Blu61Card.astro';
   <section class="shell" aria-label="Dal banco: Blu ’61"><Blu61Card /></section>
   <div class="section shell product-columns"><ProductList title="Salumi" items={products.salumi} /><ProductList title="Formaggi e latticini" items={products.formaggi} /><ProductList title="Gastronomia" items={products.gastronomia} /></div>
   <section class="note shell"><strong>Mortadella a Firenze</strong><p>Favola Gran Riserva, mortadella al tartufo e schiacciate toscane: <a href="/mortadella-firenze/">scopri la selezione e richiedi il ritiro in negozio</a>.</p><strong>Una nota sulla disponibilità</strong><p>Alcuni prodotti arrivano in giorni precisi, come la Salsiccia Scarpaccia ogni martedì. Per una richiesta specifica, chiamaci prima di passare.</p></section>
+  <PastramiArticleCard />
 </BaseLayout>
 

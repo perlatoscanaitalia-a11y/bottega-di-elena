@@ -2,6 +2,7 @@
 import Social from '../components/Social.astro';
 import { site } from '../data/site';
 import {texts,pagePath,type Language} from '../data/bottega-season';
+const {languageLinks,languageLabel='Lingua',menuHref,menuLabel}=Astro.props as {languageLinks?:{href:string;label:string}[];languageLabel?:string;menuHref?:string;menuLabel?:string};
 const seasonalLang=(Astro.url.pathname.match(/^\/natale\/(?:idee-regalo\/)?(en|de|fr|es|zh|ja)\//)?.[1]||'it') as Language;
 const seasonal=Astro.url.pathname.startsWith('/natale/');
 ---
@@ -10,8 +11,8 @@ const seasonal=Astro.url.pathname.startsWith('/natale/');
     <a class="brand" href="/" aria-label="PANIFICIO ELENA – Bottega dei Sapori Toscani, home">
       <img class="original-logo" src="/favicon-512x512.png" alt="Panificio Elena — Bottega dei Sapori Toscani" width="64" height="64" /><span><strong>PANIFICIO ELENA</strong><small>Bottega dei Sapori Toscani</small></span>
     </a>
-    <label class="home-language">Lingua <select aria-label="Lingua del sito" data-site-language><option value="/menu/it/">Italiano</option><option value="/menu/en/">English</option><option value="/menu/de/">Deutsch</option><option value="/menu/fr/">Français</option><option value="/menu/es/">Español</option><option value="/menu/zh/">简体中文</option><option value="/menu/ja/">日本語</option></select></label>
-    <a class="button menu-direct" href={seasonal?`/menu/${seasonalLang}/`:'/menu/it/'}>{seasonal?texts[seasonalLang].menu:'Menù schiacciate'}</a>
+    <label class="home-language">{languageLabel} <select aria-label={languageLabel} data-site-language>{languageLinks?languageLinks.map(item=><option value={item.href} selected={Astro.url.pathname===item.href}>{item.label}</option>):<><option value="/menu/it/">Italiano</option><option value="/menu/en/">English</option><option value="/menu/de/">Deutsch</option><option value="/menu/fr/">Français</option><option value="/menu/es/">Español</option><option value="/menu/zh/">简体中文</option><option value="/menu/ja/">日本語</option></>}</select></label>
+    <a class="button menu-direct" href={menuHref??(seasonal?`/menu/${seasonalLang}/`:'/menu/it/')}>{menuLabel??(seasonal?texts[seasonalLang].menu:'Menù schiacciate')}</a>
     <nav class="desktop-nav" aria-label="Navigazione principale">
       <div class="nav-links">
         <a data-season-nav href={pagePath(seasonalLang)}>{texts[seasonalLang].title}</a>

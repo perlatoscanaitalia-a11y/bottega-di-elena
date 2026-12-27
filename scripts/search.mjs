@@ -45,7 +45,7 @@ export function buildSearch(dir) {
         (key === "/menu/" ? "menu schiacciate" : clean(main).slice(0, 6000)),
     );
     for (const n of main.querySelectorAll(
-      ".menu-product,.season-product,.truffle-recipe,.menu-category",
+      ".menu-product,.season-product,.truffle-recipe,.menu-category,.pastrami-product",
     )) {
       const cat = n.matches(".menu-category");
       add(
@@ -95,7 +95,7 @@ export function buildSearch(dir) {
         )
           continue;
         if (
-          h.closest(".season-product,.truffle-recipe,footer,nav") ||
+          h.closest(".season-product,.truffle-recipe,.pastrami-product,footer,nav") ||
           h.closest("a[href]")
         )
           continue;

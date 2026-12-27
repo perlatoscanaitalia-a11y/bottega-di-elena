@@ -1,4 +1,5 @@
 ﻿---
+import PastramiArticleCard from "../components/PastramiArticleCard.astro";
 import BaseLayout from '../layouts/BaseLayout.astro'; import Hero from '../components/Hero.astro'; import ElenaCta from '../components/ElenaCta.astro'; import { categories, products } from '../data/site';
 import Blu61Card from '../components/Blu61Card.astro';
 import TruffleSelectionCard from '../components/TruffleSelectionCard.astro';
@@ -12,6 +13,7 @@ import TruffleSelectionCard from '../components/TruffleSelectionCard.astro';
   <section class="section soft"><div class="shell two-columns"><div><p class="eyebrow">Dolci e forno</p><h2>Per la colazione e non solo</h2><ul class="simple-list">{products.dolci.slice(0, 7).map(p => <li>{p}</li>)}</ul></div><div><p class="eyebrow">Gastronomia</p><h2>Piccole cose buone</h2><ul class="simple-list">{products.gastronomia.map(p => <li>{p}</li>)}</ul></div></div></section>
   <section class="shell section" id="assortimento"><p class="eyebrow">La selezione completa</p><h2>Ogni giorno, qualcosa di buono</h2><div class="product-editorial"><article><img src="/images/favola-gran-riserva-palmieri.webp" alt="Mortadella Favola Gran Riserva Palmieri" loading="lazy" width="600" height="400"/><div><h3>Favola Gran Riserva</h3><p>La mortadella Palmieri selezionata per il nostro banco.</p><a href="/mortadella-firenze/">Scopri la mortadella</a></div></article><article><img src="/images/gran-riserva-cugusi.webp" alt="Pecorino Gran Riserva Cugusi" loading="lazy" width="600" height="400"/><div><h3>Gran Riserva Cugusi</h3><p>Un pecorino di Pienza dal carattere toscano.</p><a href="/specialita-scelte/#gran-riserva-cugusi">Scopri le specialità</a></div></article><article><img src="/images/menu-digitale/crudo-mozzarella-optimized.webp" alt="Schiacciata con prosciutto crudo e mozzarella" loading="lazy" width="600" height="400"/><div><h3>Schiacciate farcite</h3><p>Ingredienti del banco e abbinamenti da scegliere.</p><a href="/menu/">Consulta il menù in sette lingue</a></div></article></div><div class="catalog-details">{Object.entries(products).map(([key,items])=><details><summary>{{pane:'Pane',schiacciate:'Schiacciate',fornoSalato:'Forno salato',salumi:'Salumi',gastronomia:'Gastronomia',formaggi:'Formaggi',dolci:'Dolci',viniSfusi:'Vini sfusi',vini:'Vini'}[key] ?? key}</summary><ul>{items.map((item,index)=><li id={`catalogo-${key}-${index}`}>{item}</li>)}</ul></details>)}</div></section>
   <div class="shell section"><ElenaCta /></div>
+  <PastramiArticleCard />
 </BaseLayout>
 
 <style>.blu61-selection{padding-bottom:clamp(3rem,6vw,5rem)}</style>

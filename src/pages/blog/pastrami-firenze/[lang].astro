@@ -1,0 +1,7 @@
+---
+import PastramiArticle from '../../../components/PastramiArticle.astro';
+import {pastramiLanguages,type PastramiLanguage} from '../../../data/pastrami';
+export function getStaticPaths(){return pastramiLanguages.filter(lang=>lang!=='it').map(lang=>({params:{lang}}));}
+const lang=Astro.params.lang as PastramiLanguage;
+---
+<PastramiArticle lang={lang}/>
