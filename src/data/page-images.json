@@ -1,0 +1,14 @@
+{
+  "/prodotti/": {
+    "src": "/images/tartufo-firenze/salame-borgo-rovagnati-1200.webp",
+    "alt": "Salame al tartufo Borgo Rovagnati con etichetta, fette e tartufo su marmo"
+  },
+  "/salumi-e-formaggi/": {
+    "src": "/images/banco-elena-ottimizzato.webp",
+    "alt": "Banco salumi e formaggi - Panificio ELENA Firenze"
+  },
+  "/specialita-scelte/": {
+    "src": "/images/gran-riserva-cugusi.webp",
+    "alt": "Pecorino di Pienza Gran Riserva Cugusi"
+  }
+}

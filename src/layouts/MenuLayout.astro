@@ -1,4 +1,6 @@
 ---
+import ImageSEO from '../components/ImageSEO.astro';
+import {menuImage,imageCopy} from '../data/image-seo';
 import { sameAs } from '../data/social';
 import Social from '../components/Social.astro';
 import PrivacyLinks from '../components/PrivacyLinks.astro';
@@ -22,7 +24,7 @@ const origin = Astro.site ?? new URL('https://bottegadielena.it');
     <link rel="alternate" hreflang="x-default" href={new URL('/menu/',origin)}/>
     <meta property="og:type" content="website"/><meta property="og:title" content={title}/>
     <meta property="og:description" content={description}/><meta property="og:url" content={new URL(path,origin)}/>
-    <meta property="og:image" content={new URL('/images/menu-digitale/elena-menu-benvenuto-originale.png',origin)}/><meta name="twitter:card" content="summary_large_image"/><meta name="robots" content="index, follow, max-image-preview:large"/>
+    <ImageSEO {path} {lang} origin={String(origin).replace(/\/$/,'')} image={menuImage} alt={imageCopy[lang].menu}/><meta name="twitter:card" content="summary_large_image"/><meta name="robots" content="index, follow, max-image-preview:large"/>
     <meta name="theme-color" content="#254d3d"/>
     <link rel="stylesheet" href="/menu-assets/timbri.css"/>
   </head>

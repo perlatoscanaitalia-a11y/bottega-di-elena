@@ -38,7 +38,7 @@ const article = {
  '@context':'https://schema.org', '@type':'BlogPosting', '@id':canonical+'#articolo',
  headline, description, inLanguage:'it-IT', dateModified,
  ...(datePublished ? {datePublished} : {}),
- image:{'@type':'ImageObject',url:new URL(image,site.url).href,width:1600,height:1070,caption:imageAlt,creditText:'La Casearia Carpenedo'},
+ image:{'@type':'ImageObject',url:new URL(image,site.url).href,width:1600,height:1067,caption:imageAlt,creditText:'La Casearia Carpenedo'},
  author:{'@type':'Organization',name:'Redazione ELENA – Bottega dei Sapori Toscani',url:site.url+'/storia/'},
  publisher:{'@type':'Organization',name:site.name,url:site.url},
  mainEntityOfPage:{'@type':'WebPage','@id':canonical},
@@ -47,14 +47,14 @@ const article = {
  citation:Object.values(sources)
 };
 ---
-<BaseLayout {title} {description} {path} {image} {imageAlt} {businessHours} imageWidth={1600} imageHeight={1070} ogType="article" structuredData={[article]}>
+<BaseLayout {title} {description} {path} {image} {imageAlt} {businessHours} imageWidth={1600} imageHeight={1067} ogType="article" structuredData={[article]}>
  <nav class="breadcrumb shell" aria-label="Percorso di navigazione"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a><span aria-hidden="true">/</span><span aria-current="page">Blu ’61</span></nav>
  <article>
   <header class="article-hero shell">
    <p class="eyebrow">Storie di affinamento · Il banco di ELENA</p>
    <h1>{headline}</h1>
    <figure class="blu-photo blu-photo-hero">
-    <img src={image} srcset={heroSrcset} sizes="(min-width: 1082px) 1050px, calc(100vw - 2rem)" width="1600" height="1070" alt={imageAlt} loading="eager" fetchpriority="high" decoding="async" />
+    <img src={image} srcset={heroSrcset} sizes="(min-width: 1082px) 1050px, calc(100vw - 2rem)" width="1600" height="1067" alt={imageAlt} loading="eager" fetchpriority="high" decoding="async" />
     <figcaption>Blu ’61®: la forma aperta e i cranberries in crosta. Foto: La Casearia Carpenedo.</figcaption>
    </figure>
    <p class="lead"><strong>Il Blu ’61® è un formaggio erborinato di latte vaccino pastorizzato della Casearia Carpenedo, affinato con Raboso Passito e cranberries in crosta.</strong> Nasce nell’esperienza veneta dell’affinamento e unisce una pasta morbida al carattere del vino e della frutta.</p>

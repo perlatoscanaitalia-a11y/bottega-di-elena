@@ -16,7 +16,7 @@ const graph={'@context':'https://schema.org','@graph':[
 ]};
 const related=[`/blog/tartufi-calugi-firenze/${lang==='it'?'':lang+'/'}`,`/blog/tartufo-nero-estivo-ricette/${lang==='it'?'':lang+'/'}`];
 ---
-<BaseLayout lang={truffleTag(lang)} ogLocale={{it:'it_IT',en:'en_GB',de:'de_DE',fr:'fr_FR',es:'es_ES',zh:'zh_CN',ja:'ja_JP'}[lang]} title={seoTitle} description={t.meta} {path} image={truffleHero.src} imageAlt={t.productAlts[0]} imageWidth={1536} imageHeight={1024} ogType={selection?'website':'article'} structuredData={graph}>
+<BaseLayout lang={truffleTag(lang)} ogLocale={{it:'it_IT',en:'en_GB',de:'de_DE',fr:'fr_FR',es:'es_ES',zh:'zh_CN',ja:'ja_JP'}[lang]} title={seoTitle} description={t.meta} {path} image={truffleHero.src} imageAlt={t.productAlts[0]} imageWidth={1200} imageHeight={800} ogType={selection?'website':'article'} structuredData={graph}>
  <Fragment slot="head">{truffleLanguages.map(code=><link rel="alternate" hreflang={truffleTag(code)} href={site.url+trufflePath(code,selection)}/>)}<link rel="alternate" hreflang="x-default" href={site.url+trufflePath('it',selection)}/></Fragment>
  <article class="truffle-page shell" data-truffle-page data-selection={String(selection)}>
   <nav class="truffle-language" aria-label={t.language}>{truffleLanguages.map((code,i)=><a href={trufflePath(code,selection)} lang={truffleTag(code)} hreflang={truffleTag(code)} aria-current={lang===code?'page':undefined}>{truffleNames[i]}</a>)}</nav>

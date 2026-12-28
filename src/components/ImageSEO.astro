@@ -1,0 +1,17 @@
+---
+import {pageImage} from '../data/image-seo';
+interface Props {path:string;lang:string;origin:string;image?:string;alt?:string;}
+const {path,lang,origin,image,alt}=Astro.props;
+const selected=pageImage(path,lang,image,alt),url=new URL(selected.src,origin).href,canonical=new URL(path,origin).href;
+const graph={'@context':'https://schema.org','@graph':[
+ {'@type':'WebPage','@id':canonical,url:canonical,inLanguage:lang,primaryImageOfPage:{'@id':canonical+'#primary-image'}},
+ {'@type':'ImageObject','@id':canonical+'#primary-image',url,contentUrl:url,width:selected.width,height:selected.height,caption:selected.alt}
+]};
+---
+<meta property="og:image" content={url}/>
+<meta property="og:image:width" content={String(selected.width)}/>
+<meta property="og:image:height" content={String(selected.height)}/>
+<meta property="og:image:alt" content={selected.alt}/>
+<meta name="twitter:image" content={url}/>
+<meta name="twitter:image:alt" content={selected.alt}/>
+<script is:inline type="application/ld+json" set:html={JSON.stringify(graph)}/>
